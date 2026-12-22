@@ -1,0 +1,250 @@
+{
+  "categorias": {
+    "agro": {
+      "rotulo": "Soja, açúcar e agro",
+      "cor": "#b9d77a"
+    },
+    "carne": {
+      "rotulo": "Carnes",
+      "cor": "#f2a999"
+    },
+    "floresta": {
+      "rotulo": "Celulose e madeira",
+      "cor": "#6fbf9b"
+    },
+    "mineracao": {
+      "rotulo": "Minério",
+      "cor": "#c4a1d6"
+    },
+    "petroleo": {
+      "rotulo": "Petróleo e derivados",
+      "cor": "#8fa9c9"
+    },
+    "industria": {
+      "rotulo": "Indústria",
+      "cor": "#f4c56a"
+    },
+    "todo": {
+      "rotulo": "A confirmar",
+      "cor": "#d9d7d0"
+    }
+  },
+  "estados": {
+    "AC": {
+      "categoria": "carne",
+      "titulo": "Carne bovina — principal produto exportado",
+      "resumo": "A carne bovina ficou à frente da soja, com cerca de 28% das exportações do estado.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "AL": {
+      "categoria": "agro",
+      "titulo": "Açúcar — principal produto exportado",
+      "resumo": "O açúcar lidera as vendas externas alagoanas.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "AP": {
+      "categoria": "floresta",
+      "titulo": "Madeira em estilhas — principal produto exportado",
+      "resumo": "Estilhas e partículas de madeira encabeçam a pauta do Amapá.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "AM": {
+      "categoria": "industria",
+      "titulo": "Preparações alimentícias — principal produto exportado",
+      "resumo": "Item da indústria de alimentos lidera as exportações amazonenses.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "BA": {
+      "categoria": "agro",
+      "titulo": "Soja — principal produto exportado",
+      "resumo": "A soja é o principal item vendido pela Bahia ao exterior.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "CE": {
+      "categoria": "industria",
+      "titulo": "Ferro e aço — principal produto exportado",
+      "resumo": "A siderurgia puxa as exportações cearenses.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "DF": {
+      "categoria": "todo",
+      "titulo": "Principal produto a confirmar",
+      "resumo": "Não foi possível confirmar qual item lidera o ano completo. Consulte o Comex Stat.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": "https://comexstat.mdic.gov.br"
+    },
+    "ES": {
+      "categoria": "mineracao",
+      "titulo": "Minério de ferro — principal produto exportado",
+      "resumo": "O minério de ferro lidera a pauta capixaba.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "GO": {
+      "categoria": "agro",
+      "titulo": "Soja — principal produto exportado",
+      "resumo": "A soja é o carro-chefe das exportações goianas.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "MA": {
+      "categoria": "industria",
+      "titulo": "Alumina — principal produto exportado",
+      "resumo": "A alumina, matéria-prima do alumínio, lidera a pauta maranhense.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "MT": {
+      "categoria": "agro",
+      "titulo": "Soja — principal produto exportado",
+      "resumo": "A soja lidera as vendas externas mato-grossenses.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "MS": {
+      "categoria": "floresta",
+      "titulo": "Celulose — principal produto exportado",
+      "resumo": "A celulose ocupa o primeiro lugar na pauta sul-mato-grossense.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "MG": {
+      "categoria": "mineracao",
+      "titulo": "Minério de ferro — principal produto exportado",
+      "resumo": "O minério de ferro lidera, com o café como outro item de grande peso.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "PA": {
+      "categoria": "mineracao",
+      "titulo": "Minério de ferro — principal produto exportado",
+      "resumo": "A mineração domina as vendas externas paraenses.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "PB": {
+      "categoria": "agro",
+      "titulo": "Açúcar — principal produto exportado",
+      "resumo": "O açúcar é o principal item exportado pela Paraíba.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "PR": {
+      "categoria": "agro",
+      "titulo": "Soja — principal produto exportado",
+      "resumo": "A soja lidera as exportações paranaenses.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "PE": {
+      "categoria": "todo",
+      "titulo": "Principal produto a confirmar",
+      "resumo": "As compilações consultadas divergem entre automóveis e combustíveis. Consulte o Comex Stat.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": "https://comexstat.mdic.gov.br"
+    },
+    "PI": {
+      "categoria": "agro",
+      "titulo": "Soja — principal produto exportado",
+      "resumo": "A soja é o principal produto vendido pelo Piauí ao exterior.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "RJ": {
+      "categoria": "petroleo",
+      "titulo": "Petróleo bruto — principal produto exportado",
+      "resumo": "O óleo cru lidera com folga a pauta fluminense.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "RN": {
+      "categoria": "petroleo",
+      "titulo": "Óleo combustível — principal produto exportado",
+      "resumo": "Derivado de petróleo encabeça a pauta potiguar.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "RS": {
+      "categoria": "agro",
+      "titulo": "Soja — principal produto exportado",
+      "resumo": "A soja lidera as vendas externas gaúchas no ano.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "RO": {
+      "categoria": "carne",
+      "titulo": "Carne bovina — principal produto exportado",
+      "resumo": "A carne bovina é o principal item das exportações rondonienses.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "RR": {
+      "categoria": "agro",
+      "titulo": "Soja — principal produto exportado",
+      "resumo": "A soja consolidou a liderança na pauta de Roraima.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "SC": {
+      "categoria": "carne",
+      "titulo": "Carne de frango — principal produto exportado",
+      "resumo": "A avicultura puxa as exportações catarinenses.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "SP": {
+      "categoria": "agro",
+      "titulo": "Açúcar — principal produto exportado",
+      "resumo": "O açúcar é o item número um de uma pauta muito diversificada.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "SE": {
+      "categoria": "petroleo",
+      "titulo": "Petróleo bruto — principal produto exportado",
+      "resumo": "O óleo cru lidera as exportações sergipanas.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    },
+    "TO": {
+      "categoria": "agro",
+      "titulo": "Soja — principal produto exportado",
+      "resumo": "A soja é o principal produto exportado pelo Tocantins.",
+      "fonte": "MDIC / Comex Stat (compilação: Moon BH)",
+      "ano": "2025",
+      "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
+    }
+  }
+}

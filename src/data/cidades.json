@@ -1,0 +1,238 @@
+{
+  "categorias": {
+    "g": {
+      "rotulo": "Mais de 5 milhões",
+      "cor": "#5b8fd1"
+    },
+    "m": {
+      "rotulo": "1 a 5 milhões",
+      "cor": "#8fb8e8"
+    },
+    "p": {
+      "rotulo": "500 mil a 1 milhão",
+      "cor": "#bcd6f2"
+    },
+    "pp": {
+      "rotulo": "Até 500 mil",
+      "cor": "#e1edf9"
+    }
+  },
+  "estados": {
+    "AC": {
+      "categoria": "pp",
+      "titulo": "Rio Branco — 364.756 habitantes",
+      "resumo": "Rio Branco é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/ac/rio-branco/panorama"
+    },
+    "AL": {
+      "categoria": "p",
+      "titulo": "Maceió — 957.916 habitantes",
+      "resumo": "Maceió é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/al/maceio/panorama"
+    },
+    "AP": {
+      "categoria": "pp",
+      "titulo": "Macapá — 442.933 habitantes",
+      "resumo": "Macapá é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/ap/macapa/panorama"
+    },
+    "AM": {
+      "categoria": "m",
+      "titulo": "Manaus — 2.063.689 habitantes",
+      "resumo": "Manaus é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/am/manaus/panorama"
+    },
+    "BA": {
+      "categoria": "m",
+      "titulo": "Salvador — 2.417.678 habitantes",
+      "resumo": "Salvador é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/ba/salvador/panorama"
+    },
+    "CE": {
+      "categoria": "m",
+      "titulo": "Fortaleza — 2.428.708 habitantes",
+      "resumo": "Fortaleza é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/ce/fortaleza/panorama"
+    },
+    "DF": {
+      "categoria": "m",
+      "titulo": "Brasília — 2.817.381 habitantes",
+      "resumo": "Brasília é a capital federal. O IBGE trata o Distrito Federal como um único município.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/df/brasilia/panorama"
+    },
+    "ES": {
+      "categoria": "p",
+      "titulo": "Serra — 520.653 habitantes",
+      "resumo": "Serra é o município mais populoso. A capital, Vitória, tem 322.869 habitantes.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/es/serra/panorama"
+    },
+    "GO": {
+      "categoria": "m",
+      "titulo": "Goiânia — 1.437.366 habitantes",
+      "resumo": "Goiânia é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/go/goiania/panorama"
+    },
+    "MA": {
+      "categoria": "m",
+      "titulo": "São Luís — 1.037.775 habitantes",
+      "resumo": "São Luís é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/ma/sao-luis/panorama"
+    },
+    "MT": {
+      "categoria": "p",
+      "titulo": "Cuiabá — 650.877 habitantes",
+      "resumo": "Cuiabá é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/mt/cuiaba/panorama"
+    },
+    "MS": {
+      "categoria": "p",
+      "titulo": "Campo Grande — 898.100 habitantes",
+      "resumo": "Campo Grande é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/ms/campo-grande/panorama"
+    },
+    "MG": {
+      "categoria": "m",
+      "titulo": "Belo Horizonte — 2.315.560 habitantes",
+      "resumo": "Belo Horizonte é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/mg/belo-horizonte/panorama"
+    },
+    "PA": {
+      "categoria": "m",
+      "titulo": "Belém — 1.303.403 habitantes",
+      "resumo": "Belém é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/pa/belem/panorama"
+    },
+    "PB": {
+      "categoria": "p",
+      "titulo": "João Pessoa — 833.932 habitantes",
+      "resumo": "João Pessoa é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/pb/joao-pessoa/panorama"
+    },
+    "PR": {
+      "categoria": "m",
+      "titulo": "Curitiba — 1.773.718 habitantes",
+      "resumo": "Curitiba é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/pr/curitiba/panorama"
+    },
+    "PE": {
+      "categoria": "m",
+      "titulo": "Recife — 1.488.920 habitantes",
+      "resumo": "Recife é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/pe/recife/panorama"
+    },
+    "PI": {
+      "categoria": "p",
+      "titulo": "Teresina — 866.300 habitantes",
+      "resumo": "Teresina é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/pi/teresina/panorama"
+    },
+    "RJ": {
+      "categoria": "g",
+      "titulo": "Rio de Janeiro — 6.211.223 habitantes",
+      "resumo": "Rio de Janeiro é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/rj/rio-de-janeiro/panorama"
+    },
+    "RN": {
+      "categoria": "p",
+      "titulo": "Natal — 751.300 habitantes",
+      "resumo": "Natal é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/rn/natal/panorama"
+    },
+    "RS": {
+      "categoria": "m",
+      "titulo": "Porto Alegre — 1.332.845 habitantes",
+      "resumo": "Porto Alegre é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/rs/porto-alegre/panorama"
+    },
+    "RO": {
+      "categoria": "pp",
+      "titulo": "Porto Velho — 460.434 habitantes",
+      "resumo": "Porto Velho é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/ro/porto-velho/panorama"
+    },
+    "RR": {
+      "categoria": "pp",
+      "titulo": "Boa Vista — 413.486 habitantes",
+      "resumo": "Boa Vista é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/rr/boa-vista/panorama"
+    },
+    "SC": {
+      "categoria": "p",
+      "titulo": "Joinville — 616.317 habitantes",
+      "resumo": "Joinville é o município mais populoso. A capital, Florianópolis, tem 537.211 habitantes.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/sc/joinville/panorama"
+    },
+    "SP": {
+      "categoria": "g",
+      "titulo": "São Paulo — 11.451.999 habitantes",
+      "resumo": "São Paulo é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/sp/sao-paulo/panorama"
+    },
+    "SE": {
+      "categoria": "p",
+      "titulo": "Aracaju — 602.757 habitantes",
+      "resumo": "Aracaju é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/se/aracaju/panorama"
+    },
+    "TO": {
+      "categoria": "pp",
+      "titulo": "Palmas — 302.692 habitantes",
+      "resumo": "Palmas é a capital e também o município mais populoso do estado.",
+      "fonte": "IBGE — Censo Demográfico 2022",
+      "ano": "2022",
+      "link": "https://cidades.ibge.gov.br/brasil/to/palmas/panorama"
+    }
+  }
+}

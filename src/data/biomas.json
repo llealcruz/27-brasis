@@ -1,0 +1,242 @@
+{
+  "categorias": {
+    "am": {
+      "rotulo": "Amazônia",
+      "cor": "#6fbf7f"
+    },
+    "ce": {
+      "rotulo": "Cerrado",
+      "cor": "#e9c46a"
+    },
+    "ma": {
+      "rotulo": "Mata Atlântica",
+      "cor": "#5fb8b0"
+    },
+    "ca": {
+      "rotulo": "Caatinga",
+      "cor": "#e8a27c"
+    },
+    "pp": {
+      "rotulo": "Pampa",
+      "cor": "#c9d98a"
+    }
+  },
+  "estados": {
+    "AC": {
+      "categoria": "am",
+      "titulo": "Amazônia — bioma predominante",
+      "resumo": "O bioma cobre cerca de 100% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "AL": {
+      "categoria": "ma",
+      "titulo": "Mata Atlântica — bioma predominante",
+      "resumo": "O bioma cobre cerca de 52% da área do estado. A Caatinga vem logo atrás, com 48%.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "AP": {
+      "categoria": "am",
+      "titulo": "Amazônia — bioma predominante",
+      "resumo": "O bioma cobre cerca de 100% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "AM": {
+      "categoria": "am",
+      "titulo": "Amazônia — bioma predominante",
+      "resumo": "O bioma cobre cerca de 100% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "BA": {
+      "categoria": "ca",
+      "titulo": "Caatinga — bioma predominante",
+      "resumo": "O bioma cobre cerca de 54% da área do estado. Mata Atlântica e Cerrado completam o território.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "CE": {
+      "categoria": "ca",
+      "titulo": "Caatinga — bioma predominante",
+      "resumo": "O bioma cobre cerca de 100% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "DF": {
+      "categoria": "ce",
+      "titulo": "Cerrado — bioma predominante",
+      "resumo": "O Cerrado cobre todo o Distrito Federal.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "ES": {
+      "categoria": "ma",
+      "titulo": "Mata Atlântica — bioma predominante",
+      "resumo": "O bioma cobre cerca de 100% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "GO": {
+      "categoria": "ce",
+      "titulo": "Cerrado — bioma predominante",
+      "resumo": "O bioma cobre cerca de 97% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "MA": {
+      "categoria": "ce",
+      "titulo": "Cerrado — bioma predominante",
+      "resumo": "O bioma cobre cerca de 65% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "MT": {
+      "categoria": "am",
+      "titulo": "Amazônia — bioma predominante",
+      "resumo": "O bioma cobre cerca de 54% da área do estado. Cerrado e Pantanal dividem o restante.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "MS": {
+      "categoria": "ce",
+      "titulo": "Cerrado — bioma predominante",
+      "resumo": "O bioma cobre cerca de 61% da área do estado. Também abriga parte do Pantanal.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "MG": {
+      "categoria": "ce",
+      "titulo": "Cerrado — bioma predominante",
+      "resumo": "O bioma cobre cerca de 57% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "PA": {
+      "categoria": "am",
+      "titulo": "Amazônia — bioma predominante",
+      "resumo": "O bioma cobre cerca de 100% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "PB": {
+      "categoria": "ca",
+      "titulo": "Caatinga — bioma predominante",
+      "resumo": "O bioma cobre cerca de 92% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "PR": {
+      "categoria": "ma",
+      "titulo": "Mata Atlântica — bioma predominante",
+      "resumo": "O bioma cobre cerca de 98% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "PE": {
+      "categoria": "ca",
+      "titulo": "Caatinga — bioma predominante",
+      "resumo": "O bioma cobre cerca de 83% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "PI": {
+      "categoria": "ca",
+      "titulo": "Caatinga — bioma predominante",
+      "resumo": "O bioma cobre cerca de 63% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "RJ": {
+      "categoria": "ma",
+      "titulo": "Mata Atlântica — bioma predominante",
+      "resumo": "O bioma cobre cerca de 100% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "RN": {
+      "categoria": "ca",
+      "titulo": "Caatinga — bioma predominante",
+      "resumo": "O bioma cobre cerca de 95% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "RS": {
+      "categoria": "pp",
+      "titulo": "Pampa — bioma predominante",
+      "resumo": "O bioma cobre cerca de 63% da área do estado. A Mata Atlântica ocupa o restante.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "RO": {
+      "categoria": "am",
+      "titulo": "Amazônia — bioma predominante",
+      "resumo": "O bioma cobre cerca de 98,8% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "RR": {
+      "categoria": "am",
+      "titulo": "Amazônia — bioma predominante",
+      "resumo": "O bioma cobre cerca de 100% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "SC": {
+      "categoria": "ma",
+      "titulo": "Mata Atlântica — bioma predominante",
+      "resumo": "O bioma cobre cerca de 100% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "SP": {
+      "categoria": "ma",
+      "titulo": "Mata Atlântica — bioma predominante",
+      "resumo": "O bioma cobre cerca de 68% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "SE": {
+      "categoria": "ma",
+      "titulo": "Mata Atlântica — bioma predominante",
+      "resumo": "O bioma cobre cerca de 51% da área do estado. A Caatinga vem logo atrás, com 49%.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    },
+    "TO": {
+      "categoria": "ce",
+      "titulo": "Cerrado — bioma predominante",
+      "resumo": "O bioma cobre cerca de 91% da área do estado.",
+      "fonte": "IBGE / MMA — Mapa de Biomas do Brasil",
+      "ano": "2004",
+      "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/12789-asi-ibge-lanca-o-mapa-de-biomas-do-brasil-e-o-mapa-de-vegetacao-do-brasil-em-comemoracao-ao-dia-mundial-da-biodiversidade"
+    }
+  }
+}

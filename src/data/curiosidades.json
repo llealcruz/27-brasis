@@ -1,0 +1,234 @@
+{
+  "categorias": {
+    "natureza": {
+      "rotulo": "Natureza e geografia",
+      "cor": "#8fcf9a"
+    },
+    "historia": {
+      "rotulo": "História e patrimônio",
+      "cor": "#e8b98a"
+    },
+    "cultura": {
+      "rotulo": "Cultura",
+      "cor": "#c4a1d6"
+    }
+  },
+  "estados": {
+    "AC": {
+      "categoria": "historia",
+      "titulo": "Comprado por tratado",
+      "resumo": "O Tratado de Petrópolis, de 1903, incorporou o Acre ao Brasil.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": ""
+    },
+    "AL": {
+      "categoria": "natureza",
+      "titulo": "O nome vem das lagoas",
+      "resumo": "O estado é conhecido pelo grande número de lagoas em seu litoral.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": ""
+    },
+    "AP": {
+      "categoria": "historia",
+      "titulo": "De território a estado",
+      "resumo": "O Amapá deixou de ser território federal com a Constituição de 1988.",
+      "fonte": "Constituição Federal, ADCT, art. 14",
+      "ano": "1988",
+      "link": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    "AM": {
+      "categoria": "natureza",
+      "titulo": "Amazônia Central protegida",
+      "resumo": "O Parque Nacional do Jaú deu origem a um complexo de conservação reconhecido pela UNESCO.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2000",
+      "link": "https://whc.unesco.org/en/list/998"
+    },
+    "BA": {
+      "categoria": "historia",
+      "titulo": "O Pelourinho de Salvador",
+      "resumo": "O centro histórico da primeira capital do Brasil é Patrimônio Mundial.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1985",
+      "link": "https://whc.unesco.org/en/list/309"
+    },
+    "CE": {
+      "categoria": "historia",
+      "titulo": "Pioneiro na abolição",
+      "resumo": "O Ceará declarou o fim da escravidão em 1884, antes da Lei Áurea.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": ""
+    },
+    "DF": {
+      "categoria": "historia",
+      "titulo": "Brasília, cidade planejada",
+      "resumo": "O projeto modernista de Lúcio Costa, com obras de Niemeyer, é Patrimônio Mundial.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1987",
+      "link": "https://whc.unesco.org/en/list/445"
+    },
+    "ES": {
+      "categoria": "cultura",
+      "titulo": "As paneleiras de Goiabeiras",
+      "resumo": "O ofício das paneleiras, que moldam panelas de barro, é patrimônio imaterial.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": ""
+    },
+    "GO": {
+      "categoria": "historia",
+      "titulo": "Cidade de Goiás",
+      "resumo": "O centro histórico da antiga capital goiana é Patrimônio Mundial.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2001",
+      "link": "https://whc.unesco.org/en/list/993"
+    },
+    "MA": {
+      "categoria": "historia",
+      "titulo": "São Luís, cidade dos azulejos",
+      "resumo": "O centro histórico, fundado por franceses, é Patrimônio Mundial.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1997",
+      "link": "https://whc.unesco.org/en/list/821"
+    },
+    "MT": {
+      "categoria": "natureza",
+      "titulo": "Pantanal, imensa área úmida",
+      "resumo": "Áreas protegidas do Pantanal, em MT e MS, são Patrimônio Mundial.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2000",
+      "link": "https://whc.unesco.org/en/list/999"
+    },
+    "MS": {
+      "categoria": "historia",
+      "titulo": "Nascido de uma divisão",
+      "resumo": "Mato Grosso do Sul foi criado em 1977, desmembrado de Mato Grosso.",
+      "fonte": "Lei Complementar nº 31",
+      "ano": "1977",
+      "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp31.htm"
+    },
+    "MG": {
+      "categoria": "historia",
+      "titulo": "Ouro Preto, joia do ciclo do ouro",
+      "resumo": "A cidade histórica foi o primeiro bem brasileiro inscrito pela UNESCO.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1980",
+      "link": "https://whc.unesco.org/en/list/124"
+    },
+    "PA": {
+      "categoria": "natureza",
+      "titulo": "Marajó, uma ilha gigante",
+      "resumo": "O arquipélago do Marajó fica na foz dos rios Amazonas e Tocantins.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": ""
+    },
+    "PB": {
+      "categoria": "natureza",
+      "titulo": "Onde as Américas chegam mais a leste",
+      "resumo": "A Ponta do Seixas, em João Pessoa, é o ponto mais oriental do continente americano.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": ""
+    },
+    "PR": {
+      "categoria": "natureza",
+      "titulo": "Cataratas do Iguaçu",
+      "resumo": "O Parque Nacional do Iguaçu, que protege as cataratas, é Patrimônio Mundial.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1986",
+      "link": "https://whc.unesco.org/en/list/355"
+    },
+    "PE": {
+      "categoria": "historia",
+      "titulo": "Olinda é Patrimônio Mundial",
+      "resumo": "O centro histórico reúne igrejas, ladeiras e casario colonial.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1982",
+      "link": "https://whc.unesco.org/en/list/189"
+    },
+    "PI": {
+      "categoria": "historia",
+      "titulo": "Serra da Capivara",
+      "resumo": "O parque guarda um dos grandes conjuntos de pinturas rupestres das Américas.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1991",
+      "link": "https://whc.unesco.org/en/list/606"
+    },
+    "RJ": {
+      "categoria": "natureza",
+      "titulo": "Paisagem carioca",
+      "resumo": "O Rio foi reconhecido como paisagem cultural entre a montanha e o mar.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2012",
+      "link": "https://whc.unesco.org/en/list/1100"
+    },
+    "RN": {
+      "categoria": "natureza",
+      "titulo": "Atol das Rocas",
+      "resumo": "Junto com Fernando de Noronha, o atol forma um sítio do Patrimônio Mundial.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2001",
+      "link": "https://whc.unesco.org/en/list/1000"
+    },
+    "RS": {
+      "categoria": "natureza",
+      "titulo": "O extremo sul do país",
+      "resumo": "O Arroio Chuí marca o ponto mais meridional do Brasil.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": ""
+    },
+    "RO": {
+      "categoria": "historia",
+      "titulo": "A ferrovia Madeira-Mamoré",
+      "resumo": "A construção da estrada de ferro marcou a formação de Porto Velho.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": ""
+    },
+    "RR": {
+      "categoria": "historia",
+      "titulo": "De território a estado",
+      "resumo": "Roraima deixou de ser território federal com a Constituição de 1988.",
+      "fonte": "Constituição Federal, ADCT, art. 14",
+      "ano": "1988",
+      "link": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    "SC": {
+      "categoria": "cultura",
+      "titulo": "Herança europeia",
+      "resumo": "Imigrações alemã, italiana e açoriana marcam a cultura catarinense.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": ""
+    },
+    "SP": {
+      "categoria": "cultura",
+      "titulo": "A maior cidade do país",
+      "resumo": "A capital paulista é o município mais populoso do Brasil.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": ""
+    },
+    "SE": {
+      "categoria": "historia",
+      "titulo": "Praça São Francisco, em São Cristóvão",
+      "resumo": "O conjunto colonial da praça é Patrimônio Mundial.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2010",
+      "link": "https://whc.unesco.org/en/list/1272"
+    },
+    "TO": {
+      "categoria": "historia",
+      "titulo": "Um dos estados mais novos",
+      "resumo": "O Tocantins foi criado pela Constituição de 1988, a partir do norte de Goiás.",
+      "fonte": "Constituição Federal, ADCT, art. 13",
+      "ano": "1988",
+      "link": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    }
+  }
+}

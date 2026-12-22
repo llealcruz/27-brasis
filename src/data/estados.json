@@ -1,0 +1,137 @@
+[
+  {
+    "uf": "AC",
+    "codigo": "12",
+    "nome": "Acre"
+  },
+  {
+    "uf": "AL",
+    "codigo": "27",
+    "nome": "Alagoas"
+  },
+  {
+    "uf": "AP",
+    "codigo": "16",
+    "nome": "Amapá"
+  },
+  {
+    "uf": "AM",
+    "codigo": "13",
+    "nome": "Amazonas"
+  },
+  {
+    "uf": "BA",
+    "codigo": "29",
+    "nome": "Bahia"
+  },
+  {
+    "uf": "CE",
+    "codigo": "23",
+    "nome": "Ceará"
+  },
+  {
+    "uf": "DF",
+    "codigo": "53",
+    "nome": "Distrito Federal"
+  },
+  {
+    "uf": "ES",
+    "codigo": "32",
+    "nome": "Espírito Santo"
+  },
+  {
+    "uf": "GO",
+    "codigo": "52",
+    "nome": "Goiás"
+  },
+  {
+    "uf": "MA",
+    "codigo": "21",
+    "nome": "Maranhão"
+  },
+  {
+    "uf": "MT",
+    "codigo": "51",
+    "nome": "Mato Grosso"
+  },
+  {
+    "uf": "MS",
+    "codigo": "50",
+    "nome": "Mato Grosso do Sul"
+  },
+  {
+    "uf": "MG",
+    "codigo": "31",
+    "nome": "Minas Gerais"
+  },
+  {
+    "uf": "PA",
+    "codigo": "15",
+    "nome": "Pará"
+  },
+  {
+    "uf": "PB",
+    "codigo": "25",
+    "nome": "Paraíba"
+  },
+  {
+    "uf": "PR",
+    "codigo": "41",
+    "nome": "Paraná"
+  },
+  {
+    "uf": "PE",
+    "codigo": "26",
+    "nome": "Pernambuco"
+  },
+  {
+    "uf": "PI",
+    "codigo": "22",
+    "nome": "Piauí"
+  },
+  {
+    "uf": "RJ",
+    "codigo": "33",
+    "nome": "Rio de Janeiro"
+  },
+  {
+    "uf": "RN",
+    "codigo": "24",
+    "nome": "Rio Grande do Norte"
+  },
+  {
+    "uf": "RS",
+    "codigo": "43",
+    "nome": "Rio Grande do Sul"
+  },
+  {
+    "uf": "RO",
+    "codigo": "11",
+    "nome": "Rondônia"
+  },
+  {
+    "uf": "RR",
+    "codigo": "14",
+    "nome": "Roraima"
+  },
+  {
+    "uf": "SC",
+    "codigo": "42",
+    "nome": "Santa Catarina"
+  },
+  {
+    "uf": "SP",
+    "codigo": "35",
+    "nome": "São Paulo"
+  },
+  {
+    "uf": "SE",
+    "codigo": "28",
+    "nome": "Sergipe"
+  },
+  {
+    "uf": "TO",
+    "codigo": "17",
+    "nome": "Tocantins"
+  }
+]

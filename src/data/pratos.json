@@ -1,0 +1,250 @@
+{
+  "categorias": {
+    "peixe": {
+      "rotulo": "Peixes",
+      "cor": "#8cc8e6"
+    },
+    "frutos": {
+      "rotulo": "Frutos do mar e rios",
+      "cor": "#f2a999"
+    },
+    "carne": {
+      "rotulo": "Carnes",
+      "cor": "#d9a47e"
+    },
+    "ave": {
+      "rotulo": "Aves",
+      "cor": "#f4d06f"
+    },
+    "graos": {
+      "rotulo": "Arroz e feijão",
+      "cor": "#b9d77a"
+    },
+    "doce": {
+      "rotulo": "Doces",
+      "cor": "#d7b3e0"
+    },
+    "todo": {
+      "rotulo": "A confirmar",
+      "cor": "#d9d7d0"
+    }
+  },
+  "estados": {
+    "AC": {
+      "categoria": "carne",
+      "titulo": "Baixaria",
+      "resumo": "Cuscuz de milho com carne moída, ovo e cheiro-verde.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": ""
+    },
+    "AL": {
+      "categoria": "frutos",
+      "titulo": "Sururu",
+      "resumo": "Molusco das lagoas, presença marcante na mesa alagoana.",
+      "fonte": "Ministério do Turismo",
+      "ano": "TODO: confirmar ano",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/gastronomia-e-destaque-dos-destinos-turisticos"
+    },
+    "AP": {
+      "categoria": "frutos",
+      "titulo": "Camarão no bafo",
+      "resumo": "Camarão cozido no vapor da própria panela, com tempero simples.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": ""
+    },
+    "AM": {
+      "categoria": "peixe",
+      "titulo": "Pirarucu de casaca",
+      "resumo": "Pirarucu desfiado em camadas, prato apresentado como representante do Amazonas.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "BA": {
+      "categoria": "frutos",
+      "titulo": "Moqueca de peixe com camarão",
+      "resumo": "Ensopado com dendê e leite de coco, marca da cozinha baiana.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "CE": {
+      "categoria": "graos",
+      "titulo": "Feijão verde cremoso",
+      "resumo": "Feijão verde em preparo cremoso, comum nas mesas cearenses.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "DF": {
+      "categoria": "ave",
+      "titulo": "Galinhada caipira ao pequi",
+      "resumo": "Arroz com galinha caipira e o fruto típico do Cerrado.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "ES": {
+      "categoria": "frutos",
+      "titulo": "Moqueca capixaba",
+      "resumo": "Peixe cozido em panela de barro, com urucum e sem dendê.",
+      "fonte": "Ministério do Turismo",
+      "ano": "TODO: confirmar ano",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/brasil-um-prato-cheio-para-o-turismo"
+    },
+    "GO": {
+      "categoria": "ave",
+      "titulo": "Empadão goiano",
+      "resumo": "Torta de massa recheada com frango, linguiça, queijo e outros itens.",
+      "fonte": "Ministério do Turismo",
+      "ano": "TODO: confirmar ano",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/brasil-um-prato-cheio-para-o-turismo"
+    },
+    "MA": {
+      "categoria": "graos",
+      "titulo": "Arroz de cuxá",
+      "resumo": "Arroz preparado com cuxá, molho à base da folha de vinagreira.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "MT": {
+      "categoria": "carne",
+      "titulo": "Maria Isabel com farofa de banana",
+      "resumo": "Arroz com carne seca acompanhado de farofa de banana.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "MS": {
+      "categoria": "peixe",
+      "titulo": "Caldo de piranha",
+      "resumo": "Caldo encorpado de peixe, ligado à cozinha pantaneira.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "MG": {
+      "categoria": "ave",
+      "titulo": "Frango com quiabo",
+      "resumo": "Clássico da cozinha mineira, costuma vir com angu.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "PA": {
+      "categoria": "frutos",
+      "titulo": "Tacacá",
+      "resumo": "Caldo quente de tucupi com goma, jambu e camarão seco.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "PB": {
+      "categoria": "graos",
+      "titulo": "Rubacão",
+      "resumo": "Arroz e feijão cozidos juntos, com carne seca e queijo.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "PR": {
+      "categoria": "carne",
+      "titulo": "Carne de onça",
+      "resumo": "Carne bovina crua temperada, servida sobre pão escuro.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "PE": {
+      "categoria": "doce",
+      "titulo": "Cartola",
+      "resumo": "Sobremesa de banana e queijo com açúcar e canela.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "PI": {
+      "categoria": "ave",
+      "titulo": "Capote (galinha-d’angola)",
+      "resumo": "Ave preparada em receitas tradicionais, muitas vezes com arroz.",
+      "fonte": "Ministério do Turismo",
+      "ano": "TODO: confirmar ano",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/gastronomia-e-destaque-dos-destinos-turisticos"
+    },
+    "RJ": {
+      "categoria": "carne",
+      "titulo": "Bolinho de feijoada",
+      "resumo": "Petisco que leva os sabores da feijoada em um bolinho frito.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "RN": {
+      "categoria": "carne",
+      "titulo": "Guisado de carneiro",
+      "resumo": "Carne de carneiro cozida lentamente com temperos.",
+      "fonte": "Ministério do Turismo",
+      "ano": "TODO: confirmar ano",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/o-salao-dos-sabores"
+    },
+    "RS": {
+      "categoria": "graos",
+      "titulo": "Paella campeira com farofa de pinhão",
+      "resumo": "Versão gaúcha de arroz com carnes, servida com farofa de pinhão.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "RO": {
+      "categoria": "todo",
+      "titulo": "Prato típico a confirmar",
+      "resumo": "Não encontrei uma referência confiável para indicar um único prato.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": ""
+    },
+    "RR": {
+      "categoria": "peixe",
+      "titulo": "Damurida",
+      "resumo": "Caldo apimentado de origem indígena, geralmente feito com peixe.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "SC": {
+      "categoria": "frutos",
+      "titulo": "Sequência de camarão",
+      "resumo": "Camarão servido em vários preparos na mesma refeição.",
+      "fonte": "TODO: confirmar fonte",
+      "ano": "TODO: confirmar fonte",
+      "link": ""
+    },
+    "SP": {
+      "categoria": "carne",
+      "titulo": "Virado à paulista",
+      "resumo": "Tutu de feijão com bisteca, linguiça, couve, ovo e banana.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "SE": {
+      "categoria": "frutos",
+      "titulo": "Trouxinha de aratu",
+      "resumo": "Preparo com aratu, um pequeno caranguejo dos manguezais.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    },
+    "TO": {
+      "categoria": "carne",
+      "titulo": "Chambari",
+      "resumo": "Ensopado feito com o músculo da canela do boi, cozido lentamente.",
+      "fonte": "Ministério do Turismo",
+      "ano": "2024",
+      "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/salao-do-turismo-apresentara-27-receitas-gastronomicas-regionais-ao-publico"
+    }
+  }
+}
