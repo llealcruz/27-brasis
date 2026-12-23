@@ -1,4 +1,6 @@
 {
+  "nome": "Produtos mais exportados por estado",
+  "ordem": 1,
   "categorias": {
     "agro": {
       "rotulo": "Soja, açúcar e agro",
@@ -29,7 +31,7 @@
       "cor": "#d9d7d0"
     }
   },
-  "estados": {
+  "regioes": {
     "AC": {
       "categoria": "carne",
       "titulo": "Carne bovina — principal produto exportado",

@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useState } from 'react'
-import { geoIdentity, geoPath } from 'd3-geo'
-import { ESTADOS } from './estados'
+import { geoIdentity, geoMercator, geoPath } from 'd3-geo'
+import type { Pais } from './types'
 
-export interface Forma { uf: string; d: string; x: number; y: number }
+/** `enclave`: região cercada por outra (ex.: DF dentro de GO); é desenhada por último. */
+export interface Forma { sigla: string; d: string; x: number; y: number; enclave: boolean }
 export type Malha =
   | { status: 'carregando' }
   | { status: 'ok'; formas: Forma[] }
@@ -11,45 +12,62 @@ export type Malha =
 export const LARGURA = 800
 export const ALTURA = 780
 
-const FONTES = [
-  `${import.meta.env.BASE_URL}br-ufs.geojson`, // cópia local (npm run mapa)
-  'https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR?formato=application/vnd.geo+json&qualidade=minima&intrarregiao=UF',
-]
+type Caixa = [[number, number], [number, number]]
+const dentro = (a: Caixa, b: Caixa) => a[0][0] >= b[0][0] && a[0][1] >= b[0][1] && a[1][0] <= b[1][0] && a[1][1] <= b[1][1]
 
-/** Posições [coluna, linha] do mapa esquemático, usado só se a malha não carregar. */
-const GRADE: Record<string, [number, number]> = {
-  RR: [1, 0], AP: [3, 0], AM: [1, 1], PA: [2, 1], MA: [3, 1], CE: [4, 1], RN: [5, 1],
-  AC: [0, 2], RO: [1, 2], MT: [2, 2], TO: [3, 2], PI: [4, 2], PB: [5, 2],
-  MS: [2, 3], GO: [3, 3], BA: [4, 3], PE: [5, 2.999], DF: [3, 4], MG: [4, 4], AL: [5, 4],
-  SP: [3, 5], RJ: [4, 5], ES: [5, 5], SE: [5.999, 4],
-  PR: [3, 6], SC: [3, 7], RS: [2.999, 8],
-}
-
-function esquematico(): Forma[] {
+/** Mapa de quadrados, usado só se a malha não carregar e o país tiver "esquema". */
+function esquematico(pais: Pais): Forma[] {
   const L = 84
-  return Object.entries(GRADE).map(([uf, [c, l]]) => {
-    const x = 110 + Math.round(c) * L
-    const y = 12 + Math.round(l) * L
-    return { uf, x: x + 39, y: y + 39, d: `M${x + 10},${y}h58q10,0 10,10v58q0,10 -10,10h-58q-10,0 -10,-10v-58q0,-10 10,-10z` }
+  const pos = Object.values(pais.esquema ?? {})
+  if (!pos.length) return []
+  const colunas = Math.max(...pos.map(([c]) => c)) + 1
+  const linhas = Math.max(...pos.map(([, l]) => l)) + 1
+  const x0 = (LARGURA - colunas * L) / 2
+  const y0 = Math.max(0, (ALTURA - linhas * L) / 2)
+  return Object.entries(pais.esquema ?? {}).map(([sigla, [c, l]]) => {
+    const x = x0 + c * L
+    const y = y0 + l * L
+    return { sigla, x: x + 39, y: y + 39, enclave: false, d: `M${x + 10},${y}h58q10,0 10,10v58q0,10 -10,10h-58q-10,0 -10,-10v-58q0,-10 10,-10z` }
   })
 }
 
-async function carregar(): Promise<Forma[]> {
-  for (const url of FONTES) {
+async function carregar(pais: Pais): Promise<Forma[]> {
+  const fontes = [pais.malhaArquivo, pais.malha.url].filter((u): u is string => !!u)
+  const porCodigo = new Map(pais.regioes.map((r) => [r.codigo ?? r.sigla, r.sigla]))
+  for (const url of fontes) {
     try {
       const res = await fetch(url, { signal: AbortSignal.timeout(12000) })
       if (!res.ok) continue
       const geo = await res.json()
-      const caminho = geoPath(geoIdentity().reflectY(true).fitSize([LARGURA, ALTURA], geo))
-      const formas: Forma[] = []
+      const tamanho: [number, number] = [LARGURA, ALTURA]
+      const projecao = pais.malha.projecao === 'plana'
+        ? geoIdentity().reflectY(true).fitSize(tamanho, geo)
+        : geoMercator().fitSize(tamanho, geo)
+      const caminho = geoPath(projecao)
+      // Uma região pode vir em mais de uma feature (ilhas): junta os desenhos e usa o centro da maior.
+      const regioes = new Map<string, { d: string; x: number; y: number; area: number; caixa: Caixa }>()
       for (const f of geo.features) {
-        const estado = ESTADOS.find((e) => e.codigo === String(f.properties.codarea))
+        const sigla = porCodigo.get(String(f.properties?.[pais.malha.chave]))
         const d = caminho(f)
-        if (!estado || !d) continue
+        if (!sigla || !d) continue
+        const area = caminho.area(f)
         const [x, y] = caminho.centroid(f)
-        formas.push({ uf: estado.uf, d, x, y })
+        const caixa = caminho.bounds(f) as Caixa
+        const atual = regioes.get(sigla)
+        if (!atual) regioes.set(sigla, { d, x, y, area, caixa })
+        else {
+          atual.d += d
+          atual.caixa = [[Math.min(atual.caixa[0][0], caixa[0][0]), Math.min(atual.caixa[0][1], caixa[0][1])],
+            [Math.max(atual.caixa[1][0], caixa[1][0]), Math.max(atual.caixa[1][1], caixa[1][1])]]
+          if (area > atual.area) Object.assign(atual, { x, y, area })
+        }
       }
-      if (formas.length === 27) return formas
+      if (regioes.size !== pais.regioes.length) continue
+      const lista = [...regioes]
+      return lista.map(([sigla, r]) => ({
+        sigla, d: r.d, x: r.x, y: r.y,
+        enclave: lista.some(([outra, o]) => outra !== sigla && dentro(r.caixa, o.caixa)),
+      }))
     } catch {
       // tenta a próxima fonte
     }
@@ -57,19 +75,21 @@ async function carregar(): Promise<Forma[]> {
   throw new Error('malha indisponível')
 }
 
-export function useMalha(): [Malha, () => void] {
-  const [malha, setMalha] = useState<Malha>({ status: 'carregando' })
+export function useMalha(pais: Pais): [Malha, () => void] {
+  // Guarda de qual país é a malha, para nunca misturar o desenho de um país com os dados de outro.
+  const [malha, setMalha] = useState<{ id: string; malha: Malha } | null>(null)
   const [tentativa, setTentativa] = useState(0)
 
   useEffect(() => {
     let ativo = true
-    setMalha({ status: 'carregando' })
-    carregar().then(
-      (formas) => ativo && setMalha({ status: 'ok', formas }),
-      () => ativo && setMalha({ status: 'erro', formas: esquematico() }),
+    setMalha(null)
+    carregar(pais).then(
+      (formas) => ativo && setMalha({ id: pais.id, malha: { status: 'ok', formas } }),
+      () => ativo && setMalha({ id: pais.id, malha: { status: 'erro', formas: esquematico(pais) } }),
     )
     return () => { ativo = false }
-  }, [tentativa])
+  }, [pais, tentativa])
 
-  return [malha, useCallback(() => setTentativa((t) => t + 1), [])]
+  const atual: Malha = malha?.id === pais.id ? malha.malha : { status: 'carregando' }
+  return [atual, useCallback(() => setTentativa((t) => t + 1), [])]
 }

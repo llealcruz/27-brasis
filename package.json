@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "node scripts/validar.mjs && tsc --noEmit && vite build",
     "preview": "vite preview",
+    "validar": "node scripts/validar.mjs",
     "mapa": "node scripts/baixar-malha.mjs"
   },
   "dependencies": {

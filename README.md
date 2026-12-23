@@ -2,39 +2,48 @@
 
 No ar em https://27brasis.com.br
 
-React + Vite + TypeScript. Requer Node 20.19+ (ou 22.12+).
+Um mapa interativo, região por região, com temas como exportações, pratos
+típicos e biomas. O Brasil é o país padrão, e outros países podem ser
+adicionados pela comunidade.
+
+**Quer contribuir com um tema, uma correção ou um país?** Veja o
+[guia de contribuição](CONTRIBUTING.md). Não é preciso programar.
+
+## Estrutura
+
+```
+paises/<código>/        um país (br = Brasil)
+  pais.json             título, regiões, malha, cores do fundo
+  bandeira.svg
+  malha.geojson         desenho das regiões
+  temas/*.json          cada arquivo é uma opção do seletor de tema
+scripts/validar.mjs     confere os JSON (roda em todo PR e no build)
+src/                    o site (React + Vite + TypeScript)
+```
+
+O site descobre sozinho os países e temas em `paises/`. Os temas de um país só
+são baixados quando ele é aberto. Para abrir outro país direto pelo link, use
+`?pais=<código>`.
+
+## Rodar localmente
+
+Requer Node 20.19+ (ou 22.12+).
 
     npm install
-    npm run mapa   # opcional, recomendado: salva a malha do IBGE em public/
-    npm run dev    # http://localhost:5173
-    npm run build  # saída em dist/
+    npm run dev      # http://localhost:5173
+    npm run validar  # confere os JSON de paises/
+    npm run build    # valida e gera dist/
+    npm run mapa     # baixa de novo a malha do IBGE para paises/br/
 
-Sem `npm run mapa`, o site busca a malha direto na API do IBGE. Se as duas
-opções falharem, mostra um mapa esquemático (quadrados) com um aviso.
+Se `malha.geojson` não carregar, o site tenta `malha.url` do `pais.json`. Se
+essa também falhar, mostra um mapa esquemático de quadrados, com um aviso.
 
-## Como adicionar um tema
+## Sobre os dados do Brasil
 
-1. Crie `src/data/meu-tema.json` neste formato, com as 27 UFs:
-
-       {
-         "categorias": { "a": { "rotulo": "Categoria A", "cor": "#b9d77a" } },
-         "estados": {
-           "AC": { "categoria": "a", "titulo": "...", "resumo": "...",
-                   "fonte": "...", "ano": "2025", "link": "https://..." }
-         }
-       }
-
-2. Em `src/data/temas.ts`, importe o arquivo e adicione uma linha em `TEMAS`:
-
-       { id: 'meu-tema', nome: 'Nome no dropdown', ...meuTema },
-
-Dropdown, cores, legenda, card e busca se atualizam sozinhos.
-
-## Sobre os dados
-
-- Exportações (2025): MDIC / Comex Stat por meio de compilação jornalística
+- Malha territorial: IBGE (API de malhas, qualidade mínima, por UF).
+- Exportações (2025): MDIC / Comex Stat, por meio de compilação jornalística
   (Moon BH). Vale conferir no portal oficial.
-- População: Censo 2022 (IBGE), números conferidos na lista da Wikipédia;
-  São Paulo também na página do IBGE Cidades. Os links dos cards vão ao IBGE.
+- População: Censo 2022 (IBGE), com números conferidos na lista da Wikipédia.
+  São Paulo foi conferido também no IBGE Cidades. Os links dos cards levam ao IBGE.
 - Biomas: Mapa de Biomas IBGE/MMA de 2004. O IBGE revisou os limites depois,
   então os percentuais podem ter mudado.

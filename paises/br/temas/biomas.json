@@ -1,4 +1,6 @@
 {
+  "nome": "Bioma predominante",
+  "ordem": 5,
   "categorias": {
     "am": {
       "rotulo": "Amazônia",
@@ -21,7 +23,7 @@
       "cor": "#c9d98a"
     }
   },
-  "estados": {
+  "regioes": {
     "AC": {
       "categoria": "am",
       "titulo": "Amazônia — bioma predominante",
