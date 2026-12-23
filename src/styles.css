@@ -12,12 +12,11 @@
 * { box-sizing: border-box; }
 body { margin: 0; overflow-x: hidden; }
 
-/* Fundo nas cores do Brasil: verde no centro, uma faixa discreta de amarelo e azul nos cantos. */
+/* Fundo: azul nos cantos, verde no centro. */
 body::before, body::after { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; }
 body::before {
   background: radial-gradient(ellipse 78% 72% at 50% 56%,
-    #86c25c 0%, #66ad4c 24%, #58a147 38%, #93b24c 46%, #cdbd57 52%, #d4c062 56%,
-    #93ad7a 62%, #3f84a0 70%, #2a639f 82%, #1d4a86 100%);
+    #86c25c 0%, #62aa4b 30%, #43925a 52%, #2f7d84 68%, #2a639f 82%, #1d4a86 100%);
 }
 /* Textura de grama: ruído esticado na vertical (folhas), só no miolo verde. */
 body::after {
