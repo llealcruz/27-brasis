@@ -4,19 +4,19 @@
   "categorias": {
     "g": {
       "rotulo": "Mais de 3 milhões",
-      "cor": "#5b8fd1"
+      "cor": "#e9894a"
     },
     "m": {
       "rotulo": "1 a 3 milhões",
-      "cor": "#8fb8e8"
+      "cor": "#f3ae6d"
     },
     "p": {
       "rotulo": "500 mil a 1 milhão",
-      "cor": "#bcd6f2"
+      "cor": "#f8cf98"
     },
     "pp": {
       "rotulo": "Menos de 500 mil",
-      "cor": "#e1edf9"
+      "cor": "#fcebcd"
     }
   },
   "regioes": {

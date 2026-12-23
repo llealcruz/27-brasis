@@ -19,7 +19,8 @@ body::before {
   background: radial-gradient(ellipse 78% 72% at 50% 56%,
     var(--fundo-cores, #86c25c 0%, #62aa4b 30%, #43925a 52%, #2f7d84 68%, #2a639f 82%, #1d4a86 100%));
 }
-/* Textura de grama: ruído esticado na vertical (folhas), só no miolo verde. */
+/* Textura de grama: ruído esticado na vertical (folhas), só no miolo verde. Some com "textura": "nenhuma". */
+:root[data-textura='nenhuma'] body::after { display: none; }
 body::after {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85 .05' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .26 0 0 0 0 .06 0 0 0 1.5 -.55'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"),
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='l'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1 .08' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .78 0 0 0 0 .92 0 0 0 0 .5 0 0 0 1.4 -.62'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23l)'/%3E%3C/svg%3E");
@@ -29,8 +30,10 @@ body::after {
 }
 
 main { max-width: 1100px; margin: 0 auto; padding: clamp(14px, 1.8vw, 20px) 20px 8px; text-align: center; }
-/* Cabeçalho e legenda ficam acima da caixa do mapa, que pode passar por baixo deles. */
-.topo, .legenda, .aviso { position: relative; z-index: 2; }
+/* Cabeçalho e legenda ficam acima da caixa do mapa, que pode passar por baixo deles.
+   O cabeçalho fica acima da legenda para as sugestões da busca e o menu de países abrirem por cima dela. */
+.topo { position: relative; z-index: 3; }
+.legenda, .aviso { position: relative; z-index: 2; }
 /* A bandeira fica à esquerda do título sem tirá-lo do centro. */
 /* z-index: o menu de países precisa ficar por cima do seletor de tema e da busca. */
 .marca { position: relative; z-index: 3; width: fit-content; margin: 0 auto 10px; }

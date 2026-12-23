@@ -22,6 +22,7 @@
     "#2a639f 82%",
     "#1d4a86 100%"
   ],
+  "textura": "grama",
   "regioes": [
     { "sigla": "AC", "nome": "Acre", "codigo": "12" },
     { "sigla": "AL", "nome": "Alagoas", "codigo": "27" },

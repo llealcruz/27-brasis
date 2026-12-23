@@ -4,7 +4,7 @@
   "categorias": {
     "gba": {
       "rotulo": "Grande Buenos Aires",
-      "cor": "#8fa9c9"
+      "cor": "#9aa3b5"
     },
     "pampeana": {
       "rotulo": "Pampeana",
@@ -24,7 +24,7 @@
     },
     "patagonia": {
       "rotulo": "Patagônia",
-      "cor": "#9fd3e6"
+      "cor": "#eceff2"
     }
   },
   "regioes": {

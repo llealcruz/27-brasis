@@ -139,7 +139,8 @@ paises/pt/
 | `malha.projecao` | *(opcional)* `"mercator"` (padrão) ou `"plana"`. A plana só fica boa perto da linha do Equador. |
 | `malha.url` | *(opcional)* Endereço reserva da malha, usado se o arquivo local falhar. |
 | `malha.creditos` | Crédito da malha, mostrado no rodapé. |
-| `fundo` | *(opcional)* Cores do fundo, do centro para as bordas, cada uma com sua posição. Sem este campo, o fundo é o do Brasil. |
+| `fundo` | *(opcional)* Cores do fundo, do centro para as bordas, cada uma com sua posição. Sem este campo, o fundo é o do Brasil. Escolha cores que contrastem com as cores dos temas e deixem o título branco legível. |
+| `textura` | *(opcional)* `"grama"` (padrão) ou `"nenhuma"`: a textura sobre o centro do fundo. |
 | `regioes` | Todas as regiões: `sigla` (curta, aparece no mapa), `nome` e `codigo` (o valor de `malha.chave` daquela região no GeoJSON). Sem `codigo`, vale a própria sigla. |
 | `esquema` | *(opcional)* Posições `[coluna, linha]` de um mapa de quadrados, mostrado se a malha não carregar. |
 | `padrao` | Só o Brasil tem `"padrao": true`: é o país que abre primeiro. |
