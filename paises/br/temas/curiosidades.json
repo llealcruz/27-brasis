@@ -20,16 +20,16 @@
       "categoria": "historia",
       "titulo": "Comprado por tratado",
       "resumo": "O Tratado de Petrópolis, de 1903, incorporou o Acre ao Brasil.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": ""
     },
     "AL": {
       "categoria": "natureza",
       "titulo": "O nome vem das lagoas",
       "resumo": "O estado é conhecido pelo grande número de lagoas em seu litoral.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": ""
     },
     "AP": {
@@ -60,8 +60,8 @@
       "categoria": "historia",
       "titulo": "Pioneiro na abolição",
       "resumo": "O Ceará declarou o fim da escravidão em 1884, antes da Lei Áurea.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": ""
     },
     "DF": {
@@ -76,8 +76,8 @@
       "categoria": "cultura",
       "titulo": "As paneleiras de Goiabeiras",
       "resumo": "O ofício das paneleiras, que moldam panelas de barro, é patrimônio imaterial.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": ""
     },
     "GO": {
@@ -124,16 +124,16 @@
       "categoria": "natureza",
       "titulo": "Marajó, uma ilha gigante",
       "resumo": "O arquipélago do Marajó fica na foz dos rios Amazonas e Tocantins.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": ""
     },
     "PB": {
       "categoria": "natureza",
       "titulo": "Onde as Américas chegam mais a leste",
       "resumo": "A Ponta do Seixas, em João Pessoa, é o ponto mais oriental do continente americano.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": ""
     },
     "PR": {
@@ -180,16 +180,16 @@
       "categoria": "natureza",
       "titulo": "O extremo sul do país",
       "resumo": "O Arroio Chuí marca o ponto mais meridional do Brasil.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": ""
     },
     "RO": {
       "categoria": "historia",
       "titulo": "A ferrovia Madeira-Mamoré",
       "resumo": "A construção da estrada de ferro marcou a formação de Porto Velho.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": ""
     },
     "RR": {
@@ -204,16 +204,16 @@
       "categoria": "cultura",
       "titulo": "Herança europeia",
       "resumo": "Imigrações alemã, italiana e açoriana marcam a cultura catarinense.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": ""
     },
     "SP": {
       "categoria": "cultura",
       "titulo": "A maior cidade do país",
       "resumo": "A capital paulista é o município mais populoso do Brasil.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": ""
     },
     "SE": {

@@ -36,8 +36,8 @@
       "categoria": "carne",
       "titulo": "Baixaria",
       "resumo": "Cuscuz de milho com carne moída, ovo e cheiro-verde.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": ""
     },
     "AL": {
@@ -45,15 +45,15 @@
       "titulo": "Sururu",
       "resumo": "Molusco das lagoas, presença marcante na mesa alagoana.",
       "fonte": "Ministério do Turismo",
-      "ano": "TODO: confirmar ano",
+      "ano": "",
       "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/gastronomia-e-destaque-dos-destinos-turisticos"
     },
     "AP": {
       "categoria": "frutos",
       "titulo": "Camarão no bafo",
       "resumo": "Camarão cozido no vapor da própria panela, com tempero simples.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": ""
     },
     "AM": {
@@ -93,7 +93,7 @@
       "titulo": "Moqueca capixaba",
       "resumo": "Peixe cozido em panela de barro, com urucum e sem dendê.",
       "fonte": "Ministério do Turismo",
-      "ano": "TODO: confirmar ano",
+      "ano": "",
       "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/brasil-um-prato-cheio-para-o-turismo"
     },
     "GO": {
@@ -101,7 +101,7 @@
       "titulo": "Empadão goiano",
       "resumo": "Torta de massa recheada com frango, linguiça, queijo e outros itens.",
       "fonte": "Ministério do Turismo",
-      "ano": "TODO: confirmar ano",
+      "ano": "",
       "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/brasil-um-prato-cheio-para-o-turismo"
     },
     "MA": {
@@ -173,7 +173,7 @@
       "titulo": "Capote (galinha-d’angola)",
       "resumo": "Ave preparada em receitas tradicionais, muitas vezes com arroz.",
       "fonte": "Ministério do Turismo",
-      "ano": "TODO: confirmar ano",
+      "ano": "",
       "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/gastronomia-e-destaque-dos-destinos-turisticos"
     },
     "RJ": {
@@ -189,7 +189,7 @@
       "titulo": "Guisado de carneiro",
       "resumo": "Carne de carneiro cozida lentamente com temperos.",
       "fonte": "Ministério do Turismo",
-      "ano": "TODO: confirmar ano",
+      "ano": "",
       "link": "https://www.gov.br/turismo/pt-br/assuntos/noticias/o-salao-dos-sabores"
     },
     "RS": {
@@ -204,8 +204,8 @@
       "categoria": "todo",
       "titulo": "Prato típico a confirmar",
       "resumo": "Não encontrei uma referência confiável para indicar um único prato.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": ""
     },
     "RR": {
@@ -220,8 +220,8 @@
       "categoria": "frutos",
       "titulo": "Sequência de camarão",
       "resumo": "Camarão servido em vários preparos na mesma refeição.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": ""
     },
     "SP": {

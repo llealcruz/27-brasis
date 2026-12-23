@@ -149,8 +149,17 @@ function validarTema(caminho, r, siglas) {
     if (!texto(v.categoria)) erro(rr, '"categoria" é obrigatório')
     else if (!(v.categoria in cats)) erro(rr, `categoria "${v.categoria}" não existe em "categorias"`)
     usadas.add(v.categoria)
-    for (const c of ['titulo', 'resumo', 'fonte', 'ano']) {
+    for (const c of ['titulo', 'resumo']) {
       if (!texto(v[c])) erro(rr, `"${c}" é obrigatório`)
+    }
+    // "fonte" e "ano" podem ficar "" enquanto não forem verificados (o site mostra "Fonte ainda não verificada").
+    for (const c of ['fonte', 'ano']) {
+      if (typeof v[c] !== 'string') erro(rr, `"${c}" deve ser um texto (use "" se ainda não foi verificado)`)
+    }
+    if (!texto(v.fonte) && texto(v.ano)) erro(rr, '"ano" preenchido sem "fonte"')
+    // Marcadores de rascunho apareceriam para o visitante.
+    for (const c of ['titulo', 'resumo', 'fonte', 'ano', 'link']) {
+      if (/\b(TODO|FIXME)\b/.test(v[c] ?? '')) erro(rr, `"${c}" tem um marcador de rascunho (TODO); use "" em "fonte"/"ano" para dado não verificado`)
     }
     const linkOk = typeof v.link === 'string' && (v.link === '' || /^https:\/\/\S+$/.test(v.link))
     if (!linkOk) erro(rr, '"link" deve ser uma URL que começa com https:// (ou "" se não houver link)')
@@ -158,8 +167,10 @@ function validarTema(caminho, r, siglas) {
   for (const c of Object.keys(cats)) {
     if (!usadas.has(c)) aviso(r, `categoria "${c}" não é usada por nenhuma região`)
   }
-  const pendentes = Object.entries(regs).filter(([, v]) => /TODO/i.test(`${v?.fonte} ${v?.ano}`)).map(([s]) => s)
-  if (pendentes.length) aviso(r, `fonte ainda a confirmar ("TODO") em: ${pendentes.join(', ')}`)
+  const semFonte = Object.entries(regs).filter(([, v]) => v && !texto(v.fonte)).map(([s]) => s)
+  const semAno = Object.entries(regs).filter(([, v]) => v && texto(v.fonte) && !texto(v.ano)).map(([s]) => s)
+  if (semFonte.length) aviso(r, `fonte não verificada em: ${semFonte.join(', ')}`)
+  if (semAno.length) aviso(r, `ano não verificado em: ${semAno.join(', ')}`)
   return texto(t.nome) ? t.nome : null
 }
 

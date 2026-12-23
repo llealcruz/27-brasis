@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { GUIA_CORRIGIR } from '../guia'
 import type { Tema } from '../types'
 
 interface Props {
@@ -61,13 +62,22 @@ export default function CardRegiao({ sigla, nome, tema, modo, x, y, aoFechar }: 
         <p className="chip"><i style={{ background: categoria.cor }} />{categoria.rotulo}</p>
         <p className="titulo">{dado.titulo}</p>
         <p className="resumo">{dado.resumo}</p>
-        <p className="fonte">
-          Fonte: {dado.fonte}, {dado.ano}
-          {dado.link && modo !== 'previa' && (
-            <> · <a href={dado.link} target="_blank" rel="noreferrer">abrir link</a></>
-          )}
-        </p>
-        {modo === 'previa' && <p className="dica">Clique para fixar e abrir a fonte</p>}
+        {dado.fonte ? (
+          <p className="fonte">
+            Fonte: {dado.fonte}{dado.ano ? `, ${dado.ano}` : ' (ano não verificado)'}
+            {dado.link && modo !== 'previa' && (
+              <> · <a href={dado.link} target="_blank" rel="noreferrer">abrir link</a></>
+            )}
+          </p>
+        ) : (
+          <p className="fonte fonte--pendente">
+            Fonte ainda não verificada
+            {modo !== 'previa' && (
+              <> · <a href={GUIA_CORRIGIR} target="_blank" rel="noreferrer">ajudar a verificar</a></>
+            )}
+          </p>
+        )}
+        {modo === 'previa' && dado.link && <p className="dica">Clique para fixar e abrir a fonte</p>}
       </div>
     </>
   )

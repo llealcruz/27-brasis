@@ -102,6 +102,7 @@ button, input, select { font: inherit; color: inherit; }
 .resumo { margin: 0 0 16px; font-size: .9rem; line-height: 1.55; }
 .fonte { margin: 0; padding-top: 12px; border-top: 1px solid var(--linha); line-height: 1.5; }
 .fonte a { color: inherit; font-weight: 600; }
+.fonte--pendente { font-style: italic; }
 .dica { margin: 8px 0 0; }
 .fechar { position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: #efece4; font-size: 1.4rem; cursor: pointer; }
 
