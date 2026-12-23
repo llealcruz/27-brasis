@@ -31,6 +31,14 @@ function esquematico(pais: Pais): Forma[] {
   })
 }
 
+/** Para a sigla: em MultiPolygon (ex.: Terra do Fogo + Malvinas) usa só o maior polígono,
+ *  senão o centro cairia no mar entre as ilhas. */
+function maiorPedaco(f: any, caminho: ReturnType<typeof geoPath>) {
+  if (f.geometry?.type !== 'MultiPolygon') return f
+  const pedacos = f.geometry.coordinates.map((coordinates: unknown) => ({ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates } }))
+  return pedacos.reduce((a: typeof f, b: typeof f) => (caminho.area(b) > caminho.area(a) ? b : a))
+}
+
 async function carregar(pais: Pais): Promise<Forma[]> {
   const fontes = [pais.malhaArquivo, pais.malha.url].filter((u): u is string => !!u)
   const porCodigo = new Map(pais.regioes.map((r) => [r.codigo ?? r.sigla, r.sigla]))
@@ -51,7 +59,7 @@ async function carregar(pais: Pais): Promise<Forma[]> {
         const d = caminho(f)
         if (!sigla || !d) continue
         const area = caminho.area(f)
-        const [x, y] = caminho.centroid(f)
+        const [x, y] = caminho.centroid(maiorPedaco(f, caminho))
         const caixa = caminho.bounds(f) as Caixa
         const atual = regioes.get(sigla)
         if (!atual) regioes.set(sigla, { d, x, y, area, caixa })

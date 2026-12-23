@@ -1,0 +1,216 @@
+{
+  "nome": "População e capital de cada província",
+  "ordem": 2,
+  "categorias": {
+    "g": {
+      "rotulo": "Mais de 3 milhões",
+      "cor": "#5b8fd1"
+    },
+    "m": {
+      "rotulo": "1 a 3 milhões",
+      "cor": "#8fb8e8"
+    },
+    "p": {
+      "rotulo": "500 mil a 1 milhão",
+      "cor": "#bcd6f2"
+    },
+    "pp": {
+      "rotulo": "Menos de 500 mil",
+      "cor": "#e1edf9"
+    }
+  },
+  "regioes": {
+    "CABA": {
+      "categoria": "g",
+      "titulo": "3.121.707 habitantes",
+      "resumo": "Capital federal do país. É a 4ª jurisdição mais populosa da Argentina.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "BA": {
+      "categoria": "g",
+      "titulo": "17.523.996 habitantes",
+      "resumo": "Capital: La Plata. É a jurisdição mais populosa do país, com mais de um terço da população.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "CAT": {
+      "categoria": "pp",
+      "titulo": "429.562 habitantes",
+      "resumo": "Capital: San Fernando del Valle de Catamarca. É a 20ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "CHA": {
+      "categoria": "m",
+      "titulo": "1.129.606 habitantes",
+      "resumo": "Capital: Resistencia. É a 11ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "CHU": {
+      "categoria": "p",
+      "titulo": "592.621 habitantes",
+      "resumo": "Capital: Rawson. É a 18ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "CBA": {
+      "categoria": "g",
+      "titulo": "3.840.905 habitantes",
+      "resumo": "Capital: Córdoba, cidade de mesmo nome. É a 2ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "COR": {
+      "categoria": "m",
+      "titulo": "1.212.696 habitantes",
+      "resumo": "Capital: Corrientes, cidade de mesmo nome. É a 10ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "ER": {
+      "categoria": "m",
+      "titulo": "1.425.578 habitantes",
+      "resumo": "Capital: Paraná. É a 8ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "FOR": {
+      "categoria": "p",
+      "titulo": "607.419 habitantes",
+      "resumo": "Capital: Formosa, cidade de mesmo nome. É a 17ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "JUJ": {
+      "categoria": "p",
+      "titulo": "811.611 habitantes",
+      "resumo": "Capital: San Salvador de Jujuy. É a 14ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "LP": {
+      "categoria": "pp",
+      "titulo": "361.859 habitantes",
+      "resumo": "Capital: Santa Rosa. É a 22ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "LR": {
+      "categoria": "pp",
+      "titulo": "383.865 habitantes",
+      "resumo": "Capital: La Rioja, cidade de mesmo nome. É a 21ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "MZA": {
+      "categoria": "m",
+      "titulo": "2.043.540 habitantes",
+      "resumo": "Capital: Mendoza, cidade de mesmo nome. É a 5ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "MIS": {
+      "categoria": "m",
+      "titulo": "1.278.873 habitantes",
+      "resumo": "Capital: Posadas. É a 9ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "NQN": {
+      "categoria": "p",
+      "titulo": "710.814 habitantes",
+      "resumo": "Capital: Neuquén, cidade de mesmo nome. É a 16ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "RN": {
+      "categoria": "p",
+      "titulo": "750.768 habitantes",
+      "resumo": "Capital: Viedma. É a 15ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "SAL": {
+      "categoria": "m",
+      "titulo": "1.440.672 habitantes",
+      "resumo": "Capital: Salta, cidade de mesmo nome. É a 7ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "SJ": {
+      "categoria": "p",
+      "titulo": "822.853 habitantes",
+      "resumo": "Capital: San Juan, cidade de mesmo nome. É a 13ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "SL": {
+      "categoria": "p",
+      "titulo": "542.069 habitantes",
+      "resumo": "Capital: San Luis, cidade de mesmo nome. É a 19ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "SC": {
+      "categoria": "pp",
+      "titulo": "337.226 habitantes",
+      "resumo": "Capital: Río Gallegos. É a 23ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "SF": {
+      "categoria": "g",
+      "titulo": "3.544.908 habitantes",
+      "resumo": "Capital: Santa Fe, cidade de mesmo nome. É a 3ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "SE": {
+      "categoria": "m",
+      "titulo": "1.060.906 habitantes",
+      "resumo": "Capital: Santiago del Estero, cidade de mesmo nome. É a 12ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "TF": {
+      "categoria": "pp",
+      "titulo": "185.732 habitantes",
+      "resumo": "Capital: Ushuaia. É a jurisdição menos populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    },
+    "TUC": {
+      "categoria": "m",
+      "titulo": "1.731.820 habitantes",
+      "resumo": "Capital: San Miguel de Tucumán. É a 6ª jurisdição mais populosa do país.",
+      "fonte": "INDEC — Censo Nacional 2022 (resultados definitivos)",
+      "ano": "2022",
+      "link": "https://censo.gob.ar/index.php/datos_definitivos_total_pais/"
+    }
+  }
+}

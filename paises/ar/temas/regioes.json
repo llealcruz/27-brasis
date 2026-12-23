@@ -1,0 +1,224 @@
+{
+  "nome": "Regiões do país (INDEC)",
+  "ordem": 3,
+  "categorias": {
+    "gba": {
+      "rotulo": "Grande Buenos Aires",
+      "cor": "#8fa9c9"
+    },
+    "pampeana": {
+      "rotulo": "Pampeana",
+      "cor": "#b9d77a"
+    },
+    "noa": {
+      "rotulo": "Noroeste",
+      "cor": "#f4c56a"
+    },
+    "nea": {
+      "rotulo": "Nordeste",
+      "cor": "#6fbf9b"
+    },
+    "cuyo": {
+      "rotulo": "Cuyo",
+      "cor": "#c4a1d6"
+    },
+    "patagonia": {
+      "rotulo": "Patagônia",
+      "cor": "#9fd3e6"
+    }
+  },
+  "regioes": {
+    "CABA": {
+      "categoria": "gba",
+      "titulo": "Grande Buenos Aires",
+      "resumo": "Forma a Grande Buenos Aires com os 24 partidos do Conurbano bonaerense.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "BA": {
+      "categoria": "pampeana",
+      "titulo": "Região Pampeana",
+      "resumo": "O interior da província forma a Região Pampeana com Córdoba, Entre Ríos, La Pampa e Santa Fe; os 24 partidos do Conurbano ficam na Grande Buenos Aires.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "CAT": {
+      "categoria": "noa",
+      "titulo": "Noroeste (NOA)",
+      "resumo": "Forma a região com Jujuy, La Rioja, Salta, Santiago del Estero e Tucumán.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "CHA": {
+      "categoria": "nea",
+      "titulo": "Nordeste (NEA)",
+      "resumo": "Forma a região com Corrientes, Formosa e Misiones.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "CHU": {
+      "categoria": "patagonia",
+      "titulo": "Patagônia",
+      "resumo": "Forma a região com Neuquén, Río Negro, Santa Cruz e Terra do Fogo.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "CBA": {
+      "categoria": "pampeana",
+      "titulo": "Região Pampeana",
+      "resumo": "Forma a região com Entre Ríos, La Pampa, Santa Fe e o interior da Província de Buenos Aires.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "COR": {
+      "categoria": "nea",
+      "titulo": "Nordeste (NEA)",
+      "resumo": "Forma a região com Chaco, Formosa e Misiones.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "ER": {
+      "categoria": "pampeana",
+      "titulo": "Região Pampeana",
+      "resumo": "Forma a região com Córdoba, La Pampa, Santa Fe e o interior da Província de Buenos Aires.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "FOR": {
+      "categoria": "nea",
+      "titulo": "Nordeste (NEA)",
+      "resumo": "Forma a região com Chaco, Corrientes e Misiones.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "JUJ": {
+      "categoria": "noa",
+      "titulo": "Noroeste (NOA)",
+      "resumo": "Forma a região com Catamarca, La Rioja, Salta, Santiago del Estero e Tucumán.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "LP": {
+      "categoria": "pampeana",
+      "titulo": "Região Pampeana",
+      "resumo": "Forma a região com Córdoba, Entre Ríos, Santa Fe e o interior da Província de Buenos Aires. Uma lei de 1985 também a inclui na Patagônia.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "LR": {
+      "categoria": "noa",
+      "titulo": "Noroeste (NOA)",
+      "resumo": "Forma a região com Catamarca, Jujuy, Salta, Santiago del Estero e Tucumán.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "MZA": {
+      "categoria": "cuyo",
+      "titulo": "Cuyo",
+      "resumo": "Forma a região com San Juan e San Luis.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "MIS": {
+      "categoria": "nea",
+      "titulo": "Nordeste (NEA)",
+      "resumo": "Forma a região com Chaco, Corrientes e Formosa.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "NQN": {
+      "categoria": "patagonia",
+      "titulo": "Patagônia",
+      "resumo": "Forma a região com Chubut, Río Negro, Santa Cruz e Terra do Fogo.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "RN": {
+      "categoria": "patagonia",
+      "titulo": "Patagônia",
+      "resumo": "Forma a região com Chubut, Neuquén, Santa Cruz e Terra do Fogo.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "SAL": {
+      "categoria": "noa",
+      "titulo": "Noroeste (NOA)",
+      "resumo": "Forma a região com Catamarca, Jujuy, La Rioja, Santiago del Estero e Tucumán.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "SJ": {
+      "categoria": "cuyo",
+      "titulo": "Cuyo",
+      "resumo": "Forma a região com Mendoza e San Luis.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "SL": {
+      "categoria": "cuyo",
+      "titulo": "Cuyo",
+      "resumo": "Forma a região com Mendoza e San Juan.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "SC": {
+      "categoria": "patagonia",
+      "titulo": "Patagônia",
+      "resumo": "Forma a região com Chubut, Neuquén, Río Negro e Terra do Fogo.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "SF": {
+      "categoria": "pampeana",
+      "titulo": "Região Pampeana",
+      "resumo": "Forma a região com Córdoba, Entre Ríos, La Pampa e o interior da Província de Buenos Aires.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "SE": {
+      "categoria": "noa",
+      "titulo": "Noroeste (NOA)",
+      "resumo": "Forma a região com Catamarca, Jujuy, La Rioja, Salta e Tucumán.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "TF": {
+      "categoria": "patagonia",
+      "titulo": "Patagônia",
+      "resumo": "Forma a região com Chubut, Neuquén, Río Negro e Santa Cruz.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    },
+    "TUC": {
+      "categoria": "noa",
+      "titulo": "Noroeste (NOA)",
+      "resumo": "Forma a região com Catamarca, Jujuy, La Rioja, Salta e Santiago del Estero.",
+      "fonte": "INDEC — Anuario Estadístico de la República Argentina",
+      "ano": "2019",
+      "link": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/anuario_estadistico_2019.pdf"
+    }
+  }
+}

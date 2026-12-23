@@ -47,3 +47,15 @@ essa também falhar, mostra um mapa esquemático de quadrados, com um aviso.
   São Paulo foi conferido também no IBGE Cidades. Os links dos cards levam ao IBGE.
 - Biomas: Mapa de Biomas IBGE/MMA de 2004. O IBGE revisou os limites depois,
   então os percentuais podem ter mudado.
+
+## Sobre os dados da Argentina
+
+- Malha territorial: Instituto Geográfico Nacional (IGN), camada de províncias
+  (licença Creative Commons Atribuição), recortada no continente, na Terra do
+  Fogo e nas Malvinas e simplificada com o mapshaper. As siglas (CABA, CBA,
+  MZA…) são as abreviações de uso comum, e `codigo` é o código de província do
+  INDEC.
+- População: INDEC, Censo Nacional 2022, resultados definitivos.
+- Patrimônio: Lista do Patrimônio Mundial da UNESCO. Nas províncias sem
+  patrimônio próprio, o mapa mostra um parque nacional da APN.
+- Regiões: divisão estatística do INDEC (Anuario Estadístico 2019).
