@@ -84,8 +84,8 @@
       "categoria": "todo",
       "titulo": "Principal produto a confirmar",
       "resumo": "Não foi possível confirmar qual item lidera o ano completo. Consulte o Comex Stat.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": "https://comexstat.mdic.gov.br"
     },
     "ES": {
@@ -164,8 +164,8 @@
       "categoria": "todo",
       "titulo": "Principal produto a confirmar",
       "resumo": "As compilações consultadas divergem entre automóveis e combustíveis. Consulte o Comex Stat.",
-      "fonte": "TODO: confirmar fonte",
-      "ano": "TODO: confirmar fonte",
+      "fonte": "",
+      "ano": "",
       "link": "https://comexstat.mdic.gov.br"
     },
     "PI": {

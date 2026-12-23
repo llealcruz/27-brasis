@@ -78,17 +78,22 @@ minúsculas sem acento, números e hífen. O tema aparece sozinho no seletor.
 | `categoria` | Uma das chaves de `categorias`. |
 | `titulo` | Frase curta, em destaque no card. |
 | `resumo` | Uma ou duas frases de explicação. |
-| `fonte` | Quem publicou o dado (ex.: "IBGE", "MDIC / Comex Stat"). |
-| `ano` | Ano do dado ou da publicação. |
+| `fonte` | Quem publicou o dado (ex.: "IBGE", "MDIC / Comex Stat"), ou `""` se ainda não foi verificada. |
+| `ano` | Ano do dado ou da publicação, ou `""` se ainda não foi verificado. |
 | `link` | Endereço `https://` da fonte, ou `""` se não houver. |
 
 Não encontrou o dado de alguma região? Use uma categoria como "A confirmar", com
-cor cinza, e escreva `"TODO: confirmar fonte"` em `fonte` e `ano`. O validador
-aceita, mas mostra um aviso para que alguém complete depois.
+cor cinza. Se ainda não conseguiu confirmar a fonte, deixe `"fonte": ""` e
+`"ano": ""`; se só o ano faltar, deixe apenas `"ano": ""`. O site mostra
+"Fonte ainda não verificada" (ou "ano não verificado"), e o validador avisa para
+que alguém complete depois. Não use marcadores como `TODO`: o validador recusa,
+porque o visitante veria esse texto.
 
 ## Corrigir um dado
 
-Edite o JSON do tema e, no PR, diga de onde vem a informação correta.
+Edite o JSON do tema e, no PR, diga de onde vem a informação correta. Os
+itens com `"fonte": ""` aparecem no site como "Fonte ainda não verificada" e
+são um bom ponto de partida. Rode `npm run validar` para ver a lista.
 
 ## Adicionar um país
 

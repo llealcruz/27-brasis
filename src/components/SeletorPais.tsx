@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
+import { GUIA_PAIS } from '../guia'
 import type { Pais } from '../types'
-
-export const GUIA = 'https://github.com/llealcruz/27-brasis/blob/main/CONTRIBUTING.md#adicionar-um-pa%C3%ADs'
 
 interface Props { paises: Pais[]; atual: Pais; aoMudar: (p: Pais) => void }
 
@@ -80,7 +79,7 @@ export default function SeletorPais({ paises, atual, aoMudar }: Props) {
               </li>
             ))}
           </ul>
-          <a className="pais-guia" href={GUIA} target="_blank" rel="noreferrer">+ Adicionar um país</a>
+          <a className="pais-guia" href={GUIA_PAIS} target="_blank" rel="noreferrer">+ Adicionar um país</a>
         </div>
       )}
     </div>
