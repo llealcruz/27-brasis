@@ -1,7 +1,7 @@
 import type { Tema } from '../types'
 
 export default function Legenda({ tema }: { tema: Tema }) {
-  const usadas = new Set(Object.values(tema.estados).map((d) => d.categoria))
+  const usadas = new Set(Object.values(tema.regioes).map((d) => d.categoria))
   return (
     <ul className="legenda" aria-label="Legenda de cores">
       {Object.entries(tema.categorias)

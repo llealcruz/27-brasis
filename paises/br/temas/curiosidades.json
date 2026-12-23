@@ -1,4 +1,6 @@
 {
+  "nome": "Curiosidades de cada estado",
+  "ordem": 2,
   "categorias": {
     "natureza": {
       "rotulo": "Natureza e geografia",
@@ -13,7 +15,7 @@
       "cor": "#c4a1d6"
     }
   },
-  "estados": {
+  "regioes": {
     "AC": {
       "categoria": "historia",
       "titulo": "Comprado por tratado",

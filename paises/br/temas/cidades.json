@@ -1,4 +1,6 @@
 {
+  "nome": "Maior cidade / capital e população",
+  "ordem": 3,
   "categorias": {
     "g": {
       "rotulo": "Mais de 5 milhões",
@@ -17,7 +19,7 @@
       "cor": "#e1edf9"
     }
   },
-  "estados": {
+  "regioes": {
     "AC": {
       "categoria": "pp",
       "titulo": "Rio Branco — 364.756 habitantes",

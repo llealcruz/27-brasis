@@ -1,43 +1,55 @@
 import { useEffect, useState } from 'react'
-import { TEMAS } from './data/temas'
+import { PAISES, usePais, useTemas } from './paises'
 import { useMidia } from './hooks'
 import { useMalha } from './useMalha'
-import BuscaEstado from './components/BuscaEstado'
-import CardEstado from './components/CardEstado'
+import BuscaRegiao from './components/BuscaRegiao'
+import CardRegiao from './components/CardRegiao'
 import Legenda from './components/Legenda'
-import MapaBrasil from './components/MapaBrasil'
+import Mapa from './components/Mapa'
+import SeletorPais from './components/SeletorPais'
 import SeletorTema from './components/SeletorTema'
 
-interface Alvo { uf: string; x: number; y: number }
+interface Alvo { sigla: string; x: number; y: number }
 
 export default function App() {
-  const [temaId, setTemaId] = useState(TEMAS[0].id)
+  const [pais, setPais] = usePais()
+  const temas = useTemas(pais)
+  const [temaId, setTemaId] = useState<string | null>(null)
   const [previa, setPrevia] = useState<Alvo | null>(null)
   const [fixo, setFixo] = useState<Alvo | null>(null)
-  const [malha, tentarDeNovo] = useMalha()
+  const [malha, tentarDeNovo] = useMalha(pais)
   const folha = useMidia('(max-width: 720px), (hover: none)')
   const semMovimento = useMidia('(prefers-reduced-motion: reduce)')
 
-  const tema = TEMAS.find((t) => t.id === temaId)!
+  // Ao trocar de país, mantém o tema se ele existir lá; senão usa o primeiro.
+  const tema = temas?.find((t) => t.id === temaId) ?? temas?.[0]
   const alvo = fixo ?? previa
+  const nomeDe = (sigla: string) => pais.regioes.find((r) => r.sigla === sigla)?.nome ?? sigla
+  const { singular, artigo } = pais.divisao
 
-  const elemento = (uf: string) => document.querySelector<SVGPathElement>(`.estado[data-uf="${uf}"]`)
+  const elemento = (sigla: string) => document.querySelector<SVGPathElement>(`.estado[data-sigla="${sigla}"]`)
 
-  function fechar() {
-    const uf = fixo?.uf
+  function trocarPais(p: typeof pais) {
     setFixo(null)
     setPrevia(null)
-    // Devolve o foco ao estado sem reabrir a prévia.
-    if (uf) requestAnimationFrame(() => { elemento(uf)?.focus({ preventScroll: true }); setPrevia(null) })
+    setPais(p)
   }
 
-  function buscar(uf: string) {
-    const el = elemento(uf)
+  function fechar() {
+    const sigla = fixo?.sigla
+    setFixo(null)
+    setPrevia(null)
+    // Devolve o foco à região sem reabrir a prévia.
+    if (sigla) requestAnimationFrame(() => { elemento(sigla)?.focus({ preventScroll: true }); setPrevia(null) })
+  }
+
+  function buscar(sigla: string) {
+    const el = elemento(sigla)
     if (!el) return
     el.scrollIntoView({ block: 'center', behavior: semMovimento ? 'auto' : 'smooth' })
     setTimeout(() => {
       const r = el.getBoundingClientRect()
-      setFixo({ uf, x: r.right, y: r.top })
+      setFixo({ sigla, x: r.right, y: r.top })
     }, semMovimento ? 0 : 350)
   }
 
@@ -54,40 +66,45 @@ export default function App() {
   return (
     <main>
       <header className="topo">
-        <h1>27 Brasis</h1>
+        <div className="marca">
+          <SeletorPais paises={PAISES} atual={pais} aoMudar={trocarPais} />
+          <h1>{pais.titulo}</h1>
+        </div>
         <div className="controles">
-          <SeletorTema temas={TEMAS} valor={temaId} aoMudar={setTemaId} />
-          <BuscaEstado aoEscolher={buscar} />
+          <SeletorTema temas={temas ?? []} valor={tema?.id ?? ''} aoMudar={setTemaId} />
+          <BuscaRegiao key={pais.id} pais={pais} aoEscolher={buscar} />
         </div>
       </header>
-      <Legenda tema={tema} />
+      {tema && <Legenda tema={tema} />}
 
       {malha.status === 'erro' && (
         <p className="aviso" role="status">
-          Mapa esquemático: não foi possível carregar a malha do IBGE.{' '}
+          {malha.formas.length ? 'Mapa esquemático: n' : 'N'}ão foi possível carregar o mapa.{' '}
           <button onClick={tentarDeNovo}>Tentar de novo</button>
         </p>
       )}
 
       {/* Ocupa o espaço que sobra na tela; o mapa se ajusta para caber inteiro. */}
       <div className="area-mapa">
-        {malha.status === 'carregando' ? (
+        {malha.status === 'carregando' || !tema ? (
           <p className="aviso" role="status">Carregando o mapa…</p>
         ) : (
-          <MapaBrasil
+          <Mapa
+            pais={pais}
             formas={malha.formas}
             tema={tema}
-            ativo={alvo?.uf ?? null}
+            ativo={alvo?.sigla ?? null}
             animar={!semMovimento}
-            aoPairar={(uf, x, y) => !folha && setPrevia(uf ? { uf, x, y } : null)}
-            aoEscolher={(uf, x, y) => setFixo({ uf, x, y })}
+            aoPairar={(sigla, x, y) => !folha && setPrevia(sigla ? { sigla, x, y } : null)}
+            aoEscolher={(sigla, x, y) => setFixo({ sigla, x, y })}
           />
         )}
       </div>
 
-      {alvo && (
-        <CardEstado
-          uf={alvo.uf}
+      {alvo && tema && (
+        <CardRegiao
+          sigla={alvo.sigla}
+          nome={nomeDe(alvo.sigla)}
           x={alvo.x}
           y={alvo.y}
           tema={tema}
@@ -96,7 +113,7 @@ export default function App() {
         />
       )}
 
-      <footer>Passe o mouse ou toque em um estado. Malha territorial: IBGE.</footer>
+      <footer>Passe o mouse ou toque em {artigo} {singular}. {pais.malha.creditos}</footer>
     </main>
   )
 }

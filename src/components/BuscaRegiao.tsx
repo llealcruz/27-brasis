@@ -1,24 +1,25 @@
 import { useState } from 'react'
-import { ESTADOS } from '../estados'
+import type { Pais } from '../types'
 
 const simples = (s: string) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase()
 
-export default function BuscaEstado({ aoEscolher }: { aoEscolher: (uf: string) => void }) {
+export default function BuscaRegiao({ pais, aoEscolher }: { pais: Pais; aoEscolher: (sigla: string) => void }) {
+  const { singular, artigo } = pais.divisao
   const [texto, setTexto] = useState('')
   const [aberto, setAberto] = useState(false)
   const [indice, setIndice] = useState(0)
   const q = simples(texto.trim())
   const lista = q
-    ? ESTADOS.filter((e) => simples(e.nome).includes(q) || e.uf.toLowerCase() === q)
-        .sort((a, b) => Number(b.uf.toLowerCase() === q) - Number(a.uf.toLowerCase() === q))
+    ? pais.regioes.filter((e) => simples(e.nome).includes(q) || e.sigla.toLowerCase() === q)
+        .sort((a, b) => Number(b.sigla.toLowerCase() === q) - Number(a.sigla.toLowerCase() === q))
         .slice(0, 6)
     : []
   const visivel = aberto && q.length > 0
 
-  function escolher(uf: string) {
+  function escolher(sigla: string) {
     setTexto('')
     setAberto(false)
-    aoEscolher(uf)
+    aoEscolher(sigla)
   }
 
   return (
@@ -26,12 +27,12 @@ export default function BuscaEstado({ aoEscolher }: { aoEscolher: (uf: string) =
       <input
         type="search"
         role="combobox"
-        aria-label="Buscar estado"
+        aria-label={`Buscar ${singular}`}
         aria-expanded={visivel}
         aria-controls="sugestoes"
         aria-autocomplete="list"
-        aria-activedescendant={visivel && lista[indice] ? `op-${lista[indice].uf}` : undefined}
-        placeholder="Buscar estado ou sigla"
+        aria-activedescendant={visivel && lista[indice] ? `op-${lista[indice].sigla}` : undefined}
+        placeholder={`Buscar ${singular} ou sigla`}
         autoComplete="off"
         value={texto}
         onChange={(e) => { setTexto(e.target.value); setIndice(0); setAberto(true) }}
@@ -39,7 +40,7 @@ export default function BuscaEstado({ aoEscolher }: { aoEscolher: (uf: string) =
         onKeyDown={(e) => {
           if (e.key === 'ArrowDown') { e.preventDefault(); setIndice((i) => Math.min(i + 1, lista.length - 1)) }
           else if (e.key === 'ArrowUp') { e.preventDefault(); setIndice((i) => Math.max(i - 1, 0)) }
-          else if (e.key === 'Enter' && lista[indice]) { e.preventDefault(); escolher(lista[indice].uf) }
+          else if (e.key === 'Enter' && lista[indice]) { e.preventDefault(); escolher(lista[indice].sigla) }
           else if (e.key === 'Escape') setAberto(false)
         }}
       />
@@ -47,17 +48,17 @@ export default function BuscaEstado({ aoEscolher }: { aoEscolher: (uf: string) =
         <ul id="sugestoes" role="listbox">
           {lista.map((e, i) => (
             <li
-              key={e.uf}
-              id={`op-${e.uf}`}
+              key={e.sigla}
+              id={`op-${e.sigla}`}
               role="option"
               aria-selected={i === indice}
               onPointerDown={(ev) => ev.preventDefault()}
-              onClick={() => escolher(e.uf)}
+              onClick={() => escolher(e.sigla)}
             >
-              {e.nome} <small>{e.uf}</small>
+              {e.nome} <small>{e.sigla}</small>
             </li>
           ))}
-          {!lista.length && <li className="vazio">Nenhum estado encontrado</li>}
+          {!lista.length && <li className="vazio">{artigo === 'uma' ? `Nenhuma ${singular} encontrada` : `Nenhum ${singular} encontrado`}</li>}
         </ul>
       )}
     </div>

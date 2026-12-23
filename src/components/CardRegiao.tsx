@@ -1,9 +1,9 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { porUf } from '../estados'
 import type { Tema } from '../types'
 
 interface Props {
-  uf: string
+  sigla: string
+  nome: string
   tema: Tema
   modo: 'previa' | 'fixo' | 'folha'
   x: number
@@ -11,11 +11,11 @@ interface Props {
   aoFechar: () => void
 }
 
-export default function CardEstado({ uf, tema, modo, x, y, aoFechar }: Props) {
+export default function CardRegiao({ sigla, nome, tema, modo, x, y, aoFechar }: Props) {
   const ref = useRef<HTMLDivElement>(null)
   const fechar = useRef<HTMLButtonElement>(null)
   const [pos, setPos] = useState({ left: 0, top: 0 })
-  const dado = tema.estados[uf]
+  const dado = tema.regioes[sigla]
   const categoria = tema.categorias[dado.categoria]
 
   // Posiciona perto do cursor sem sair da janela.
@@ -25,11 +25,11 @@ export default function CardEstado({ uf, tema, modo, x, y, aoFechar }: Props) {
     const left = x + 24 + w > innerWidth ? x - w - 24 : x + 24
     const top = Math.min(y - 40, innerHeight - h - 12)
     setPos({ left: Math.max(12, left), top: Math.max(12, top) })
-  }, [x, y, modo, uf, tema])
+  }, [x, y, modo, sigla, tema])
 
   useEffect(() => {
     if (modo !== 'previa') fechar.current?.focus({ preventScroll: true })
-  }, [modo, uf])
+  }, [modo, sigla])
 
   return (
     <>
@@ -40,7 +40,7 @@ export default function CardEstado({ uf, tema, modo, x, y, aoFechar }: Props) {
         style={modo === 'folha' ? undefined : pos}
         role={modo === 'previa' ? 'tooltip' : 'dialog'}
         aria-modal={modo === 'folha' || undefined}
-        aria-label={`${porUf[uf].nome} (${uf})`}
+        aria-label={`${nome} (${sigla})`}
         onKeyDown={(e) => {
           // Na folha inferior, o Tab circula dentro do card.
           if (modo !== 'folha' || e.key !== 'Tab') return
@@ -55,8 +55,8 @@ export default function CardEstado({ uf, tema, modo, x, y, aoFechar }: Props) {
           <button ref={fechar} className="fechar" onClick={aoFechar} aria-label="Fechar">×</button>
         )}
         <header>
-          <h2>{porUf[uf].nome}</h2>
-          <span>{uf}</span>
+          <h2>{nome}</h2>
+          <span>{sigla}</span>
         </header>
         <p className="chip"><i style={{ background: categoria.cor }} />{categoria.rotulo}</p>
         <p className="titulo">{dado.titulo}</p>

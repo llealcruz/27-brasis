@@ -1,4 +1,6 @@
 {
+  "nome": "Prato típico de cada estado",
+  "ordem": 4,
   "categorias": {
     "peixe": {
       "rotulo": "Peixes",
@@ -29,7 +31,7 @@
       "cor": "#d9d7d0"
     }
   },
-  "estados": {
+  "regioes": {
     "AC": {
       "categoria": "carne",
       "titulo": "Baixaria",

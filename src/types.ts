@@ -1,4 +1,25 @@
-export interface Estado { uf: string; codigo: string; nome: string }
+/** Um estado, província, distrito… do país. `codigo` liga a região à malha do mapa. */
+export interface Regiao { sigla: string; nome: string; codigo?: string }
+
+/** Conteúdo de paises/<id>/pais.json. Detalhes de cada campo em CONTRIBUTING.md. */
+export interface ConfigPais {
+  nome: string
+  titulo: string
+  descricao: string
+  padrao?: boolean
+  divisao: { singular: string; plural: string; artigo: 'um' | 'uma' }
+  malha: { chave: string; projecao?: 'plana' | 'mercator'; url?: string; creditos: string }
+  fundo?: string[]
+  regioes: Regiao[]
+  esquema?: Record<string, [number, number]>
+}
+
+export interface Pais extends ConfigPais {
+  id: string
+  bandeira: string
+  /** URL do paises/<id>/malha.geojson empacotado pelo Vite, se existir. */
+  malhaArquivo?: string
+}
 
 export interface Categoria { rotulo: string; cor: string }
 
@@ -11,9 +32,12 @@ export interface Dado {
   link: string
 }
 
-export interface DadosTema {
+/** Conteúdo de paises/<id>/temas/<tema>.json. */
+export interface ArquivoTema {
+  nome: string
+  ordem?: number
   categorias: Record<string, Categoria>
-  estados: Record<string, Dado>
+  regioes: Record<string, Dado>
 }
 
-export interface Tema extends DadosTema { id: string; nome: string }
+export interface Tema extends ArquivoTema { id: string }

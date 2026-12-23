@@ -1,0 +1,24 @@
+name: Validar
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    name: validar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Confere os JSON de paises/ (mensagens em português) e depois compila o site.
+      - run: npm run validar
+      - run: npx tsc --noEmit && npx vite build

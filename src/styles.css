@@ -15,8 +15,9 @@ body { margin: 0; overflow-x: hidden; }
 /* Fundo: azul nos cantos, verde no centro. */
 body::before, body::after { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; }
 body::before {
+  /* --fundo-cores vem do "fundo" do pais.json; o valor abaixo é o do Brasil. */
   background: radial-gradient(ellipse 78% 72% at 50% 56%,
-    #86c25c 0%, #62aa4b 30%, #43925a 52%, #2f7d84 68%, #2a639f 82%, #1d4a86 100%);
+    var(--fundo-cores, #86c25c 0%, #62aa4b 30%, #43925a 52%, #2f7d84 68%, #2a639f 82%, #1d4a86 100%));
 }
 /* Textura de grama: ruído esticado na vertical (folhas), só no miolo verde. */
 body::after {
@@ -30,7 +31,23 @@ body::after {
 main { max-width: 1100px; margin: 0 auto; padding: clamp(14px, 1.8vw, 20px) 20px 8px; text-align: center; }
 /* Cabeçalho e legenda ficam acima da caixa do mapa, que pode passar por baixo deles. */
 .topo, .legenda, .aviso { position: relative; z-index: 2; }
-h1 { margin: 0 0 10px; font-size: clamp(1.7rem, 3.4vw, 2.2rem); font-weight: 600; letter-spacing: -0.035em; line-height: 1.1; color: var(--sobre-fundo); text-shadow: 0 2px 14px rgb(0 30 10 / .35); }
+/* A bandeira fica à esquerda do título sem tirá-lo do centro. */
+/* z-index: o menu de países precisa ficar por cima do seletor de tema e da busca. */
+.marca { position: relative; z-index: 3; width: fit-content; margin: 0 auto 10px; }
+.pais { position: absolute; right: calc(100% + 12px); top: 50%; translate: 0 -50%; }
+.pais-botao { display: flex; align-items: center; gap: 6px; padding: 5px 8px 5px 6px; border: 0; border-radius: 10px; background: rgb(255 255 255 / .2); cursor: pointer; box-shadow: 0 2px 10px rgb(0 30 10 / .2); }
+.pais-botao:hover { background: rgb(255 255 255 / .32); }
+.pais-botao::after { content: ''; width: 6px; height: 6px; margin: -3px 2px 0; border: solid var(--sobre-fundo); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.pais img { display: block; width: 28px; height: 20px; object-fit: cover; border-radius: 3px; box-shadow: 0 0 0 1px rgb(0 0 0 / .15); }
+.pais-menu { position: absolute; z-index: 6; top: calc(100% + 8px); left: 0; min-width: 220px; padding: 6px; text-align: left; background: #fff; border: 1px solid var(--linha); border-radius: 14px; box-shadow: 0 16px 40px rgb(0 30 10 / .25); }
+.pais-menu ul { margin: 0; padding: 0; list-style: none; outline: none; }
+.pais-menu li { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 9px; cursor: pointer; font-size: .95rem; }
+.pais-menu li.ativo { background: #efece4; }
+.pais-menu li[aria-selected='true'] { font-weight: 600; }
+.pais-menu ul:focus-visible li.ativo { outline: 2px solid var(--tinta); outline-offset: -2px; }
+.pais-guia { display: block; margin-top: 4px; padding: 9px 10px; border-top: 1px solid var(--linha); font-size: .8rem; color: var(--suave); text-decoration: none; }
+.pais-guia:hover { color: var(--tinta); text-decoration: underline; }
+h1 { margin: 0; font-size: clamp(1.7rem, 3.4vw, 2.2rem); font-weight: 600; letter-spacing: -0.035em; line-height: 1.1; color: var(--sobre-fundo); text-shadow: 0 2px 14px rgb(0 30 10 / .35); }
 button, input, select { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--tinta); outline-offset: 2px; }
 
