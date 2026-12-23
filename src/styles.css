@@ -32,7 +32,8 @@ main { max-width: 1100px; margin: 0 auto; padding: clamp(14px, 1.8vw, 20px) 20px
 /* Cabeçalho e legenda ficam acima da caixa do mapa, que pode passar por baixo deles. */
 .topo, .legenda, .aviso { position: relative; z-index: 2; }
 /* A bandeira fica à esquerda do título sem tirá-lo do centro. */
-.marca { position: relative; width: fit-content; margin: 0 auto 10px; }
+/* z-index: o menu de países precisa ficar por cima do seletor de tema e da busca. */
+.marca { position: relative; z-index: 3; width: fit-content; margin: 0 auto 10px; }
 .pais { position: absolute; right: calc(100% + 12px); top: 50%; translate: 0 -50%; }
 .pais-botao { display: flex; align-items: center; gap: 6px; padding: 5px 8px 5px 6px; border: 0; border-radius: 10px; background: rgb(255 255 255 / .2); cursor: pointer; box-shadow: 0 2px 10px rgb(0 30 10 / .2); }
 .pais-botao:hover { background: rgb(255 255 255 / .32); }
