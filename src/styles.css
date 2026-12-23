@@ -27,29 +27,30 @@ body::after {
   mask-image: radial-gradient(ellipse 70% 66% at 50% 56%, #000 35%, transparent 80%);
 }
 
-main { max-width: 1100px; margin: 0 auto; padding: clamp(14px, 2vw, 22px) 20px 10px; text-align: center; }
-.topo { display: flex; flex-direction: column; align-items: center; gap: 12px; }
-h1 { margin: 0; font-size: clamp(1.9rem, 4vw, 2.4rem); white-space: nowrap; font-weight: 600; letter-spacing: -0.035em; line-height: 1.1; color: var(--sobre-fundo); text-shadow: 0 2px 14px rgb(0 30 10 / .35); }
+main { max-width: 1100px; margin: 0 auto; padding: clamp(14px, 1.8vw, 20px) 20px 8px; text-align: center; }
+/* Cabeçalho e legenda ficam acima da caixa do mapa, que pode passar por baixo deles. */
+.topo, .legenda, .aviso { position: relative; z-index: 2; }
+h1 { margin: 0 0 10px; font-size: clamp(1.7rem, 3.4vw, 2.2rem); font-weight: 600; letter-spacing: -0.035em; line-height: 1.1; color: var(--sobre-fundo); text-shadow: 0 2px 14px rgb(0 30 10 / .35); }
 button, input, select { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--tinta); outline-offset: 2px; }
 
 .controles { display: flex; flex-wrap: wrap; justify-content: center; align-items: end; gap: 12px; }
 .seletor { display: block; position: relative; width: min(520px, 100%); text-align: left; }
-.seletor span { position: absolute; z-index: 1; top: 7px; left: 21px; font-size: .68rem; font-weight: 500; color: var(--suave); pointer-events: none; }
-.seletor::after { content: ''; position: absolute; right: 24px; bottom: 24px; width: 8px; height: 8px; border: solid var(--tinta); border-width: 0 2px 2px 0; transform: rotate(45deg); pointer-events: none; }
+.seletor span { display: block; margin: 0 0 4px 16px; font-size: .7rem; font-weight: 500; color: var(--sobre-fundo); text-shadow: 0 1px 6px rgb(0 30 10 / .4); }
+.seletor::after { content: ''; position: absolute; right: 22px; bottom: 20px; width: 8px; height: 8px; border: solid var(--tinta); border-width: 0 2px 2px 0; transform: rotate(45deg); pointer-events: none; }
 .seletor select, .busca input {
-  width: 100%; height: 56px; border: 1px solid var(--linha); border-radius: 18px; background: #fff;
-  padding: 0 52px 0 20px; box-shadow: 0 10px 28px rgb(0 30 10 / .18); text-overflow: ellipsis;
+  width: 100%; height: 48px; border: 1px solid var(--linha); border-radius: 15px; background: #fff;
+  padding: 0 48px 0 18px; box-shadow: 0 10px 28px rgb(0 30 10 / .18); text-overflow: ellipsis;
 }
-.seletor select { appearance: none; padding-top: 16px; font-size: clamp(.95rem, 2.6vw, 1.15rem); font-weight: 500; cursor: pointer; }
+.seletor select { appearance: none; font-size: clamp(.92rem, 2.4vw, 1.05rem); font-weight: 500; cursor: pointer; }
 .busca { position: relative; width: min(280px, 100%); text-align: left; }
-.busca input { padding-right: 16px; font-size: 1rem; }
+.busca input { padding-right: 16px; font-size: .95rem; }
 .busca ul { position: absolute; z-index: 5; inset: calc(100% + 6px) 0 auto; margin: 0; padding: 6px; list-style: none; background: #fff; border: 1px solid var(--linha); border-radius: 16px; box-shadow: 0 16px 40px rgb(40 35 20 / .14); }
 .busca li { display: flex; justify-content: space-between; padding: 11px 14px; border-radius: 10px; cursor: pointer; }
 .busca li[aria-selected='true'], .busca li:hover { background: #efece4; }
 .busca .vazio { color: var(--suave); cursor: default; }
 
-.legenda { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; width: fit-content; max-width: 100%; margin: 12px auto 0; padding: 7px 18px; list-style: none; font-size: .84rem; color: var(--tinta); background: rgb(255 255 255 / .82); border-radius: 16px; box-shadow: 0 6px 20px rgb(0 30 10 / .15); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.legenda { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px; width: fit-content; max-width: 100%; margin: 10px auto 0; padding: 5px 16px; list-style: none; font-size: .8rem; color: var(--tinta); background: rgb(255 255 255 / .82); border-radius: 16px; box-shadow: 0 6px 20px rgb(0 30 10 / .15); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
 .legenda li, .chip { display: flex; align-items: center; gap: 8px; }
 .legenda i, .chip i { width: 12px; height: 12px; border-radius: 4px; box-shadow: inset 0 0 0 1px rgb(0 0 0 / .15); }
 
@@ -97,13 +98,17 @@ footer { margin-top: 4px; font-size: .78rem; color: var(--sobre-fundo); opacity:
 @media (min-width: 721px) {
   main { display: flex; flex-direction: column; height: 100dvh; min-height: 560px; }
   .area-mapa { flex: 1; min-height: 0; container-type: size; }
-  /* A inclinação 3D achata o mapa e deixa um vão vazio em cima: a caixa pode ser
-     ~10% maior que a área e sobe 5% para o desenho visível ocupar a altura toda. */
-  .palco { width: min(1060px, 100cqw, 100cqh * 1.1); translate: 0 -5%; }
-}
-/* Tela larga: título e campos numa linha só. */
-@media (min-width: 1100px) {
-  .topo { flex-direction: row; justify-content: center; gap: 28px; }
+  .area-mapa { justify-items: center; align-content: start; }
+  /* A inclinação 3D (28°, perspectiva proporcional ao tamanho) achata o desenho para
+     ~85% da altura da caixa, com um vão em cima (~12%). Por isso a caixa é ~12% mais
+     alta que a área (cabe até a inclinação de 24° do hover) e sobe para que o centro
+     do desenho visível (55% da caixa) fique no meio da área. */
+  .palco {
+    --lado: min(1060px, 100cqw, 100cqh * 1.1);
+    width: var(--lado);
+    margin-top: calc(50cqh - var(--lado) * .56);
+    perspective: calc(var(--lado) * 2.2);
+  }
 }
 
 @media (max-width: 720px) {
