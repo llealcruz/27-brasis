@@ -13,15 +13,14 @@
     "creditos": "Malha territorial: Instituto Geográfico Nacional (IGN), Argentina — CC BY."
   },
   "fundo": [
-    "#cfe7f8 0%",
-    "#a5d3f2 22%",
-    "#7db8e6 40%",
-    "#5b9bd6 54%",
-    "#3f7fc0 68%",
-    "#2c63a0 84%",
-    "#1f4c85 100%"
+    "#5fa6de 0%",
+    "#4b92d3 24%",
+    "#3a7dc2 44%",
+    "#2d67aa 62%",
+    "#22528f 80%",
+    "#163a6c 100%"
   ],
-  "textura": "nenhuma",
+  "textura": "sol",
   "regioes": [
     { "sigla": "CABA", "nome": "Cidade Autônoma de Buenos Aires", "codigo": "02" },
     { "sigla": "BA", "nome": "Província de Buenos Aires", "codigo": "06" },
