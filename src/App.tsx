@@ -53,7 +53,7 @@ export default function App() {
 
   return (
     <main>
-      <h1>O Brasil, estado por estado</h1>
+      <h1>27 Brasis</h1>
       <div className="controles">
         <SeletorTema temas={TEMAS} valor={temaId} aoMudar={setTemaId} />
         <BuscaEstado aoEscolher={buscar} />
