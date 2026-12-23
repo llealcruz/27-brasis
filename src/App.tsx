@@ -60,16 +60,18 @@ export default function App() {
       </div>
       <Legenda tema={tema} />
 
-      {malha.status === 'carregando' ? (
-        <p className="aviso" role="status">Carregando o mapa…</p>
-      ) : (
-        <>
-          {malha.status === 'erro' && (
-            <p className="aviso" role="status">
-              Mapa esquemático: não foi possível carregar a malha do IBGE.{' '}
-              <button onClick={tentarDeNovo}>Tentar de novo</button>
-            </p>
-          )}
+      {malha.status === 'erro' && (
+        <p className="aviso" role="status">
+          Mapa esquemático: não foi possível carregar a malha do IBGE.{' '}
+          <button onClick={tentarDeNovo}>Tentar de novo</button>
+        </p>
+      )}
+
+      {/* Ocupa o espaço que sobra na tela; o mapa se ajusta para caber inteiro. */}
+      <div className="area-mapa">
+        {malha.status === 'carregando' ? (
+          <p className="aviso" role="status">Carregando o mapa…</p>
+        ) : (
           <MapaBrasil
             formas={malha.formas}
             tema={tema}
@@ -78,8 +80,8 @@ export default function App() {
             aoPairar={(uf, x, y) => !folha && setPrevia(uf ? { uf, x, y } : null)}
             aoEscolher={(uf, x, y) => setFixo({ uf, x, y })}
           />
-        </>
-      )}
+        )}
+      </div>
 
       {alvo && (
         <CardEstado
