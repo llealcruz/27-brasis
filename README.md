@@ -1,4 +1,6 @@
-# O Brasil, estado por estado
+# 27 Brasis — o Brasil, estado por estado
+
+No ar em https://27brasis.com.br
 
 React + Vite + TypeScript. Requer Node 20.19+ (ou 22.12+).
 
