@@ -57,6 +57,28 @@ function acertarOrientacao(geo: { features: { geometry?: { type: string; coordin
   }
 }
 
+type Geo = { features: { properties?: Record<string, unknown>; geometry?: { type: string; coordinates: unknown } }[] }
+
+/** "encartes" do pais.json: leva a região (ex.: ilhas distantes) para perto do resto e a reduz,
+ *  antes de projetar. O centro da caixa da região vai para `mover`; o resto escala em volta dele. */
+function aplicarEncartes(geo: Geo, pais: Pais, siglaDe: (f: Geo['features'][number]) => string | undefined) {
+  const encartes = pais.encartes
+  if (!encartes) return
+  const pontos = (c: unknown): number[][] =>
+    typeof (c as unknown[])[0] === 'number' ? [c as number[]] : (c as unknown[]).flatMap(pontos)
+  for (const [sigla, { mover, escala = 1 }] of Object.entries(encartes)) {
+    const partes = geo.features.filter((f) => f.geometry && siglaDe(f) === sigla)
+    const todos = partes.flatMap((f) => pontos(f.geometry!.coordinates))
+    if (!todos.length) continue
+    const xs = todos.map((p) => p[0]), ys = todos.map((p) => p[1])
+    const cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2
+    for (const p of todos) {
+      p[0] = mover[0] + (p[0] - cx) * escala
+      p[1] = mover[1] + (p[1] - cy) * escala
+    }
+  }
+}
+
 async function carregar(pais: Pais): Promise<Forma[]> {
   const fontes = [pais.malhaArquivo, pais.malha.url].filter((u): u is string => !!u)
   const porCodigo = new Map(pais.regioes.map((r) => [r.codigo ?? r.sigla, r.sigla]))
@@ -65,6 +87,7 @@ async function carregar(pais: Pais): Promise<Forma[]> {
       const res = await fetch(url, { signal: AbortSignal.timeout(12000) })
       if (!res.ok) continue
       const geo = await res.json()
+      aplicarEncartes(geo, pais, (f) => porCodigo.get(String(f.properties?.[pais.malha.chave])))
       acertarOrientacao(geo)
       const tamanho: [number, number] = [LARGURA, ALTURA]
       const projecao = pais.malha.projecao === 'plana'

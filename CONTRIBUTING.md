@@ -142,6 +142,7 @@ paises/pt/
 | `fundo` | *(opcional)* Cores do fundo, do centro para as bordas, cada uma com sua posição. Sem este campo, o fundo é o do Brasil. Escolha cores que contrastem com as cores dos temas e deixem o título branco legível. |
 | `textura` | *(opcional)* A textura sobre o centro do fundo: `"grama"` (padrão, Brasil), `"sol"` (raios de sol com brilho dourado, Argentina), `"azulejo"` (padrão de azulejo, Portugal) ou `"nenhuma"`. |
 | `regioes` | Todas as regiões: `sigla` (curta, aparece no mapa), `nome` e `codigo` (o valor de `malha.chave` daquela região no GeoJSON). Sem `codigo`, vale a própria sigla. |
+| `encartes` | *(opcional)* Traz regiões distantes (ilhas) para perto do resto do país. Veja [Ilhas e regiões pequenas](#ilhas-e-regiões-pequenas). |
 | `esquema` | *(opcional)* Posições `[coluna, linha]` de um mapa de quadrados, mostrado se a malha não carregar. |
 | `padrao` | Só o Brasil tem `"padrao": true`: é o país que abre primeiro. |
 
@@ -165,6 +166,34 @@ como no caso de ilhas.
   em ~5%, depois *Export* em GeoJSON. O arquivo deve ficar com menos de 1,5 MB
   (o do Brasil tem ~100 KB).
 - Informe a fonte e a licença em `malha.creditos`.
+
+### Ilhas e regiões pequenas
+
+**Siglas e cliques são automáticos.** Quando a sigla não cabe dentro da
+região, o site a coloca numa etiqueta ao lado, ligada por uma linha. Já um
+arquipélago de ilhas miúdas ganha uma moldura em volta. Etiqueta e moldura são
+clicáveis. Não é preciso configurar nada.
+
+**Ilhas muito longe do continente:** use `encartes` no `pais.json`. Assim o
+mapa não fica minúsculo para caber o oceano entre o continente e as ilhas. Para
+cada região, pela `sigla`:
+
+```json
+"encartes": {
+  "AÇORES": { "mover": [-11.75, 41.15], "escala": 0.45 },
+  "MADEIRA": { "mover": [-11.2, 38.65], "escala": 0.95 }
+}
+```
+
+- `mover`: para onde vai o centro da região, em `[longitude, latitude]`
+  (longitude negativa = oeste; latitude negativa = sul). Escolha um ponto no mar
+  perto do continente; dá para pegar as coordenadas clicando com o botão
+  direito no Google Maps.
+- `escala`: *(opcional)* `1` mantém o tamanho real e `0.5` deixa a região com a
+  metade do tamanho.
+- O `malha.geojson` continua sendo a malha oficial, sem edição. Avise no
+  `malha.creditos` que as ilhas estão fora de posição e de escala, como faz
+  Portugal.
 
 ---
 

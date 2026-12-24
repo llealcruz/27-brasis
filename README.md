@@ -65,9 +65,9 @@ essa também falhar, mostra um mapa esquemático de quadrados, com um aviso.
 - Malha: distritos e regiões autónomas da DGT (Direção-Geral do Território),
   obtidos via geoBoundaries sob a licença ODbL 1.0. O arquivo derivado
   `paises/pt/malha.geojson` continua sob a ODbL. Foi simplificado com o
-  mapshaper, sem as Ilhas Selvagens, e os Açores e a Madeira foram
-  reposicionados e reduzidos (encartes), como nos mapas portugueses: não estão
-  na posição nem na escala reais.
+  mapshaper, sem as Ilhas Selvagens. No site, os Açores e a Madeira são
+  reposicionados e reduzidos pelos `encartes` do `pais.json`, como nos mapas
+  portugueses: não aparecem na posição nem na escala reais.
 - População: INE, Censos 2021 (soma dos concelhos de cada distrito; o total dá
   os 10.343.066 habitantes do país).
 - Patrimônio: Lista do Patrimônio Mundial da UNESCO. Nos distritos sem

@@ -42,7 +42,7 @@ function validarPais(id) {
   const rp = `${r}/pais.json`
   const p = lerJson(join(pasta, 'pais.json'), rp)
   if (!p) return null
-  camposExtras(p, ['nome', 'titulo', 'descricao', 'padrao', 'divisao', 'malha', 'fundo', 'textura', 'regioes', 'esquema'], rp)
+  camposExtras(p, ['nome', 'titulo', 'descricao', 'padrao', 'divisao', 'malha', 'fundo', 'textura', 'regioes', 'esquema', 'encartes'], rp)
   for (const c of ['nome', 'titulo', 'descricao']) {
     if (!texto(p[c])) erro(rp, `"${c}" é obrigatório (texto)`)
   }
@@ -98,6 +98,16 @@ function validarPais(id) {
     erro(rp, '"fundo" deve ser uma lista de cores do centro para as bordas, ex.: ["#86c25c 0%", "#1d4a86 100%"]')
   }
   if (p.textura !== undefined && !['grama', 'sol', 'azulejo', 'nenhuma'].includes(p.textura)) erro(rp, '"textura" deve ser "grama", "sol", "azulejo" ou "nenhuma"')
+  if (p.encartes !== undefined) {
+    if (!p.encartes || typeof p.encartes !== 'object' || Array.isArray(p.encartes)) erro(rp, '"encartes" deve ser um objeto, ex.: { "AÇORES": { "mover": [-11.75, 41.15], "escala": 0.45 } }')
+    else for (const [s, e] of Object.entries(p.encartes)) {
+      const re = `"encartes.${s}"`
+      if (!siglas.has(s)) erro(rp, `${re}: sigla desconhecida (use a "sigla" da região)`)
+      const [lon, lat] = Array.isArray(e?.mover) ? e.mover : []
+      if (e?.mover?.length !== 2 || !(Math.abs(lon) <= 180) || !(Math.abs(lat) <= 90)) erro(rp, `${re}: "mover" deve ser [longitude, latitude], ex.: [-11.75, 41.15]`)
+      if (e?.escala !== undefined && !(typeof e.escala === 'number' && e.escala > 0 && e.escala <= 5)) erro(rp, `${re}: "escala" deve ser um número entre 0 e 5 (1 = tamanho real)`)
+    }
+  }
   if (p.esquema !== undefined) {
     for (const [s, pos] of Object.entries(p.esquema)) {
       if (!siglas.has(s)) erro(rp, `"esquema" tem sigla desconhecida: ${s}`)
