@@ -5,6 +5,7 @@ import { useMalha } from './useMalha'
 import BuscaRegiao from './components/BuscaRegiao'
 import CardRegiao from './components/CardRegiao'
 import Legenda from './components/Legenda'
+import Apoio from './components/Apoio'
 import Mapa from './components/Mapa'
 import SeletorPais from './components/SeletorPais'
 import SeletorTema from './components/SeletorTema'
@@ -119,10 +120,13 @@ export default function App() {
 
       {/* No celular, os créditos ficam atrás de um botão para o rodapé caber numa linha. */}
       <footer>
-        {toque ? 'Toque' : 'Passe o mouse ou toque'} em {artigo} {singular}.{' '}
-        <span className="creditos">{pais.malha.creditos}</span>
-        <button type="button" className="creditos-botao" aria-expanded={creditos} onClick={() => setCreditos((v) => !v)}>Créditos</button>
+        <p className="rodape-texto">
+          {toque ? 'Toque' : 'Passe o mouse ou toque'} em {artigo} {singular}.{' '}
+          <span className="creditos">{pais.malha.creditos}</span>
+          <button type="button" className="creditos-botao" aria-expanded={creditos} onClick={() => setCreditos((v) => !v)}>Créditos</button>
+        </p>
         {creditos && <p className="creditos-pop" role="status">{pais.malha.creditos}</p>}
+        <Apoio bandeira={pais.bandeira} />
       </footer>
     </main>
   )

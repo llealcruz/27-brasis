@@ -179,7 +179,43 @@ button, input, select { font: inherit; color: inherit; }
 .card--folha { inset: auto 0 0; width: 100%; max-width: 560px; margin: 0 auto; max-height: 80dvh; border-radius: 26px 26px 0 0; padding-bottom: calc(28px + env(safe-area-inset-bottom)); animation: deslizar .3s cubic-bezier(.2, .8, .2, 1); }
 @keyframes deslizar { from { transform: translateY(100%); } }
 
-footer { position: relative; flex: none; margin-top: 4px; font-size: .78rem; color: var(--sobre-fundo); opacity: .9; text-shadow: 0 1px 6px rgb(0 30 10 / .5); }
+footer { position: relative; flex: none; display: flex; align-items: center; gap: 12px; margin-top: 4px; font-size: .78rem; color: var(--sobre-fundo); text-shadow: 0 1px 6px rgb(0 30 10 / .5); }
+.rodape-texto { flex: 1; min-width: 0; margin: 0; opacity: .9; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Apoio: um selo postal com a bandeira do país, levemente torto, que se endireita ao passar o mouse. */
+.selo { position: relative; flex: none; display: block; width: 40px; height: 32px; padding: 0; border: 0; background: none; cursor: pointer; transform: rotate(-7deg); transition: transform .35s cubic-bezier(.3, 1.6, .5, 1); filter: drop-shadow(0 2px 4px rgb(0 20 10 / .35)); }
+.selo svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.selo-carimbo { opacity: .5; }
+.selo:hover, .selo:focus-visible { transform: rotate(0) translateY(-3px) scale(1.12); }
+.selo:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 2px; }
+.selo-dica { position: absolute; right: 0; bottom: calc(100% + 10px); padding: 6px 10px; border-radius: 10px; background: #fff; color: var(--tinta); font-size: .76rem; font-weight: 600; white-space: nowrap; text-shadow: none; box-shadow: 0 8px 24px rgb(0 0 0 / .22); opacity: 0; transform: translateY(4px); transition: opacity .2s, transform .2s; pointer-events: none; }
+.selo:hover .selo-dica, .selo:focus-visible .selo-dica { opacity: 1; transform: none; }
+@media (hover: none) { .selo-dica { display: none; } }
+
+/* Cartão do PIX: no computador, perto do selo; no celular, uma folha que sobe de baixo. */
+.apoio { width: min(340px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); margin: auto 20px 64px auto; padding: 0; border: 1px solid var(--linha); border-radius: 22px; background: #fff; color: var(--tinta); text-shadow: none; box-shadow: 0 24px 60px rgb(40 30 10 / .25); overflow: auto; }
+.apoio[open] { animation: apoio-sobe .3s cubic-bezier(.2, .8, .2, 1); }
+.apoio::backdrop { background: rgb(25 22 15 / .35); }
+@keyframes apoio-sobe { from { opacity: 0; transform: translateY(16px) rotate(-2deg); } }
+.apoio-corpo { position: relative; padding: 24px; text-align: center; }
+.apoio h2 { margin: 0 0 8px; padding: 0 40px; font-size: 1.25rem; letter-spacing: -0.02em; }
+.apoio p { margin: 0 0 14px; font-size: .88rem; line-height: 1.5; }
+.apoio-qr { display: grid; place-items: center; width: 200px; aspect-ratio: 1; margin: 0 auto 12px; border: 1px solid var(--linha); border-radius: 14px; overflow: hidden; color: var(--suave); font-size: .8rem; }
+.apoio-qr svg { display: block; width: 100%; height: 100%; }
+.apoio .apoio-como { color: var(--suave); font-size: .8rem; }
+.apoio-copiar { width: 100%; height: 48px; margin-bottom: 10px; border: 0; border-radius: 14px; background: var(--tinta); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.apoio-copiar:active { transform: scale(.98); }
+.apoio .apoio-recebedor { margin: 0; padding-top: 12px; border-top: 1px solid var(--linha); color: var(--suave); font-size: .78rem; }
+/* No celular não dá para ler o QR da própria tela: fica só o Copia e Cola. */
+@media (hover: none) {
+  .apoio-qr, .apoio-como--qr { display: none; }
+}
+@media (max-width: 720px) {
+  .apoio { width: 100%; max-width: 560px; margin: auto auto 0; border-radius: 26px 26px 0 0; }
+  .apoio-corpo { padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+  .apoio[open] { animation: deslizar .3s cubic-bezier(.2, .8, .2, 1); }
+}
 
 /* Créditos: no computador ficam no rodapé; no celular, atrás do botão "Créditos". */
 .creditos-botao { display: none; padding: 2px 4px; border: 0; background: none; color: inherit; font-size: inherit; text-decoration: underline; cursor: pointer; }
@@ -202,6 +238,7 @@ footer { position: relative; flex: none; margin-top: 4px; font-size: .78rem; col
   .legenda { margin-top: 8px; gap: 2px 10px; padding: 4px 10px; font-size: .7rem; border-radius: 12px; }
   .legenda i { width: 10px; height: 10px; }
   footer { font-size: .72rem; }
+  .selo { width: 34px; height: 27px; }
   .creditos { display: none; }
   .creditos-botao { display: inline; }
   /* Inclinação menor (18°): o desenho achata menos, então a caixa quase não passa da área. */
