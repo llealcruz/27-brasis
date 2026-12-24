@@ -71,6 +71,11 @@ essa também falhar, mostra um mapa esquemático de quadrados, com um aviso.
   e as províncias de cada um. Escolhemos uma comida por província, de
   preferência uma que a fonte associa só àquela província. Santa Cruz vem da
   página "Degustar platos típicos de Santa Cruz", do mesmo portal.
+- Festas populares: o calendário oficial "Fiestas y eventos de Argentina", do
+  portal de turismo argentina.gob.ar, com uma Fiesta Nacional ou um festival
+  por província. O ano é o da edição que está no calendário. Quando a província
+  ou a cidade tem uma página oficial da festa, o card leva a ela. Nos outros
+  casos, leva ao calendário.
 
 ## Sobre os dados de Portugal
 

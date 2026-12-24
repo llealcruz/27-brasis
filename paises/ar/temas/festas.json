@@ -1,0 +1,224 @@
+{
+  "nome": "Festa popular de cada província",
+  "ordem": 5,
+  "categorias": {
+    "musica": {
+      "rotulo": "Música e dança",
+      "cor": "#f4d06f"
+    },
+    "producao": {
+      "rotulo": "Colheitas",
+      "cor": "#b9d77a"
+    },
+    "cultura": {
+      "rotulo": "Artesanato e coletividades",
+      "cor": "#d7b3e0"
+    },
+    "paisagem": {
+      "rotulo": "Neve, sol e trem",
+      "cor": "#8cc8e6"
+    },
+    "tradicao": {
+      "rotulo": "Tradição gaúcha",
+      "cor": "#d9a47e"
+    },
+    "carnaval": {
+      "rotulo": "Carnaval",
+      "cor": "#f2a999"
+    }
+  },
+  "regioes": {
+    "CABA": {
+      "categoria": "musica",
+      "titulo": "Tango BA — Festival e Mundial de Tango",
+      "resumo": "Orquestras, shows de dança, aulas e milongas reúnem grandes nomes e novas gerações do tango, entre agosto e setembro.",
+      "fonte": "Governo da Cidade de Buenos Aires (Turismo)",
+      "ano": "2026",
+      "link": "https://turismo.buenosaires.gob.ar/es/article/tango-ba-festival-y-mundial"
+    },
+    "BA": {
+      "categoria": "tradicao",
+      "titulo": "Fiesta Nacional de la Tradición",
+      "resumo": "Em novembro, San Antonio de Areco celebra a cultura gaúcha com desfile de paisanos, destrezas criollas, música folclórica, peñas e comidas típicas, no Parque Criollo Ricardo Güiraldes.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "CAT": {
+      "categoria": "cultura",
+      "titulo": "Fiesta Nacional del Poncho",
+      "resumo": "Desde 1954, em julho, a capital de Catamarca homenageia os tecidos artesanais com uma grande feira de ponchos, tapeçarias, cestaria, couro e joias.",
+      "fonte": "Governo de Catamarca (Fiesta del Poncho)",
+      "ano": "2027",
+      "link": "https://fiestadelponcho.gob.ar/la-fiesta-del-poncho-2027-ya-tiene-fecha-sera-del-16-al-25-de-julio/"
+    },
+    "CHA": {
+      "categoria": "cultura",
+      "titulo": "Fiesta Nacional del Arte Indígena",
+      "resumo": "Em Quitilipi, mais de 150 artesãos dos povos wichí, moqoit, qom e vilela expõem tecidos, entalhes, cerâmica e cestaria, com oficinas e música.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "CHU": {
+      "categoria": "paisagem",
+      "titulo": "Fiesta Nacional del Tren a Vapor",
+      "resumo": "Em El Maitén, a festa tem passeios no trem a vapor, visitas às oficinas ferroviárias e ao museu, destrezas criollas e desfile de carros alegóricos.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2027",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "CBA": {
+      "categoria": "musica",
+      "titulo": "Festival Nacional de Folklore de Cosquín",
+      "resumo": "Em janeiro, artistas de todo o país passam nove noites de música e dança folclórica em Cosquín.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2027",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "COR": {
+      "categoria": "musica",
+      "titulo": "Fiesta Nacional del Chamamé",
+      "resumo": "Em janeiro, o anfiteatro Cocomarola, em Corrientes, passa vários dias ao som do chamamé, ritmo do Litoral argentino, do Paraguai e do sul do Brasil.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2027",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "ER": {
+      "categoria": "carnaval",
+      "titulo": "Carnaval del País",
+      "resumo": "Em Gualeguaychú, o maior espetáculo a céu aberto da Argentina: comparsas desfilam no corsódromo com tambores, plumas e lantejoulas, de janeiro a fevereiro.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2027",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "FOR": {
+      "categoria": "producao",
+      "titulo": "Fiesta Nacional del Pomelo",
+      "resumo": "Festa do pomelo (toranja) em Laguna Blanca, em setembro, com shows, tropilhas, destrezas gaúchas e feira de comidas e artesanato.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "JUJ": {
+      "categoria": "musica",
+      "titulo": "Fiesta Nacional de los Estudiantes",
+      "resumo": "Por duas semanas de setembro, os colégios de Jujuy disputam concursos de dança e de torcida, e é eleita a rainha nacional dos estudantes.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "LP": {
+      "categoria": "producao",
+      "titulo": "Fiesta Nacional de la Sal",
+      "resumo": "Celebra o sal tirado da Laguna Colorada Grande, em General San Martín, a Capital Nacional do Sal. Feita desde 1996, virou festa nacional em 2022.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2027",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "LR": {
+      "categoria": "carnaval",
+      "titulo": "Fiesta Nacional de la Chaya",
+      "resumo": "Carnaval ancestral de fevereiro, com música, farinha e manjericão. Lembra a lenda da jovem Chaya, que volta todo ano como orvalho para apagar o fogo de Pujllay.",
+      "fonte": "Governo de La Rioja (Turismo)",
+      "ano": "2027",
+      "link": "https://turismo.larioja.gob.ar/agenda-eventos/fiesta-nacional-de-la-chaya/"
+    },
+    "MZA": {
+      "categoria": "producao",
+      "titulo": "Fiesta Nacional de la Vendimia",
+      "resumo": "A festa da colheita da uva junta música, teatro e dança num espetáculo conhecido no mundo todo, entre fevereiro e março.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina",
+      "ano": "2026",
+      "link": "https://argentina.gob.ar/jefatura/turismo/viaja-por-argentina/celebrar-la-vendimia-en-mendoza"
+    },
+    "MIS": {
+      "categoria": "cultura",
+      "titulo": "Fiesta Nacional del Inmigrante",
+      "resumo": "Em setembro, grupos de dança das coletividades de imigrantes e artistas de vários países se apresentam em Oberá, com artesãos de todo o país.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "NQN": {
+      "categoria": "musica",
+      "titulo": "Fiesta Nacional de la Confluencia",
+      "resumo": "Homenagem à cidade de Neuquén, no encontro dos rios Limay e Neuquén, com milhares de pessoas cantando e dançando em fevereiro.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2027",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "RN": {
+      "categoria": "paisagem",
+      "titulo": "Fiesta Nacional de la Nieve",
+      "resumo": "A festa de inverno de Bariloche tem corrida de garçons, concursos de tortas e de pulôver, esculturas de gelo e a eleição da Rainha Nacional da Neve, em agosto.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "SAL": {
+      "categoria": "musica",
+      "titulo": "Serenata a Cafayate",
+      "resumo": "O festival folclórico mais importante de Salta, realizado desde 1974 numa bodega de Cafayate, no coração dos Vales Calchaquíes, em fevereiro.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2027",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "SJ": {
+      "categoria": "paisagem",
+      "titulo": "Fiesta Nacional del Sol",
+      "resumo": "Três dias de shows, comidas e cultura em San Juan, em novembro.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "SL": {
+      "categoria": "musica",
+      "titulo": "Fiesta Nacional de la Calle Angosta",
+      "resumo": "Em janeiro, Villa Mercedes celebra a música cuyana, com tonadas, gatos, valsas e cuecas em homenagem aos folcloristas.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2027",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "SC": {
+      "categoria": "tradicao",
+      "titulo": "Fiesta Nacional del Lago Argentino",
+      "resumo": "Festa de El Calafate com asado criollo, destrezas gaúchas, peña folclórica, tango e shows no Anfiteatro do Bosque, em fevereiro.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "SF": {
+      "categoria": "cultura",
+      "titulo": "Fiesta Nacional de Colectividades",
+      "resumo": "Em Rosário, mais de 40 estandes de comidas e bebidas típicas das coletividades de imigrantes e danças do mundo inteiro, no Parque Nacional à Bandeira.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "SE": {
+      "categoria": "musica",
+      "titulo": "Festival Nacional de la Chacarera",
+      "resumo": "Nos primeiros dias de janeiro, milhares de santiagueños voltam para casa para celebrar a chacarera, ritmo da sua terra que ganhou o mundo.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2027",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "TF": {
+      "categoria": "paisagem",
+      "titulo": "Fiesta Nacional de la Noche más Larga",
+      "resumo": "Ushuaia celebra o solstício de inverno, em 21 de junho, a noite mais longa do ano, com música, shows e comida na paisagem nevada.",
+      "fonte": "Argentina.gob.ar — Fiestas y eventos de Argentina",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/fiestas-y-eventos-de-argentina"
+    },
+    "TUC": {
+      "categoria": "producao",
+      "titulo": "Fiesta Nacional de la Empanada",
+      "resumo": "Em setembro, Famaillá faz a festa mais saborosa de Tucumán, com empanadas, música ao vivo e shows.",
+      "fonte": "Governo de Tucumán (Tucumán Turismo)",
+      "ano": "2026",
+      "link": "https://www.tucumanturismo.gob.ar/eventos/evento?id=2118"
+    }
+  }
+}
