@@ -1,0 +1,408 @@
+{
+  "nome": "Prato típico de cada província",
+  "ordem": 4,
+  "categorias": {
+    "nabe": {
+      "rotulo": "Sopas e ensopados",
+      "cor": "#f2a999"
+    },
+    "sushi": {
+      "rotulo": "Sushi e arroz",
+      "cor": "#d7b3e0"
+    },
+    "men": {
+      "rotulo": "Udon e soba",
+      "cor": "#f4d06f"
+    },
+    "mar": {
+      "rotulo": "Peixes e frutos do mar",
+      "cor": "#8cc8e6"
+    },
+    "carne": {
+      "rotulo": "Carnes",
+      "cor": "#d9a47e"
+    },
+    "mochi": {
+      "rotulo": "Mochi, legumes e outros",
+      "cor": "#b9d77a"
+    }
+  },
+  "regioes": {
+    "HOK": {
+      "categoria": "carne",
+      "titulo": "Jingisukan",
+      "resumo": "Carneiro grelhado com cebola, broto de feijão e pimentão. Nasceu com a criação de ovelhas em Hokkaido no começo do século XX e hoje é famoso no Japão inteiro.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/5971/index.html"
+    },
+    "AOM": {
+      "categoria": "nabe",
+      "titulo": "Senbei-jiru",
+      "resumo": "Sopa com pedaços da bolacha nanbu senbei, frango e legumes, de Hachinohe. A bolacha era comida de reserva nos anos em que o frio estragava o arroz.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1099/index.html"
+    },
+    "IWT": {
+      "categoria": "nabe",
+      "titulo": "Hittsumi",
+      "resumo": "Massa de farinha rasgada à mão e cozida numa sopa com legumes e frango ou peixe de rio. Substituía o arroz nos anos de colheita ruim.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/869/index.html"
+    },
+    "MYG": {
+      "categoria": "mochi",
+      "titulo": "Zunda mochi",
+      "resumo": "Mochi coberto com uma pasta doce de edamame. Uma das lendas diz que o senhor feudal Date Masamune amassou os grãos com o cabo da espada.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1153/index.html"
+    },
+    "AKT": {
+      "categoria": "nabe",
+      "titulo": "Kiritanpo-nabe",
+      "resumo": "Arroz amassado em espetos, assado e cortado, cozido num caldo de frango com legumes. Vem dos lenhadores e carvoeiros de Odate e Kazuno.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/2602/index.html"
+    },
+    "YGT": {
+      "categoria": "nabe",
+      "titulo": "Imoni",
+      "resumo": "Ensopado de taro com carne, konjac e cebolinha. Nasceu por volta de 1650 com os barqueiros do rio Mogami, que cozinhavam na margem enquanto esperavam a carga.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/553/index.html"
+    },
+    "FKS": {
+      "categoria": "nabe",
+      "titulo": "Kozuyu",
+      "resumo": "Caldo de vieira com taro, cogumelos e legumes, servido nas tigelas laqueadas de Aizu. Não pode faltar em casamentos e banquetes.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/983/index.html"
+    },
+    "IBR": {
+      "categoria": "mar",
+      "titulo": "Tamboril com missô (ankou no tomo-zu)",
+      "resumo": "Tamboril cozido, servido com um molho de missô e vinagre feito com o fígado do próprio peixe. No período Edo, o tamboril era iguaria presenteada ao xogum.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/6481/index.html"
+    },
+    "TCG": {
+      "categoria": "nabe",
+      "titulo": "Shimotsukare",
+      "resumo": "Daikon ralado, soja, cabeça de salmão salgado e borra de saquê, cozidos com as sobras do Ano-Novo. Era oferenda ao santuário Inari.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1297/index.html"
+    },
+    "GNM": {
+      "categoria": "men",
+      "titulo": "Okkirikomi",
+      "resumo": "Massa larga de trigo cozida com legumes e cogumelos. Gunma é um dos maiores produtores de trigo do Japão, e a província registrou o prato como patrimônio cultural em 2014.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1255/index.html"
+    },
+    "STM": {
+      "categoria": "men",
+      "titulo": "Hiyashiru udon",
+      "resumo": "Udon mergulhado numa sopa fria de missô com legumes moídos no pilão. Alimentava os agricultores no calor do verão.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1240/index.html"
+    },
+    "CHB": {
+      "categoria": "sushi",
+      "titulo": "Futomaki-zushi",
+      "resumo": "Sushi enrolado, grosso e colorido, feito nas casas de agricultores desde o fim do século XVIII. Não falta em festivais e celebrações.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1166/index.html"
+    },
+    "TKY": {
+      "categoria": "sushi",
+      "titulo": "Fukagawa-meshi",
+      "resumo": "Arroz com vôngoles cozidos no missô, do bairro de Fukagawa. Lembra a época em que a baía de Tóquio era cheia de mariscos.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1105/index.html"
+    },
+    "KNG": {
+      "categoria": "mochi",
+      "titulo": "Herahera dango",
+      "resumo": "Bolinho achatado de farinha de trigo e de arroz, com doce de feijão. Em Sashima, Yokosuka, é oferecido no festival de barcos do verão, que vem do período Edo.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1074/index.html"
+    },
+    "NGT": {
+      "categoria": "nabe",
+      "titulo": "Noppe",
+      "resumo": "Taro, cogumelos, legumes e vieira cozidos num caldo engrossado. É prato de Ano-Novo e de festas, e antigamente a panela era guardada na neve, como numa geladeira.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/noppe_niigata.html"
+    },
+    "TYM": {
+      "categoria": "sushi",
+      "titulo": "Masu-zushi",
+      "resumo": "Truta sobre arroz avinagrado, prensada numa caixa redonda forrada com folhas de bambu. Ficou famosa no Japão inteiro como marmita vendida nas estações de trem.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/6192/index.html"
+    },
+    "IKW": {
+      "categoria": "carne",
+      "titulo": "Jibu-ni",
+      "resumo": "Pato ou frango passado na farinha e cozido com fu (glúten de trigo) e legumes. Prato do antigo domínio de Kaga, comido pelo menos desde o período Edo.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/490/index.html"
+    },
+    "FKI": {
+      "categoria": "men",
+      "titulo": "Oroshi soba",
+      "resumo": "Soba com daikon ralado, flocos de bonito e cebolinha. É servida no fim dos casamentos e na virada do ano.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/5753/index.html"
+    },
+    "YMN": {
+      "categoria": "men",
+      "titulo": "Hōtō",
+      "resumo": "Massa larga de trigo cozida com abóbora e legumes num caldo de missô. Era o alimento básico nas montanhas, onde não dava para plantar arroz.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/houtou_yama_nashi.html"
+    },
+    "NGN": {
+      "categoria": "mochi",
+      "titulo": "Oyaki",
+      "resumo": "Bolinho de massa de trigo e trigo-sarraceno, recheado com legumes ou doce de feijão e assado. Substituía o arroz nas montanhas frias de Nagano.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/6480/index.html"
+    },
+    "GIF": {
+      "categoria": "mochi",
+      "titulo": "Hoba miso",
+      "resumo": "Missô caseiro grelhado sobre uma grande folha seca de magnólia (hoba). Nasceu com os lenhadores da região de Hida-Takayama.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/3056/index.html"
+    },
+    "SZK": {
+      "categoria": "mar",
+      "titulo": "Kakiage de camarão sakura",
+      "resumo": "Fritura de camarões sakura, que no Japão só são pescados na baía de Suruga. Vai sozinha ou sobre arroz, soba ou udon.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/7049/index.html"
+    },
+    "AIC": {
+      "categoria": "men",
+      "titulo": "Miso-nikomi udon",
+      "resumo": "Udon grosso cozido no caldo de missô vermelho Hatcho, com ovo e frango. A massa vai sem sal para não amolecer na panela.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/5675/index.html"
+    },
+    "MIE": {
+      "categoria": "sushi",
+      "titulo": "Tekone-zushi",
+      "resumo": "Bonito ou atum temperado e misturado com a mão no arroz avinagrado. Nasceu com os pescadores, que preparavam o peixe no próprio barco.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/813/index.html"
+    },
+    "SIG": {
+      "categoria": "sushi",
+      "titulo": "Funazushi",
+      "resumo": "Carpa do lago Biwa fermentada com arroz, uma das formas mais antigas de sushi. A fermentação amolece até as espinhas.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1943/index.html"
+    },
+    "KYT": {
+      "categoria": "mochi",
+      "titulo": "Dengaku de berinjela Kamo",
+      "resumo": "Berinjela Kamo, redonda e firme, cozida no óleo e coberta com missô adocicado. Em Quioto, é chamada de \"rainha das berinjelas\".",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/5773/index.html"
+    },
+    "OSK": {
+      "categoria": "sushi",
+      "titulo": "Hako-zushi",
+      "resumo": "Sushi prensado em caixa, com pargo, camarão e enguia-do-mar. No período Meiji, ficou popular como marmita para os intervalos do teatro.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/4789/index.html"
+    },
+    "HYG": {
+      "categoria": "mar",
+      "titulo": "Ikanago no kugi-ni",
+      "resumo": "Filhotes do peixe ikanago cozidos em shoyu, açúcar e gengibre até parecerem pregos tortos, daí o nome. O cheiro nas ruas anuncia a primavera.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/765/index.html"
+    },
+    "NAR": {
+      "categoria": "sushi",
+      "titulo": "Kakinoha-zushi",
+      "resumo": "Cavala salgada e arroz avinagrado embrulhados em folha de caqui. O peixe vinha de Wakayama pelas montanhas, e o sushi virou comida de festival.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/750/index.html"
+    },
+    "WKY": {
+      "categoria": "sushi",
+      "titulo": "Mehari-zushi",
+      "resumo": "Bolinho de arroz embrulhado em folhas de mostarda em conserva. Era o almoço prático de pescadores e lenhadores do sul da província.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/745/index.html"
+    },
+    "TTR": {
+      "categoria": "mar",
+      "titulo": "Sopa de caranguejo (oyagani)",
+      "resumo": "Sopa de missô com a fêmea do caranguejo-das-neves, cheia de ovas, e daikon. Só existe em novembro e dezembro, na temporada do caranguejo.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/oyagani_no_miso_shiru_tottori.html"
+    },
+    "SMN": {
+      "categoria": "men",
+      "titulo": "Izumo soba",
+      "resumo": "Soba escura, feita com o grão moído inteiro, com casca. É uma das três sobas mais famosas do Japão.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/4948/index.html"
+    },
+    "OKY": {
+      "categoria": "sushi",
+      "titulo": "Bara-zushi",
+      "resumo": "Sushi festivo com mais de dez peixes e legumes misturados no arroz. Nasceu para contornar uma lei do período Edo que limitava as refeições a um só acompanhamento.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/41_1_okayama.html"
+    },
+    "HRS": {
+      "categoria": "mar",
+      "titulo": "Kaki no dote-nabe",
+      "resumo": "Ostras e tofu cozidos numa panela com a borda coberta de missô, que vai se misturando ao caldo. Hiroshima produz mais da metade das ostras do Japão.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/42_4_hiroshima.html"
+    },
+    "YMG": {
+      "categoria": "sushi",
+      "titulo": "Iwakuni-zushi",
+      "resumo": "Sushi prensado em camadas, com peixe, ovo, cogumelos e raiz de lótus. Era o preferido dos senhores do domínio de Iwakuni no período Edo.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1635/index.html"
+    },
+    "TKS": {
+      "categoria": "nabe",
+      "titulo": "Sobagome zōsui",
+      "resumo": "Grãos de trigo-sarraceno cozidos com legumes num caldo. Diz a lenda que os guerreiros Heike, refugiados nas montanhas de Iya, trouxeram o costume.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/704/index.html"
+    },
+    "KGW": {
+      "categoria": "nabe",
+      "titulo": "An-mochi zōni",
+      "resumo": "Sopa de missô branco com mochi recheado de doce de feijão. Nasceu quando o açúcar era raro e só se usava uma vez por ano, no Ano-Novo.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/685/index.html"
+    },
+    "EHM": {
+      "categoria": "sushi",
+      "titulo": "Tai-meshi",
+      "resumo": "Arroz com pargo: cozido inteiro com o arroz no norte da província, ou cru e temperado sobre o arroz quente em Uwajima.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/656/index.html"
+    },
+    "KOC": {
+      "categoria": "mar",
+      "titulo": "Katsuo no tataki",
+      "resumo": "Bonito selado por fora e servido com alho e cebolinha. Era comida de pescador a bordo e hoje é conhecido no Japão inteiro.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/357/index.html"
+    },
+    "FKO": {
+      "categoria": "nabe",
+      "titulo": "Mizutaki",
+      "resumo": "Frango cozido com os ossos num caldo, com legumes e molho ponzu. Não falta no encerramento do festival Hakata Gion Yamakasa.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1426/index.html"
+    },
+    "SAG": {
+      "categoria": "sushi",
+      "titulo": "Suko-zushi",
+      "resumo": "Sushi em caixa com ingredientes do mar e da montanha, de Shiraishi. Nasceu há mais de 500 anos como oferenda dos agricultores ao senhor local.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/3344/index.html"
+    },
+    "NGS": {
+      "categoria": "nabe",
+      "titulo": "Gu-zōni",
+      "resumo": "Sopa de mochi com muitos ingredientes, servida na panela de barro. Diz a lenda que nasceu na Rebelião de Shimabara, em 1637.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/297/index.html"
+    },
+    "KMM": {
+      "categoria": "mochi",
+      "titulo": "Karashi renkon",
+      "resumo": "Raiz de lótus recheada com missô e mostarda, empanada e frita. Teria sido criada para o senhor do clã Hosokawa e ficou em segredo até o período Meiji.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/270/index.html"
+    },
+    "OIT": {
+      "categoria": "nabe",
+      "titulo": "Dango-jiru",
+      "resumo": "Tiras de massa de trigo esticadas à mão e cozidas com legumes num caldo de missô. Substituía o arroz, pouco cultivado no planalto de Oita.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/330/index.html"
+    },
+    "MYZ": {
+      "categoria": "nabe",
+      "titulo": "Hiyajiru",
+      "resumo": "Sopa fria de missô com peixe, tofu, pepino e shiso, servida sobre arroz com cevada. Dava energia aos agricultores no verão.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/4019/index.html"
+    },
+    "KGS": {
+      "categoria": "sushi",
+      "titulo": "Keihan",
+      "resumo": "Arroz coberto com frango desfiado, cogumelos, ovo e casca de tangerina, regado com caldo de frango. Vem das ilhas Amami.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/149/index.html"
+    },
+    "OKN": {
+      "categoria": "mochi",
+      "titulo": "Gōyā chanpurū",
+      "resumo": "Melão-de-são-caetano (goya) refogado com tofu de Okinawa e ovo. É a chanpurū mais popular, em Okinawa e no resto do Japão.",
+      "fonte": "MAFF (Ministério da Agricultura do Japão) — 100 pratos regionais selecionados",
+      "ano": "2007",
+      "link": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/3951/index.html"
+    }
+  }
+}

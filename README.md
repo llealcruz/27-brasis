@@ -106,3 +106,9 @@ essa também falhar, mostra um mapa esquemático de quadrados, com um aviso.
 - Produtos: um produto por província do registro de Indicação Geográfica do
   Ministério da Agricultura do Japão (MAFF), com o número e o ano do registro.
   Saitama, Chiba e Kanagawa ainda não têm produto registrado.
+- Prato típico: um prato por província, escolhido entre os "100 pratos
+  regionais selecionados" (農山漁村の郷土料理百選) que o MAFF escolheu em 2007.
+  O link leva à página do prato no banco "Our Regional Cuisines" (うちの郷土料理)
+  do MAFF, em inglês quando existe e em japonês nos demais casos. Quando um prato da seleção já
+  estava no tema de produtos (Inaniwa udon, shijimi, Miwa somen, fugu de
+  Shimonoseki) ou não tinha página no banco, usamos o outro prato da seleção.
