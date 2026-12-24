@@ -82,6 +82,13 @@ essa também falhar, mostra um mapa esquemático de quadrados, com um aviso.
   Áreas Protegidas (ICNF).
 - Produtos: um produto DOP ou IGP por distrito, com o ano de registro no
   eAmbrosia, o registro de indicações geográficas da Comissão Europeia.
+- Prato típico: um prato cozinhado por distrito. Ficam de fora os produtos
+  do tema de produtos, como queijos, doces e vinhos. As fontes são oficiais:
+  câmaras municipais, entidades regionais de turismo (Turismo Centro de
+  Portugal, Turismo do Algarve, Visit Lisboa, Visit Azores, Visit Madeira), o
+  catálogo de Produtos Tradicionais Portugueses da DGADR e a Comissão
+  Europeia, no caso das Especialidades Tradicionais Garantidas. Quatro
+  distritos ficaram sem ano, porque as páginas oficiais deles não mostram data.
 
 ## Sobre os dados do Japão
 
