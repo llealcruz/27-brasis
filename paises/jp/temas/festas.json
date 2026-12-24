@@ -1,0 +1,404 @@
+{
+  "nome": "Festival típico de cada província",
+  "ordem": 5,
+  "categorias": {
+    "carros": {
+      "rotulo": "Carros alegóricos e mikoshi",
+      "cor": "#f2a999"
+    },
+    "danca": {
+      "rotulo": "Danças",
+      "cor": "#f4d06f"
+    },
+    "ritual": {
+      "rotulo": "Rituais e tradições antigas",
+      "cor": "#d7b3e0"
+    },
+    "luz": {
+      "rotulo": "Fogo, lanternas e enfeites",
+      "cor": "#8cc8e6"
+    },
+    "estacao": {
+      "rotulo": "Neve e flores",
+      "cor": "#b9d77a"
+    }
+  },
+  "regioes": {
+    "HOK": {
+      "categoria": "estacao",
+      "titulo": "Festival da Neve de Sapporo",
+      "resumo": "Esculturas gigantes de neve e gelo no Parque Odori, todo mês de fevereiro. Começou em 1950 com seis esculturas feitas por estudantes e hoje recebe mais de 2 milhões de visitantes.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/473/"
+    },
+    "AOM": {
+      "categoria": "luz",
+      "titulo": "Nebuta de Aomori",
+      "resumo": "Carros com enormes lanternas de papel em forma de guerreiros e lendas desfilam pela cidade à noite, no começo de agosto, ao som de tambores e flautas.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/465/"
+    },
+    "IWT": {
+      "categoria": "danca",
+      "titulo": "Sansa Odori de Morioka",
+      "resumo": "De 1º a 4 de agosto, milhares de dançarinos e tocadores de taiko desfilam por Morioka. Está no Guinness como o maior desfile de taiko do mundo.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/489/"
+    },
+    "MYG": {
+      "categoria": "luz",
+      "titulo": "Tanabata de Sendai",
+      "resumo": "O maior Tanabata do Japão: de 6 a 8 de agosto, as galerias de Sendai se enchem de enfeites de papel feitos à mão, com fitas de até 5 metros. Recebe mais de 2 milhões de pessoas.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/423/"
+    },
+    "AKT": {
+      "categoria": "luz",
+      "titulo": "Kanto de Akita",
+      "resumo": "Jovens equilibram varas de bambu de 12 metros, com 46 lanternas e até 50 kg, só na mão, no ombro ou na testa. É uma prece por boa colheita, em agosto.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/1829/"
+    },
+    "YGT": {
+      "categoria": "danca",
+      "titulo": "Hanagasa de Yamagata",
+      "resumo": "Cerca de 10 mil dançarinos desfilam com chapéus de palha enfeitados com flores de cártamo, o símbolo da província. Acontece de 5 a 7 de agosto, desde 1965.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/476/"
+    },
+    "FKS": {
+      "categoria": "ritual",
+      "titulo": "Soma Nomaoi",
+      "resumo": "Centenas de cavaleiros com armaduras de samurai desfilam, correm e disputam bandeiras lançadas ao céu, em Minamisoma, no fim de maio.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/1740/"
+    },
+    "IBR": {
+      "categoria": "estacao",
+      "titulo": "Festival das ameixeiras de Mito",
+      "resumo": "No fim do inverno, o jardim Kairakuen, um dos três mais famosos do Japão, floresce com milhares de ameixeiras, entre fevereiro e março.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/1466/"
+    },
+    "TCG": {
+      "categoria": "ritual",
+      "titulo": "Festival de primavera do Toshogu de Nikko",
+      "resumo": "Em maio, mais de mil pessoas vestidas de samurai desfilam pelo santuário onde está o xogum Tokugawa Ieyasu, numa procissão que vem do período Edo.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/296/"
+    },
+    "GNM": {
+      "categoria": "danca",
+      "titulo": "Kiryu Yagibushi",
+      "resumo": "Grande festa de verão de Kiryu, com o povo dançando em roda ao som do yagibushi, canção folclórica de Gunma, nas noites de agosto.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/306/"
+    },
+    "STM": {
+      "categoria": "carros",
+      "titulo": "Festival de Kawagoe",
+      "resumo": "Carros alegóricos enfeitados com bonecos gigantes desfilam pela cidade, chamada de \"pequena Edo\", e se enfrentam em duelos de música. É Patrimônio Imaterial da Humanidade.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/325/"
+    },
+    "CHB": {
+      "categoria": "carros",
+      "titulo": "Grande festival de Sawara",
+      "resumo": "Carros alegóricos com bonecos enormes percorrem as ruas e canais da antiga cidade comercial de Sawara. Faz parte dos festivais de carros que a UNESCO inscreveu em 2016.",
+      "fonte": "UNESCO — Patrimônio Cultural Imaterial da Humanidade",
+      "ano": "2016",
+      "link": "https://ich.unesco.org/en/RL/yama-hoko-yatai-float-festivals-in-japan-01059"
+    },
+    "TKY": {
+      "categoria": "carros",
+      "titulo": "Sanja Matsuri",
+      "resumo": "No terceiro fim de semana de maio, cerca de cem mikoshi (santuários portáteis) são carregados pelas ruas de Asakusa. É uma das três grandes festas de Tóquio.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/1705/"
+    },
+    "KNG": {
+      "categoria": "ritual",
+      "titulo": "Festival de Kamakura",
+      "resumo": "Em abril, o santuário Tsurugaoka Hachimangu tem desfiles e yabusame, o tiro com arco a cavalo dos antigos samurais.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/1587/"
+    },
+    "NGT": {
+      "categoria": "luz",
+      "titulo": "Fogos de artifício de Nagaoka",
+      "resumo": "Um dos três maiores espetáculos de fogos do Japão, à beira do rio Shinano, em agosto. Começou em 1946 para lembrar os mortos da Segunda Guerra.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/256/"
+    },
+    "TYM": {
+      "categoria": "danca",
+      "titulo": "Owara Kaze no Bon",
+      "resumo": "Nos três primeiros dias de setembro, dançarinos com chapéus de palha percorrem as ruas de Yatsuo com movimentos sincronizados. A festa pede proteção contra os ventos da colheita há mais de 300 anos.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/246/"
+    },
+    "IKW": {
+      "categoria": "carros",
+      "titulo": "Seihakusai de Nanao",
+      "resumo": "Em maio, os dekayama, os maiores carros alegóricos do Japão, são puxados pelas ruas de Nanao. É Patrimônio Imaterial da Humanidade.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/234/"
+    },
+    "FKI": {
+      "categoria": "carros",
+      "titulo": "Festival de Mikuni",
+      "resumo": "Carros de até 6,5 metros, com figuras de samurais e lendas, desfilam pela cidade em 20 de maio. É uma das três grandes festas da região de Hokuriku e vem do período Edo.",
+      "fonte": "Governo de Fukui (Discover Fukui)",
+      "ano": "2025",
+      "link": "https://www.fuku-e.com/en/events/detail_5285.html"
+    },
+    "YMN": {
+      "categoria": "ritual",
+      "titulo": "Festival de Shingen-ko",
+      "resumo": "Mais de mil pessoas vestidas de samurai marcham por Kofu em homenagem ao senhor feudal Takeda Shingen, em abril.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/190/"
+    },
+    "NGN": {
+      "categoria": "ritual",
+      "titulo": "Onbashira de Suwa",
+      "resumo": "A cada seis anos, 16 troncos de abetos gigantes são arrastados montanha abaixo só com força humana até o Grande Santuário de Suwa, e há quem desça montado neles.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/1361/"
+    },
+    "GIF": {
+      "categoria": "carros",
+      "titulo": "Festival de Takayama",
+      "resumo": "Em abril e outubro, carros alegóricos ricamente entalhados, alguns com bonecos mecânicos karakuri, desfilam pela cidade antiga. É Patrimônio Imaterial da Humanidade.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/151/"
+    },
+    "SZK": {
+      "categoria": "ritual",
+      "titulo": "Festival de Hamamatsu",
+      "resumo": "De 3 a 5 de maio, até 174 pipas gigantes duelam nas dunas de Nakatajima: o objetivo é cortar a linha da pipa rival só com o atrito. À noite, mais de 80 carros desfilam pela cidade.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/2043/"
+    },
+    "AIC": {
+      "categoria": "carros",
+      "titulo": "Tsushima Tenno Matsuri",
+      "resumo": "Em julho, barcos enfeitados com centenas de lanternas acesas deslizam pelo rio, numa das cenas noturnas mais bonitas do Japão. É Patrimônio Imaterial da Humanidade.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/145/"
+    },
+    "MIE": {
+      "categoria": "carros",
+      "titulo": "Festival Ueno Tenjin",
+      "resumo": "Em Iga, nove carros alegóricos desfilam com uma procissão de pessoas vestidas de oni (ogros). Faz parte dos festivais de carros que a UNESCO inscreveu em 2016.",
+      "fonte": "UNESCO — Patrimônio Cultural Imaterial da Humanidade",
+      "ano": "2016",
+      "link": "https://ich.unesco.org/en/RL/yama-hoko-yatai-float-festivals-in-japan-01059"
+    },
+    "SIG": {
+      "categoria": "carros",
+      "titulo": "Hikiyama de Nagahama",
+      "resumo": "Em abril, crianças apresentam teatro kabuki em cima dos carros alegóricos, em frente ao santuário Hachiman. É Patrimônio Imaterial da Humanidade desde 2016.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/5/"
+    },
+    "KYT": {
+      "categoria": "carros",
+      "titulo": "Gion Matsuri",
+      "resumo": "O festival mais famoso do Japão dura todo o mês de julho em Quioto. O ponto alto é o desfile dos yamaboko, carros alegóricos enormes, Patrimônio Imaterial da Humanidade.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/83/"
+    },
+    "OSK": {
+      "categoria": "carros",
+      "titulo": "Tenjin Matsuri",
+      "resumo": "Em 24 e 25 de julho, um santuário portátil percorre as ruas de Osaka e depois o rio, num desfile de barcos com fogos de artifício. É uma das três grandes festas do Japão.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/30/"
+    },
+    "HYG": {
+      "categoria": "carros",
+      "titulo": "Nada Kenka Matsuri",
+      "resumo": "O \"festival da briga\": em 14 e 15 de outubro, equipes de Himeji batem mikoshi uns contra os outros. É uma festa do santuário Matsubara Hachiman.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/26/"
+    },
+    "NAR": {
+      "categoria": "ritual",
+      "titulo": "Omizutori do Todai-ji",
+      "resumo": "Rito budista de duas semanas em março, com tochas gigantes no salão Nigatsu-do. É feito todo ano há mais de 1.250 anos e, quando termina, dizem que chegou a primavera.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/49/"
+    },
+    "WKY": {
+      "categoria": "luz",
+      "titulo": "Festival do fogo de Nachi",
+      "resumo": "Em 14 de julho, homens vestidos de branco carregam doze tochas enormes nas escadarias junto à cachoeira de Nachi, a mais alta do Japão, para purificar os santuários portáteis.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/62/"
+    },
+    "TTR": {
+      "categoria": "danca",
+      "titulo": "Shanshan Matsuri",
+      "resumo": "Em agosto, milhares de pessoas dançam pelas ruas de Tottori girando guarda-chuvas de papel enfeitados com sininhos, cujo som dá nome à festa.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/99/"
+    },
+    "SMN": {
+      "categoria": "ritual",
+      "titulo": "Iwami Kagura",
+      "resumo": "Dança teatral xintoísta com máscaras de papel washi, figurinos dourados e serpentes gigantes. Nas festas de outono dos santuários, vai noite adentro.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/2201/"
+    },
+    "OKY": {
+      "categoria": "ritual",
+      "titulo": "Saidaiji Eyo",
+      "resumo": "Em fevereiro, cerca de 10 mil homens quase nus disputam, no escuro do templo Saidai-ji, os bastões sagrados que trazem sorte. A tradição vem de 1510.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2025",
+      "link": "https://www.japan.travel/en/japan-magazine/1901_okayama/"
+    },
+    "HRS": {
+      "categoria": "ritual",
+      "titulo": "Mibu no Hana Taue",
+      "resumo": "No primeiro domingo de junho, bois enfeitados preparam o arrozal e moças plantam as mudas ao som de tambores e cantos, pedindo boa colheita. É Patrimônio Imaterial da Humanidade desde 2011.",
+      "fonte": "UNESCO — Patrimônio Cultural Imaterial da Humanidade",
+      "ano": "2011",
+      "link": "https://ich.unesco.org/en/RL/mibu-no-hana-taue-ritual-of-transplanting-rice-in-mibu-hiroshima-00411"
+    },
+    "YMG": {
+      "categoria": "luz",
+      "titulo": "Tanabata Chochin de Yamaguchi",
+      "resumo": "Em 6 e 7 de agosto, dezenas de milhares de lanternas vermelhas iluminam Yamaguchi, numa festa de cerca de 600 anos criada por um senhor feudal para homenagear os antepassados.",
+      "fonte": "Prefeitura de Yamaguchi",
+      "ano": "",
+      "link": "https://yamaguchi-city.jp/ouchi-tour/en/maturi.html"
+    },
+    "TKS": {
+      "categoria": "danca",
+      "titulo": "Awa Odori",
+      "resumo": "De 12 a 15 de agosto, grupos de dançarinos tomam as ruas de Tokushima, numa dança de mais de 400 anos. Perto de um milhão de pessoas vão ver, e qualquer um pode entrar na dança.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/203/"
+    },
+    "KGW": {
+      "categoria": "danca",
+      "titulo": "Sanuki Takamatsu Matsuri",
+      "resumo": "Festa de verão de Takamatsu, uma das quatro grandes de Shikoku, com dança coletiva e 6 mil fogos lançados sobre o porto.",
+      "fonte": "Prefeitura de Takamatsu",
+      "ano": "2026",
+      "link": "https://www.city.takamatsu.kagawa.jp/smph/kanko/takamatsumatsuri/matsurienglish.html"
+    },
+    "EHM": {
+      "categoria": "carros",
+      "titulo": "Niihama Taiko Matsuri",
+      "resumo": "Em outubro, carros-tambor de 3 toneladas, bordados a ouro, são erguidos por cerca de 150 homens cada. Os grupos competem para ver quem levanta o seu mais alto.",
+      "fonte": "Governo de Ehime (Visit Ehime Japan)",
+      "ano": "",
+      "link": "https://www.visitehimejapan.com/en/things-to-do/spots/0075/"
+    },
+    "KOC": {
+      "categoria": "danca",
+      "titulo": "Yosakoi Matsuri",
+      "resumo": "Criada em 1954 para animar Kochi no pós-guerra, reúne quase 20 mil dançarinos com matracas naruko em agosto. A dança se espalhou pelo Japão e pelo mundo.",
+      "fonte": "Governo de Kochi (Visit Kochi Japan)",
+      "ano": "",
+      "link": "https://visitkochijapan.com/en/highlights/yosakoi"
+    },
+    "FKO": {
+      "categoria": "carros",
+      "titulo": "Hakata Gion Yamakasa",
+      "resumo": "Em 15 de julho, às 4h59 da manhã, equipes correm pela cidade carregando carros de cerca de uma tonelada. Cerca de 2 milhões de pessoas assistem.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/269/"
+    },
+    "SAG": {
+      "categoria": "carros",
+      "titulo": "Karatsu Kunchi",
+      "resumo": "De 2 a 4 de novembro, 14 carros gigantes em forma de leões, dragões e capacetes de samurai desfilam até a praia. São Patrimônio Imaterial da Humanidade.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/326/"
+    },
+    "NGS": {
+      "categoria": "danca",
+      "titulo": "Nagasaki Kunchi",
+      "resumo": "Festival de outubro do santuário Suwa, com danças oferecidas pelos bairros, como a dança do dragão, que mostra a influência chinesa em Nagasaki.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/343/"
+    },
+    "KMM": {
+      "categoria": "danca",
+      "titulo": "Yamaga Toro Matsuri",
+      "resumo": "Em agosto, mil mulheres de yukata dançam devagar com lanternas douradas de papel washi na cabeça. Depois há fogos sobre o rio Kikuchi.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/spot/458/"
+    },
+    "OIT": {
+      "categoria": "carros",
+      "titulo": "Hita Gion",
+      "resumo": "Carros alegóricos altos e enfeitados desfilam pela cidade antiga de Hita no verão. Faz parte dos festivais de carros que a UNESCO inscreveu em 2016.",
+      "fonte": "UNESCO — Patrimônio Cultural Imaterial da Humanidade",
+      "ano": "2016",
+      "link": "https://ich.unesco.org/en/RL/yama-hoko-yatai-float-festivals-in-japan-01059"
+    },
+    "MYZ": {
+      "categoria": "ritual",
+      "titulo": "Yokagura de Takachiho",
+      "resumo": "De novembro a fevereiro, os moradores dançam a noite toda as 33 danças sagradas que contam a lenda da deusa do sol escondida na caverna, pedindo boa colheita.",
+      "fonte": "JNTO (Organização Nacional de Turismo do Japão)",
+      "ano": "2021",
+      "link": "https://www.japan.travel/en/destinations/kyushu/miyazaki/takachiho/"
+    },
+    "KGS": {
+      "categoria": "danca",
+      "titulo": "Ohara Matsuri",
+      "resumo": "Em 2 e 3 de novembro, cerca de 20 mil pessoas dançam pelas ruas de Kagoshima ao som da canção Ohara-bushi. É a maior festa do sul de Kyushu.",
+      "fonte": "Kagoshima Prefectural Visitors Bureau",
+      "ano": "",
+      "link": "https://www.kagoshima-kankou.com/for/photo/905"
+    },
+    "OKN": {
+      "categoria": "ritual",
+      "titulo": "Grande cabo de guerra de Naha",
+      "resumo": "Milhares de pessoas puxam uma corda de palha de arroz de 200 metros e 43 toneladas, recorde no Guinness. A tradição começou por volta de 1450.",
+      "fonte": "Visit Okinawa Japan (Governo de Okinawa)",
+      "ano": "2026",
+      "link": "https://visitokinawajapan.com/discover/events/naha-tug-of-war-festival/"
+    }
+  }
+}
