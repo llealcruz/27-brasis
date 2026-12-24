@@ -2,8 +2,12 @@ import { useCallback, useEffect, useState } from 'react'
 import { geoArea, geoIdentity, geoMercator, geoPath } from 'd3-geo'
 import type { Pais } from './types'
 
-/** `enclave`: região cercada por outra (ex.: DF dentro de GO); é desenhada por último. */
-export interface Forma { sigla: string; d: string; x: number; y: number; enclave: boolean }
+/** `enclave`: região cercada por outra (ex.: DF dentro de GO); é desenhada por último.
+ *  `caixa`, `area`, `maior` (área do maior polígono) e `partes` (nº de polígonos) servem para decidir onde vai a sigla (ver rotulos.ts). */
+export interface Forma {
+  sigla: string; d: string; x: number; y: number; enclave: boolean
+  caixa: Caixa; area: number; maior: number; partes: number
+}
 export type Malha =
   | { status: 'carregando' }
   | { status: 'ok'; formas: Forma[] }
@@ -12,7 +16,7 @@ export type Malha =
 export const LARGURA = 800
 export const ALTURA = 780
 
-type Caixa = [[number, number], [number, number]]
+export type Caixa = [[number, number], [number, number]]
 const dentro = (a: Caixa, b: Caixa) => a[0][0] >= b[0][0] && a[0][1] >= b[0][1] && a[1][0] <= b[1][0] && a[1][1] <= b[1][1]
 
 /** Mapa de quadrados, usado só se a malha não carregar e o país tiver "esquema". */
@@ -27,7 +31,7 @@ function esquematico(pais: Pais): Forma[] {
   return Object.entries(pais.esquema ?? {}).map(([sigla, [c, l]]) => {
     const x = x0 + c * L
     const y = y0 + l * L
-    return { sigla, x: x + 39, y: y + 39, enclave: false, d: `M${x + 10},${y}h58q10,0 10,10v58q0,10 -10,10h-58q-10,0 -10,-10v-58q0,-10 10,-10z` }
+    return { sigla, x: x + 39, y: y + 39, enclave: false, caixa: [[x, y], [x + 78, y + 78]], area: 78 * 78, maior: 78 * 78, partes: 1, d: `M${x + 10},${y}h58q10,0 10,10v58q0,10 -10,10h-58q-10,0 -10,-10v-58q0,-10 10,-10z` }
   })
 }
 
@@ -68,18 +72,24 @@ async function carregar(pais: Pais): Promise<Forma[]> {
         : geoMercator().fitSize(tamanho, geo)
       const caminho = geoPath(projecao)
       // Uma região pode vir em mais de uma feature (ilhas): junta os desenhos e usa o centro da maior.
-      const regioes = new Map<string, { d: string; x: number; y: number; area: number; caixa: Caixa }>()
+      const regioes = new Map<string, { d: string; x: number; y: number; area: number; total: number; maior: number; partes: number; caixa: Caixa }>()
       for (const f of geo.features) {
         const sigla = porCodigo.get(String(f.properties?.[pais.malha.chave]))
         const d = caminho(f)
         if (!sigla || !d) continue
         const area = caminho.area(f)
-        const [x, y] = caminho.centroid(maiorPedaco(f, caminho))
+        const pedaco = maiorPedaco(f, caminho)
+        const [x, y] = caminho.centroid(pedaco)
+        const maior = caminho.area(pedaco)
         const caixa = caminho.bounds(f) as Caixa
+        const partes = f.geometry?.type === 'MultiPolygon' ? f.geometry.coordinates.length : 1
         const atual = regioes.get(sigla)
-        if (!atual) regioes.set(sigla, { d, x, y, area, caixa })
+        if (!atual) regioes.set(sigla, { d, x, y, area, total: area, maior, partes, caixa })
         else {
           atual.d += d
+          atual.total += area
+          atual.partes += partes
+          atual.maior = Math.max(atual.maior, maior)
           atual.caixa = [[Math.min(atual.caixa[0][0], caixa[0][0]), Math.min(atual.caixa[0][1], caixa[0][1])],
             [Math.max(atual.caixa[1][0], caixa[1][0]), Math.max(atual.caixa[1][1], caixa[1][1])]]
           if (area > atual.area) Object.assign(atual, { x, y, area })
@@ -88,7 +98,7 @@ async function carregar(pais: Pais): Promise<Forma[]> {
       if (regioes.size !== pais.regioes.length) continue
       const lista = [...regioes]
       return lista.map(([sigla, r]) => ({
-        sigla, d: r.d, x: r.x, y: r.y,
+        sigla, d: r.d, x: r.x, y: r.y, caixa: r.caixa, area: r.total, maior: r.maior, partes: r.partes,
         enclave: lista.some(([outra, o]) => outra !== sigla && dentro(r.caixa, o.caixa)),
       }))
     } catch {
