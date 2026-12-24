@@ -1,0 +1,400 @@
+{
+  "nome": "População de cada província",
+  "ordem": 2,
+  "categorias": {
+    "g": {
+      "rotulo": "Mais de 5 milhões",
+      "cor": "#2f9e6a"
+    },
+    "m": {
+      "rotulo": "2 a 5 milhões",
+      "cor": "#6cc08f"
+    },
+    "p": {
+      "rotulo": "1 a 2 milhões",
+      "cor": "#a8dcb9"
+    },
+    "pp": {
+      "rotulo": "Menos de 1 milhão",
+      "cor": "#dff2e5"
+    }
+  },
+  "regioes": {
+    "HOK": {
+      "categoria": "g",
+      "titulo": "5.224.614 habitantes",
+      "resumo": "Capital: Sapporo. Hokkaido é ao mesmo tempo província e região: a ilha mais ao norte do país. É a 8ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "AOM": {
+      "categoria": "p",
+      "titulo": "1.237.984 habitantes",
+      "resumo": "Capital: Aomori, na região de Tohoku. É a 31ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "IWT": {
+      "categoria": "p",
+      "titulo": "1.210.534 habitantes",
+      "resumo": "Capital: Morioka, na região de Tohoku. É a 32ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "MYG": {
+      "categoria": "m",
+      "titulo": "2.301.996 habitantes",
+      "resumo": "Capital: Sendai, na região de Tohoku. É a 14ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "AKT": {
+      "categoria": "pp",
+      "titulo": "959.502 habitantes",
+      "resumo": "Capital: Akita, na região de Tohoku. É a 38ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "YGT": {
+      "categoria": "p",
+      "titulo": "1.068.027 habitantes",
+      "resumo": "Capital: Yamagata, na região de Tohoku. É a 36ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "FKS": {
+      "categoria": "p",
+      "titulo": "1.833.152 habitantes",
+      "resumo": "Capital: Fukushima, na região de Tohoku. É a 21ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "IBR": {
+      "categoria": "m",
+      "titulo": "2.867.009 habitantes",
+      "resumo": "Capital: Mito, na região de Kanto. É a 11ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "TCG": {
+      "categoria": "p",
+      "titulo": "1.933.146 habitantes",
+      "resumo": "Capital: Utsunomiya, na região de Kanto. É a 19ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "GNM": {
+      "categoria": "p",
+      "titulo": "1.939.110 habitantes",
+      "resumo": "Capital: Maebashi, na região de Kanto. É a 18ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "STM": {
+      "categoria": "g",
+      "titulo": "7.344.765 habitantes",
+      "resumo": "Capital: Saitama, na região de Kanto. É a 5ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "CHB": {
+      "categoria": "g",
+      "titulo": "6.284.480 habitantes",
+      "resumo": "Capital: Chiba, na região de Kanto. É a 6ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "TKY": {
+      "categoria": "g",
+      "titulo": "14.047.594 habitantes",
+      "resumo": "A sede do governo metropolitano fica em Shinjuku, na região de Kanto. É a mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "KNG": {
+      "categoria": "g",
+      "titulo": "9.237.337 habitantes",
+      "resumo": "Capital: Yokohama, na região de Kanto. É a 2ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "NGT": {
+      "categoria": "m",
+      "titulo": "2.201.272 habitantes",
+      "resumo": "Capital: Niigata, na região de Chubu. É a 15ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "TYM": {
+      "categoria": "p",
+      "titulo": "1.034.814 habitantes",
+      "resumo": "Capital: Toyama, na região de Chubu. É a 37ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "IKW": {
+      "categoria": "p",
+      "titulo": "1.132.526 habitantes",
+      "resumo": "Capital: Kanazawa, na região de Chubu. É a 33ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "FKI": {
+      "categoria": "pp",
+      "titulo": "766.863 habitantes",
+      "resumo": "Capital: Fukui, na região de Chubu. É a 43ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "YMN": {
+      "categoria": "pp",
+      "titulo": "809.974 habitantes",
+      "resumo": "Capital: Kofu, na região de Chubu. É a 42ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "NGN": {
+      "categoria": "m",
+      "titulo": "2.048.011 habitantes",
+      "resumo": "Capital: Nagano, na região de Chubu. É a 16ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "GIF": {
+      "categoria": "p",
+      "titulo": "1.978.742 habitantes",
+      "resumo": "Capital: Gifu, na região de Chubu. É a 17ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "SZK": {
+      "categoria": "m",
+      "titulo": "3.633.202 habitantes",
+      "resumo": "Capital: Shizuoka, na região de Chubu. É a 10ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "AIC": {
+      "categoria": "g",
+      "titulo": "7.542.415 habitantes",
+      "resumo": "Capital: Nagoya, na região de Chubu. É a 4ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "MIE": {
+      "categoria": "p",
+      "titulo": "1.770.254 habitantes",
+      "resumo": "Capital: Tsu, na região de Kansai. É a 22ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "SIG": {
+      "categoria": "p",
+      "titulo": "1.413.610 habitantes",
+      "resumo": "Capital: Otsu, na região de Kansai. É a 26ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "KYT": {
+      "categoria": "m",
+      "titulo": "2.578.087 habitantes",
+      "resumo": "Capital: Quioto, na região de Kansai. É a 13ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "OSK": {
+      "categoria": "g",
+      "titulo": "8.837.685 habitantes",
+      "resumo": "Capital: Osaka, na região de Kansai. É a 3ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "HYG": {
+      "categoria": "g",
+      "titulo": "5.465.002 habitantes",
+      "resumo": "Capital: Kobe, na região de Kansai. É a 7ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "NAR": {
+      "categoria": "p",
+      "titulo": "1.324.473 habitantes",
+      "resumo": "Capital: Nara, na região de Kansai. É a 29ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "WKY": {
+      "categoria": "pp",
+      "titulo": "922.584 habitantes",
+      "resumo": "Capital: Wakayama, na região de Kansai. É a 40ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "TTR": {
+      "categoria": "pp",
+      "titulo": "553.407 habitantes",
+      "resumo": "Capital: Tottori, na região de Chugoku. É a menos populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "SMN": {
+      "categoria": "pp",
+      "titulo": "671.126 habitantes",
+      "resumo": "Capital: Matsue, na região de Chugoku. É a 46ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "OKY": {
+      "categoria": "p",
+      "titulo": "1.888.432 habitantes",
+      "resumo": "Capital: Okayama, na região de Chugoku. É a 20ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "HRS": {
+      "categoria": "m",
+      "titulo": "2.799.702 habitantes",
+      "resumo": "Capital: Hiroshima, na região de Chugoku. É a 12ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "YMG": {
+      "categoria": "p",
+      "titulo": "1.342.059 habitantes",
+      "resumo": "Capital: Yamaguchi, na região de Chugoku. É a 27ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "TKS": {
+      "categoria": "pp",
+      "titulo": "719.559 habitantes",
+      "resumo": "Capital: Tokushima, na região de Shikoku. É a 44ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "KGW": {
+      "categoria": "pp",
+      "titulo": "950.244 habitantes",
+      "resumo": "Capital: Takamatsu, na região de Shikoku. É a 39ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "EHM": {
+      "categoria": "p",
+      "titulo": "1.334.841 habitantes",
+      "resumo": "Capital: Matsuyama, na região de Shikoku. É a 28ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "KOC": {
+      "categoria": "pp",
+      "titulo": "691.527 habitantes",
+      "resumo": "Capital: Kochi, na região de Shikoku. É a 45ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "FKO": {
+      "categoria": "g",
+      "titulo": "5.135.214 habitantes",
+      "resumo": "Capital: Fukuoka, na região de Kyushu. É a 9ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "SAG": {
+      "categoria": "pp",
+      "titulo": "811.442 habitantes",
+      "resumo": "Capital: Saga, na região de Kyushu. É a 41ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "NGS": {
+      "categoria": "p",
+      "titulo": "1.312.317 habitantes",
+      "resumo": "Capital: Nagasaki, na região de Kyushu. É a 30ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "KMM": {
+      "categoria": "p",
+      "titulo": "1.738.301 habitantes",
+      "resumo": "Capital: Kumamoto, na região de Kyushu. É a 23ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "OIT": {
+      "categoria": "p",
+      "titulo": "1.123.852 habitantes",
+      "resumo": "Capital: Oita, na região de Kyushu. É a 34ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "MYZ": {
+      "categoria": "p",
+      "titulo": "1.069.576 habitantes",
+      "resumo": "Capital: Miyazaki, na região de Kyushu. É a 35ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "KGS": {
+      "categoria": "p",
+      "titulo": "1.588.256 habitantes",
+      "resumo": "Capital: Kagoshima, na região de Kyushu. É a 24ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    },
+    "OKN": {
+      "categoria": "p",
+      "titulo": "1.467.480 habitantes",
+      "resumo": "Capital: Naha. Fica nas ilhas Ryukyu, no extremo sul do país. É a 25ª mais populosa das 47 províncias.",
+      "fonte": "Statistics Bureau of Japan — Censo 2020",
+      "ano": "2020",
+      "link": "https://www.stat.go.jp/english/data/kokusei/index.html"
+    }
+  }
+}

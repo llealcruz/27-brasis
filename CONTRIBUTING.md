@@ -140,7 +140,7 @@ paises/pt/
 | `malha.url` | *(opcional)* Endereço reserva da malha, usado se o arquivo local falhar. |
 | `malha.creditos` | Crédito da malha, mostrado no rodapé. |
 | `fundo` | *(opcional)* Cores do fundo, do centro para as bordas, cada uma com sua posição. Sem este campo, o fundo é o do Brasil. Escolha cores que contrastem com as cores dos temas e deixem o título branco legível. |
-| `textura` | *(opcional)* A textura sobre o centro do fundo: `"grama"` (padrão, Brasil), `"sol"` (raios de sol com brilho dourado, Argentina), `"azulejo"` (padrão de azulejo, Portugal) ou `"nenhuma"`. |
+| `textura` | *(opcional)* A textura sobre o centro do fundo: `"grama"` (padrão, Brasil), `"sol"` (raios de sol com brilho dourado, Argentina), `"azulejo"` (padrão de azulejo, Portugal), `"ondas"` (ondas seigaiha com um sol vermelho, Japão) ou `"nenhuma"`. |
 | `regioes` | Todas as regiões: `sigla` (curta, aparece no mapa), `nome` e `codigo` (o valor de `malha.chave` daquela região no GeoJSON). Sem `codigo`, vale a própria sigla. |
 | `encartes` | *(opcional)* Traz regiões distantes (ilhas) para perto do resto do país. Veja [Ilhas e regiões pequenas](#ilhas-e-regiões-pequenas). |
 | `esquema` | *(opcional)* Posições `[coluna, linha]` de um mapa de quadrados, mostrado se a malha não carregar. |
@@ -172,7 +172,8 @@ como no caso de ilhas.
 **Siglas e cliques são automáticos.** Quando a sigla não cabe dentro da
 região, o site a coloca numa etiqueta ao lado, ligada por uma linha. Já um
 arquipélago de ilhas miúdas ganha uma moldura em volta. Etiqueta e moldura são
-clicáveis. Não é preciso configurar nada.
+clicáveis. Não é preciso configurar nada. As regiões em `encartes` (abaixo)
+ganham moldura sempre, para ficar claro que estão fora de posição.
 
 **Ilhas muito longe do continente:** use `encartes` no `pais.json`. Assim o
 mapa não fica minúsculo para caber o oceano entre o continente e as ilhas. Para

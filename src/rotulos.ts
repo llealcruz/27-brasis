@@ -5,12 +5,15 @@ import { ALTURA, LARGURA, type Caixa, type Forma } from './useMalha'
  * - "dentro": cabe na própria região, no centro (o caso comum);
  * - "fora": região pequena demais; a sigla vai para uma etiqueta num espaço livre (de
  *   preferência o mar), ligada por uma linha. A etiqueta também é clicável;
- * - "moldura": arquipélago de ilhas miúdas (ex.: Açores); ganha uma moldura clicável em volta
- *   das ilhas, com a etiqueta na borda de baixo.
+ * - "moldura": arquipélago de ilhas miúdas (ex.: Açores) ou região dos "encartes" (fora de
+ *   posição, ex.: Okinawa); ganha uma moldura clicável em volta, com a etiqueta na borda de baixo.
+ * - "nenhum": sem lugar livre por perto (mapas muito densos, como o Japão no celular); a sigla só
+ *   aparece quando a região é selecionada. A região continua clicável e aparece na busca.
  * Tudo é calculado sozinho a partir da malha, então vale para qualquer país novo.
  */
 export type Rotulo =
   | { sigla: string; modo: 'dentro'; x: number; y: number }
+  | { sigla: string; modo: 'nenhum'; x: number; y: number }
   | { sigla: string; modo: 'fora'; x: number; y: number; w: number; h: number; ax: number; ay: number; px: number; py: number }
   | { sigla: string; modo: 'moldura'; x: number; y: number; w: number; h: number; caixa: Caixa }
 
@@ -75,7 +78,7 @@ export function calcularRotulos(formas: Forma[], fs: number, folgaX = 0): Map<st
     const pontos = [[0, 0], [-.5, -.5], [.5, -.5], [-.5, .5], [.5, .5], [-.5, 0], [.5, 0], [0, -.5], [0, .5]]
     const cabe = pontos.every(([dx, dy]) => c.isPointInPath(caminho, f.x + dx * (w + fs * .1), f.y + dy * h * .85))
     const caixa = ret(f.x, f.y, w, h)
-    if (cabe && !ocupado.some((o) => cruza(o, caixa))) {
+    if (cabe && !f.encarte && !ocupado.some((o) => cruza(o, caixa))) {
       saida.set(f.sigla, { sigla: f.sigla, modo: 'dentro', x: f.x, y: f.y })
       ocupado.push(folga(caixa, fs * .15))
     } else pequenas.push(f)
@@ -89,7 +92,8 @@ export function calcularRotulos(formas: Forma[], fs: number, folgaX = 0): Map<st
   for (const f of [...pequenas]) {
     const [[x0, y0], [x1, y1]] = f.caixa
     const espalhado = f.area / Math.max(1, (x1 - x0) * (y1 - y0)) < 0.2
-    if (f.partes < 3 || !espalhado || f.maior / f.area > 0.5) continue
+    const arquipelago = f.partes >= 3 && espalhado && f.maior / f.area <= 0.5
+    if (!f.encarte && !arquipelago) continue
     const m = fs * 0.7
     const caixa: Caixa = [[x0 - m, y0 - m], [x1 + m, y1 + m]]
     const w = pilula(f.sigla)
@@ -109,7 +113,7 @@ export function calcularRotulos(formas: Forma[], fs: number, folgaX = 0): Map<st
     const w = pilula(f.sigla)
     const fora = Math.atan2(f.y - cy, f.x - cx)
     let melhor: { x: number; y: number; nota: number; linha: number[] } | null = null
-    for (const dist of [1.7, 2.4, 3.2, 4.2, 5.4, 7]) {
+    for (const dist of [1.7, 2.4, 3.2, 4.2]) {
       for (let k = 0; k < 24; k++) {
         const ang = (k / 24) * Math.PI * 2
         const x = f.x + Math.cos(ang) * (dist * fs + w / 3)
@@ -128,8 +132,8 @@ export function calcularRotulos(formas: Forma[], fs: number, folgaX = 0): Map<st
       }
     }
     if (!melhor) {
-      // Sem lugar livre (muito raro): fica no centro, como antes.
-      saida.set(f.sigla, { sigla: f.sigla, modo: 'dentro', x: f.x, y: f.y })
+      // Sem lugar livre por perto: melhor sem sigla do que uma etiqueta longe ou embolada.
+      saida.set(f.sigla, { sigla: f.sigla, modo: 'nenhum', x: f.x, y: f.y })
       continue
     }
     const { x, y, linha } = melhor

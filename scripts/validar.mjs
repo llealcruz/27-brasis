@@ -97,7 +97,7 @@ function validarPais(id) {
   if (p.fundo !== undefined && (!Array.isArray(p.fundo) || p.fundo.length < 2 || !p.fundo.every(texto))) {
     erro(rp, '"fundo" deve ser uma lista de cores do centro para as bordas, ex.: ["#86c25c 0%", "#1d4a86 100%"]')
   }
-  if (p.textura !== undefined && !['grama', 'sol', 'azulejo', 'nenhuma'].includes(p.textura)) erro(rp, '"textura" deve ser "grama", "sol", "azulejo" ou "nenhuma"')
+  if (p.textura !== undefined && !['grama', 'sol', 'azulejo', 'ondas', 'nenhuma'].includes(p.textura)) erro(rp, '"textura" deve ser "grama", "sol", "azulejo", "ondas" ou "nenhuma"')
   if (p.encartes !== undefined) {
     if (!p.encartes || typeof p.encartes !== 'object' || Array.isArray(p.encartes)) erro(rp, '"encartes" deve ser um objeto, ex.: { "AÇORES": { "mover": [-11.75, 41.15], "escala": 0.45 } }')
     else for (const [s, e] of Object.entries(p.encartes)) {

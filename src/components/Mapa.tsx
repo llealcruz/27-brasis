@@ -133,7 +133,8 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
           <g className="siglas" style={{ fontSize: fs }} aria-hidden="true">
             {[...rotulos.values()].map((r) => {
               const f = formas.find((x) => x.sigla === r.sigla)!
-              if (r.modo === 'dentro') {
+              if (r.modo === 'dentro' || r.modo === 'nenhum') {
+                if (r.modo === 'nenhum' && r.sigla !== ativo) return null
                 return <text key={r.sigla} style={atraso(f)} x={r.x} y={r.y - (r.sigla === ativo ? 12 : 0)}>{r.sigla}</text>
               }
               return (
