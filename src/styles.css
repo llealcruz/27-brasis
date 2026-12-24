@@ -9,7 +9,8 @@
   background: #1d4a86;
   color-scheme: light;
 }
-* { box-sizing: border-box; }
+/* Sem o retângulo azul que o navegador do celular pinta ao tocar: o site tem o próprio retorno. */
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 /* Sem rolagem: tudo cabe na tela, em qualquer tamanho; o mapa encolhe para caber. */
 html, body { height: 100%; overflow: hidden; overscroll-behavior: none; }
 body { margin: 0; }

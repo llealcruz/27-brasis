@@ -102,7 +102,7 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
       if (!d) return
       el.animate(
         [{ transform: 'translateY(0)' }, { transform: `translateY(${-fs * 0.55}px)` }, { transform: 'translateY(0)' }],
-        { duration: 480, delay: (d / longe) * 650, easing: 'cubic-bezier(.3, .7, .4, 1)' },
+        { duration: 850, delay: (d / longe) * 1300, easing: 'cubic-bezier(.45, 0, .35, 1)' },
       )
     })
     navigator.vibrate?.(12) // "tique" no Android; os outros ignoram
