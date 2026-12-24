@@ -1,0 +1,188 @@
+{
+  "nome": "Festa popular de cada distrito",
+  "ordem": 5,
+  "categorias": {
+    "religiosa": {
+      "rotulo": "Romarias e festas religiosas",
+      "cor": "#8fa9c9"
+    },
+    "santos": {
+      "rotulo": "Santos populares e feiras",
+      "cor": "#f4c56a"
+    },
+    "entrudo": {
+      "rotulo": "Entrudo e Carnaval",
+      "cor": "#f2a999"
+    },
+    "flores": {
+      "rotulo": "Ruas de flores",
+      "cor": "#b9d77a"
+    },
+    "unicas": {
+      "rotulo": "Tradições únicas",
+      "cor": "#d7b3e0"
+    }
+  },
+  "regioes": {
+    "AVE": {
+      "categoria": "religiosa",
+      "titulo": "Festa de São Gonçalinho",
+      "resumo": "No Bairro da Beira-Mar, em janeiro, quem tem promessa a pagar atira cavacas (bolos duros cobertos de açúcar) do telhado da capela para a multidão. Entrou no Inventário Nacional do Património Imaterial em 2025.",
+      "fonte": "Câmara Municipal de Aveiro",
+      "ano": "2025",
+      "link": "https://www.cm-aveiro.pt/municipio/comunicacao/noticias/noticia/aprovada-a-inscricao-da-festa-de-sao-goncalinho-no-inventario-nacional-do-patrimonio-cultural-imaterial"
+    },
+    "BEJ": {
+      "categoria": "unicas",
+      "titulo": "Festival Islâmico de Mértola",
+      "resumo": "A cada dois anos, Mértola relembra o seu passado islâmico com um souk, o mercado árabe montado nas ruas do centro histórico, além de concertos e oficinas.",
+      "fonte": "Festival Islâmico de Mértola (Câmara Municipal de Mértola)",
+      "ano": "2025",
+      "link": "https://www.festivalislamicodemertola.com/"
+    },
+    "BRA": {
+      "categoria": "religiosa",
+      "titulo": "Festa das Cruzes de Barcelos",
+      "resumo": "Lembra um milagre de 1504, com tapetes de flores, arcos de romaria e a grande procissão de 3 de maio. Entrou no Inventário Nacional do Património Imaterial em 2025.",
+      "fonte": "Câmara Municipal de Barcelos",
+      "ano": "2025",
+      "link": "https://www.cm-barcelos.pt/2025/01/e-oficial-festa-das-cruzes-no-inventario-nacional-do-patrimonio-cultural-imaterial/"
+    },
+    "BGC": {
+      "categoria": "entrudo",
+      "titulo": "Entrudo de Podence",
+      "resumo": "Os caretos, rapazes com máscaras e fatos de franjas coloridas e chocalhos à cintura, correm pela aldeia no Carnaval. É Património Imaterial da Humanidade desde 2019.",
+      "fonte": "UNESCO — Património Cultural Imaterial da Humanidade",
+      "ano": "2019",
+      "link": "https://ich.unesco.org/en/RL/winter-festivities-carnival-of-podence-01463"
+    },
+    "CTB": {
+      "categoria": "religiosa",
+      "titulo": "Bodo de São Sebastião da Lardosa",
+      "resumo": "Em janeiro, mulheres levam em tabuleiros os cascoréis, pães tradicionais, até a capela de São Sebastião, que segundo a lenda livrou a aldeia de uma praga de gafanhotos. Entrou no Inventário Nacional em 2026.",
+      "fonte": "Património Cultural, I.P. — Inventário Nacional do Património Cultural Imaterial",
+      "ano": "2026",
+      "link": "https://www.patrimoniocultural.gov.pt/2026/12/bodo-em-honra-do-martir-sao-sebastiao-da-lardosa-inscrito-no-inventario-nacional-do-patrimonio-cultural-imaterial/"
+    },
+    "COI": {
+      "categoria": "unicas",
+      "titulo": "Queima das Fitas",
+      "resumo": "A festa de despedida dos finalistas da Universidade de Coimbra, em maio. Começa com a Serenata Monumental na Sé Velha e tem o cortejo dos carros enfeitados nas cores das faculdades.",
+      "fonte": "Turismo Centro de Portugal",
+      "ano": "2026",
+      "link": "https://turismodocentro.pt/evento/queima-das-fitas-coimbra/"
+    },
+    "EVO": {
+      "categoria": "santos",
+      "titulo": "Feira de São João de Évora",
+      "resumo": "Uma das feiras mais antigas do Alentejo, criada em 1569 por alvará do rei D. Sebastião. Ocupa o Rossio de São Brás entre o fim de junho e o começo de julho.",
+      "fonte": "Câmara Municipal de Évora",
+      "ano": "2026",
+      "link": "https://www.cm-evora.pt/en/feira-de-s-joao-2026-regressa-a-evora-entre-23-de-junho-e-5-de-julho/"
+    },
+    "FAR": {
+      "categoria": "entrudo",
+      "titulo": "Carnaval de Loulé",
+      "resumo": "Criado em 1906, apresenta-se como o corso carnavalesco mais antigo do país, com carros alegóricos, cabeçudos e sátira política.",
+      "fonte": "Câmara Municipal de Loulé",
+      "ano": "2023",
+      "link": "https://www.cm-loule.pt/pt/agenda/27146/carnaval-de-loule.aspx"
+    },
+    "GUA": {
+      "categoria": "unicas",
+      "titulo": "Capeia Arraiana",
+      "resumo": "No Sabugal, dezenas de homens enfrentam o touro segurando o forcão, uma grande armação de madeira em forma de triângulo. Foi a primeira manifestação inscrita no Inventário Nacional, em 2011.",
+      "fonte": "Câmara Municipal do Sabugal",
+      "ano": "2011",
+      "link": "https://www.cm-sabugal.pt/noticias/validada-a-revisao-do-registo-da-capeia-arraiana-no-inventario-nacional-do-patrimonio-cultural-imaterial/"
+    },
+    "LEI": {
+      "categoria": "religiosa",
+      "titulo": "Peregrinação de 13 de Maio em Fátima",
+      "resumo": "Em 12 e 13 de maio, centenas de milhares de peregrinos vão a Fátima lembrar a primeira aparição, de 1917. Em 2024 foram cerca de 450 mil, com a procissão das velas na noite do dia 12.",
+      "fonte": "Santuário de Fátima",
+      "ano": "2024",
+      "link": "https://www.fatima.pt/pt/news/peregrinacao-de-maio-reuniu-cerca-de-450-mil-fieis-e-deixou-um-forte-apelo-a-paz"
+    },
+    "LIS": {
+      "categoria": "santos",
+      "titulo": "Festas de Santo António",
+      "resumo": "Em junho, Lisboa celebra Santo António com arraiais nos bairros, sardinha assada e as Marchas Populares descendo a Avenida da Liberdade na noite de 12 para 13.",
+      "fonte": "EGEAC — Festas de Lisboa (Câmara Municipal de Lisboa)",
+      "ano": "2026",
+      "link": "https://egeac.pt/wp-content/uploads/2026/05/festas-de-lisboa-2026-web.pdf"
+    },
+    "PTG": {
+      "categoria": "flores",
+      "titulo": "Festas do Povo de Campo Maior",
+      "resumo": "Os moradores enfeitam ruas inteiras com milhares de flores de papel feitas à mão. É Património Imaterial da Humanidade desde 2021.",
+      "fonte": "UNESCO — Património Cultural Imaterial da Humanidade",
+      "ano": "2021",
+      "link": "https://ich.unesco.org/en/RL/community-festivities-in-campo-maior-01604"
+    },
+    "POR": {
+      "categoria": "santos",
+      "titulo": "São João do Porto",
+      "resumo": "Na noite de 23 para 24 de junho, a cidade sai à rua com martelinhos, alho-porro e sardinha assada, e o fogo de artifício explode sobre o Douro à meia-noite.",
+      "fonte": "Câmara Municipal do Porto",
+      "ano": "2025",
+      "link": "https://www.porto.pt/pt/noticia/sao-joao-2025-tudo-a-postos-para-a-noite-mais-longa-do-ano"
+    },
+    "SAN": {
+      "categoria": "religiosa",
+      "titulo": "Festa dos Tabuleiros",
+      "resumo": "De quatro em quatro anos, em Tomar, centenas de moças desfilam com tabuleiros de pães enfeitados com flores na cabeça, numa festa do Espírito Santo. Entrou no Inventário Nacional em 2023.",
+      "fonte": "Património Cultural, I.P. (Matriz PCI)",
+      "ano": "2023",
+      "link": "https://matrizpci.patrimoniocultural.gov.pt/InventarioNacional/DetalheFicha/653"
+    },
+    "SET": {
+      "categoria": "santos",
+      "titulo": "Feira de Sant'Iago",
+      "resumo": "Feira de verão de Setúbal, vinda do século XVI, com 11 dias de concertos, diversões e cerca de 160 expositores, entre julho e agosto.",
+      "fonte": "Câmara Municipal de Setúbal",
+      "ano": "2026",
+      "link": "https://noticias.mun-setubal.pt/turismo/feira-de-santiago-celebra-tradicao-com-onze-dias-de-festa/"
+    },
+    "VCT": {
+      "categoria": "religiosa",
+      "titulo": "Romaria d'Agonia",
+      "resumo": "A \"rainha das romarias\" enche Viana em agosto, com o desfile de mulheres em trajes minhotos cobertos de ouro e os tapetes de sal e flores nas ruas da Ribeira para a procissão ao mar.",
+      "fonte": "Câmara Municipal de Viana do Castelo",
+      "ano": "2025",
+      "link": "https://www.cm-viana-castelo.pt/areas-de-atividade/comunicacao/agenda-de-eventos/evento/romaria-de-nossa-senhora-d-agonia-2025"
+    },
+    "VRL": {
+      "categoria": "religiosa",
+      "titulo": "Andor da Senhora da Pena",
+      "resumo": "Em setembro, mais de 100 pessoas carregam um andor de mais de 23 metros e três toneladas na procissão de Mouçós. Entrou no Inventário Nacional em 2026.",
+      "fonte": "Câmara Municipal de Vila Real",
+      "ano": "2026",
+      "link": "https://www.cm-vilareal.pt/index.php/component/content/article/andor-da-senhora-da-pena-inscrito-no-inventario-nacional-do-patrimonio-cultural-imaterial?catid=8&Itemid=101"
+    },
+    "VIS": {
+      "categoria": "entrudo",
+      "titulo": "Entrudo de Lazarim",
+      "resumo": "No Carnaval, os caretos de Lazarim saem com máscaras de madeira de amieiro esculpidas em segredo, e no fim queimam-se os bonecos do Compadre e da Comadre. Entrou no Inventário Nacional em 2026.",
+      "fonte": "Património Cultural, I.P. — Inventário Nacional do Património Cultural Imaterial",
+      "ano": "2026",
+      "link": "https://www.patrimoniocultural.gov.pt/2026/06/patrimonio-cultural-ip-inscreve-manifestacao-entrudo-de-lazarim-no-inventario-nacional-do-patrimonio-cultural-imaterial/"
+    },
+    "AÇORES": {
+      "categoria": "religiosa",
+      "titulo": "Festas do Espírito Santo",
+      "resumo": "Entre a Páscoa e o Pentecostes, todas as ilhas celebram o Espírito Santo com coroações e as Sopas do Espírito Santo, oferecidas a toda a comunidade.",
+      "fonte": "Governo dos Açores",
+      "ano": "",
+      "link": "https://www.azores.gov.pt/Gra/srrn-cets/conteudos/livres/Culto+do+Esp%C3%ADrito+Santo.htm"
+    },
+    "MADEIRA": {
+      "categoria": "flores",
+      "titulo": "Festa da Flor",
+      "resumo": "Na primavera, crianças montam no Funchal o Muro da Esperança, cada uma com uma flor, e carros alegóricos cobertos de flores desfilam pela cidade.",
+      "fonte": "Visit Madeira",
+      "ano": "2026",
+      "link": "https://www.visitmadeira.com/pt-pt/o-que-fazer/eventos/festa-da-flor"
+    }
+  }
+}

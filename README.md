@@ -99,6 +99,12 @@ essa também falhar, mostra um mapa esquemático de quadrados, com um aviso.
   catálogo de Produtos Tradicionais Portugueses da DGADR e a Comissão
   Europeia, no caso das Especialidades Tradicionais Garantidas. Quatro
   distritos ficaram sem ano, porque as páginas oficiais deles não mostram data.
+- Festas populares: uma festa por distrito. Sempre que existe, a fonte é o
+  registro oficial de património imaterial: o Inventário Nacional do
+  Património Cultural Imaterial (8 festas, com o ano da inscrição) ou a UNESCO
+  (Podence e Campo Maior). Nos outros distritos, as fontes são câmaras
+  municipais, o Santuário de Fátima, a EGEAC (Festas de Lisboa) e os governos
+  dos Açores e da Madeira.
 
 ## Sobre os dados do Japão
 
