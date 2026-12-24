@@ -21,6 +21,10 @@
     "#122755 100%"
   ],
   "textura": "azulejo",
+  "encartes": {
+    "AÇORES": { "mover": [-11.75, 41.15], "escala": 0.45 },
+    "MADEIRA": { "mover": [-11.2, 38.65], "escala": 0.95 }
+  },
   "regioes": [
     { "sigla": "AVE", "nome": "Aveiro", "codigo": "PT-01" },
     { "sigla": "BEJ", "nome": "Beja", "codigo": "PT-02" },

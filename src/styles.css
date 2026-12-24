@@ -10,7 +10,9 @@
   color-scheme: light;
 }
 * { box-sizing: border-box; }
-body { margin: 0; overflow-x: hidden; }
+/* Sem rolagem: tudo cabe na tela, em qualquer tamanho; o mapa encolhe para caber. */
+html, body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+body { margin: 0; }
 
 /* Fundo: azul nos cantos, verde no centro. */
 body::before, body::after { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; }
@@ -49,7 +51,10 @@ body::after {
 }
 :root[data-textura='azulejo'] { --sombra-mapa: rgb(5 15 45 / .55); }
 
-main { max-width: 1100px; margin: 0 auto; padding: clamp(14px, 1.8vw, 20px) 20px 8px; text-align: center; }
+main {
+  display: flex; flex-direction: column; height: 100dvh; max-width: 1100px; margin: 0 auto; text-align: center;
+  padding: max(clamp(14px, 1.8vw, 20px), env(safe-area-inset-top)) 20px max(8px, env(safe-area-inset-bottom));
+}
 /* Cabeçalho e legenda ficam acima da caixa do mapa, que pode passar por baixo deles.
    O cabeçalho fica acima da legenda para as sugestões da busca e o menu de países abrirem por cima dela. */
 .topo { position: relative; z-index: 3; }
@@ -98,8 +103,17 @@ button, input, select { font: inherit; color: inherit; }
 .aviso button { border: 0; background: none; text-decoration: underline; cursor: pointer; padding: 4px; }
 
 /* O mapa (quase quadrado) usa o maior tamanho que cabe na área, nas duas direções. */
-.area-mapa { display: grid; place-items: center; margin-top: 4px; }
-.palco { --tx: 0; --ty: 0; position: relative; width: min(820px, 100%); margin: 0 auto; perspective: 1400px; }
+/* A área ocupa o que sobra entre o cabeçalho e o rodapé, que fica sempre no fim da tela.
+   A inclinação 3D (28°, perspectiva proporcional ao tamanho) achata o desenho para
+   ~85% da altura da caixa, com um vão em cima (~12%). Por isso a caixa é ~12% mais
+   alta que a área (cabe até a inclinação de 24° do hover) e sobe para que o centro
+   do desenho visível (55% da caixa) fique no meio da área. */
+.area-mapa { flex: 1; min-height: 0; container-type: size; display: grid; justify-items: center; align-content: start; margin-top: 4px; }
+.palco {
+  --tx: 0; --ty: 0; --lado: min(1060px, 100cqw, 100cqh * 1.1);
+  position: relative; width: var(--lado); margin: calc(50cqh - var(--lado) * .56) auto 0;
+  perspective: calc(var(--lado) * 2.2);
+}
 .maquete {
   position: relative; transform-style: preserve-3d;
   transform: rotateX(calc(28deg - var(--ty) * 8deg)) rotateY(calc(var(--tx) * 10deg));
@@ -113,7 +127,16 @@ button, input, select { font: inherit; color: inherit; }
 .destaque { pointer-events: none; transform: translateY(-12px); filter: drop-shadow(0 14px 8px rgb(40 30 10 / .35)) brightness(1.06); animation: subir .2s ease-out; }
 .destaque path { stroke: var(--tinta); stroke-width: 2; }
 @keyframes subir { from { transform: translateY(0); } }
-.siglas { pointer-events: none; font-size: 14px; font-weight: 600; text-anchor: middle; dominant-baseline: central; fill: var(--tinta); }
+.siglas { pointer-events: none; font-weight: 600; text-anchor: middle; dominant-baseline: central; fill: var(--tinta); }
+/* Regiões pequenas: etiqueta na cor da região, ligada por uma linha; é clicável (alvo grande no celular). */
+.etiqueta { pointer-events: auto; cursor: pointer; }
+.etiqueta rect { stroke: #fff; stroke-width: 1.6; filter: drop-shadow(0 3px 4px rgb(0 20 10 / .3)); transition: fill .45s; }
+.etiqueta line { stroke: var(--tinta); stroke-opacity: .75; }
+.etiqueta circle { fill: var(--tinta); stroke: #fff; stroke-width: 1; }
+.etiqueta:hover rect, .etiqueta.ativa rect { stroke: var(--tinta); stroke-width: 2.2; }
+/* Moldura dos arquipélagos (encarte): clicável inteira. */
+.molduras rect { fill: rgb(255 255 255 / .1); stroke: #fff; stroke-opacity: .55; stroke-width: 1.4; stroke-dasharray: 5 4; cursor: pointer; transition: fill .2s; }
+.molduras rect:hover, .molduras rect.ativa { fill: rgb(255 255 255 / .22); stroke-opacity: .9; }
 
 .card { position: fixed; z-index: 10; width: 340px; padding: 24px; text-align: left; background: #fff; border: 1px solid var(--linha); border-radius: 22px; box-shadow: 0 24px 60px rgb(40 30 10 / .2); max-height: calc(100vh - 24px); overflow: auto; }
 .card--previa { pointer-events: none; }
@@ -133,33 +156,46 @@ button, input, select { font: inherit; color: inherit; }
 .card--folha { inset: auto 0 0; width: 100%; max-width: 560px; margin: 0 auto; max-height: 80dvh; border-radius: 26px 26px 0 0; padding-bottom: calc(28px + env(safe-area-inset-bottom)); animation: deslizar .3s cubic-bezier(.2, .8, .2, 1); }
 @keyframes deslizar { from { transform: translateY(100%); } }
 
-footer { margin-top: 4px; font-size: .78rem; color: var(--sobre-fundo); opacity: .9; text-shadow: 0 1px 6px rgb(0 30 10 / .5); }
-
-/* Telas maiores: tudo cabe numa tela só, sem rolar; o mapa fica no centro do espaço livre. */
-@media (min-width: 721px) {
-  main { display: flex; flex-direction: column; height: 100dvh; min-height: 560px; }
-  .area-mapa { flex: 1; min-height: 0; container-type: size; }
-  .area-mapa { justify-items: center; align-content: start; }
-  /* A inclinação 3D (28°, perspectiva proporcional ao tamanho) achata o desenho para
-     ~85% da altura da caixa, com um vão em cima (~12%). Por isso a caixa é ~12% mais
-     alta que a área (cabe até a inclinação de 24° do hover) e sobe para que o centro
-     do desenho visível (55% da caixa) fique no meio da área. */
-  .palco {
-    --lado: min(1060px, 100cqw, 100cqh * 1.1);
-    width: var(--lado);
-    margin-top: calc(50cqh - var(--lado) * .56);
-    perspective: calc(var(--lado) * 2.2);
-  }
-}
+footer { flex: none; margin-top: 4px; font-size: .78rem; color: var(--sobre-fundo); opacity: .9; text-shadow: 0 1px 6px rgb(0 30 10 / .5); }
 
 @media (max-width: 720px) {
   main { padding-inline: 12px; }
+  .controles { gap: 8px; }
   .busca { width: 100%; }
-  .seletor select, .busca input { height: 56px; }
-  .seletor::after { bottom: 24px; }
+  /* Inclinação menor (18°): o desenho achata menos, então a caixa quase não passa da área. */
   .maquete { transform: rotateX(18deg); }
-  .siglas { font-size: 19px; }
+  .palco { --lado: min(100cqw, 100cqh * 1.04); margin-top: calc(50cqh - var(--lado) * .545); }
 }
+/* Telas baixas (celular deitado, notebook pequeno): cabeçalho mais compacto para sobrar mapa. */
+@media (max-height: 640px) {
+  .marca { margin-bottom: 6px; }
+  h1 { font-size: 1.45rem; }
+  .seletor span { display: none; }
+  .seletor select, .busca input { height: 42px; }
+  .seletor::after { bottom: 17px; }
+  .legenda { margin-top: 6px; font-size: .74rem; }
+}
+/* Peças do mapa caem no lugar em onda (ao abrir o site e ao trocar de país). */
+.estado, .siglas text { transform-box: fill-box; transform-origin: center; }
+.estado { animation: encaixar .62s cubic-bezier(.2, .9, .3, 1.22) var(--atraso, 0ms) both; }
+.siglas text, .etiqueta { animation: aparecer .4s ease calc(var(--atraso, 0ms) + 380ms) both; }
+.molduras rect { animation: aparecer .6s ease .3s both; }
+.base, .sombra { animation: aparecer .6s ease .1s both; }
+@keyframes encaixar { from { opacity: 0; transform: translateY(-48px) scale(.9); } 55% { opacity: 1; } }
+@keyframes aparecer { from { opacity: 0; } }
+
+/* Troca de país (View Transitions, ver src/transicao.ts): o país novo se revela num círculo
+   que cresce a partir da bandeira, e o mapa antigo afunda e some. */
+::view-transition-old(root) { animation: none; }
+::view-transition-new(root) { animation: revelar .9s cubic-bezier(.65, 0, .25, 1) both; }
+::view-transition-old(mapa-saindo) { animation: afundar .5s cubic-bezier(.5, 0, .75, 0) both; }
+::view-transition-group(mapa-saindo) { z-index: 1; }
+@keyframes revelar {
+  from { clip-path: circle(0 at var(--vt-x, 50%) var(--vt-y, 50%)); }
+  to { clip-path: circle(var(--vt-r, 150vmax) at var(--vt-x, 50%) var(--vt-y, 50%)); }
+}
+@keyframes afundar { to { opacity: 0; transform: translateY(10%) scale(.82); filter: blur(6px); } }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .maquete { transform: rotateX(20deg); }

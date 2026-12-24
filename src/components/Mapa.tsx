@@ -1,4 +1,5 @@
-import { useRef, type PointerEvent } from 'react'
+import { useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent } from 'react'
+import { calcularRotulos } from '../rotulos'
 import { ALTURA, LARGURA, type Forma } from '../useMalha'
 import type { Pais, Tema } from '../types'
 
@@ -12,8 +13,36 @@ interface Props {
   aoEscolher: (sigla: string, x: number, y: number) => void
 }
 
+// Tamanho da sigla na tela, em pixels reais (o mapa encolhe no celular; a letra não).
+const SIGLA_PX = 11.5
+const SIGLA_MIN = 14
+
 export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEscolher }: Props) {
   const palco = useRef<HTMLDivElement>(null)
+  const [medida, setMedida] = useState({ fs: SIGLA_MIN, folgaX: 0 })
+  const { fs } = medida
+
+  // Converte o tamanho desejado em unidades do mapa, conforme a largura com que ele aparece.
+  useLayoutEffect(() => {
+    const el = palco.current
+    if (!el) return
+    const area = el.parentElement!
+    const medir = () => {
+      const escala = el.offsetWidth / (LARGURA + 20)
+      if (!(escala > 0)) return
+      // Sobra dos lados (telas largas): as etiquetas podem usar, com uma margem.
+      const sobra = Math.max(0, (area.clientWidth - el.offsetWidth) / 2 - 12)
+      const fs = Math.round(Math.max(SIGLA_MIN, SIGLA_PX / escala))
+      const folgaX = Math.round(Math.min(160, sobra / escala) / 10) * 10
+      setMedida((m) => (m.fs === fs && m.folgaX === folgaX ? m : { fs, folgaX }))
+    }
+    medir()
+    const ro = new ResizeObserver(medir)
+    ro.observe(el)
+    ro.observe(area)
+    return () => ro.disconnect()
+  }, [])
+  const rotulos = useMemo(() => calcularRotulos(formas, medida.fs, medida.folgaX), [formas, medida])
 
   // Variáveis CSS direto no DOM: a inclinação não re-renderiza o React.
   function inclinar(e: PointerEvent) {
@@ -35,12 +64,35 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
     (a, b) => Number(a.enclave) - Number(b.enclave) || nome[a.sigla].localeCompare(nome[b.sigla], 'pt-BR'),
   )
   const destaque = formas.find((f) => f.sigla === ativo)
+  // Mouse e toque nas etiquetas e molduras funcionam como na própria região.
+  const ponteiro = (sigla: string) => ({
+    onPointerEnter: (e: PointerEvent) => e.pointerType === 'mouse' && aoPairar(sigla, e.clientX, e.clientY),
+    onPointerMove: (e: PointerEvent) => e.pointerType === 'mouse' && aoPairar(sigla, e.clientX, e.clientY),
+    onPointerLeave: (e: PointerEvent) => e.pointerType === 'mouse' && aoPairar(null, 0, 0),
+    onClick: (e: { clientX: number; clientY: number }) => aoEscolher(sigla, e.clientX, e.clientY),
+  })
+  // As peças caem no lugar em onda, de cima para baixo (animação "encaixar" em styles.css).
+  const atraso = (f: Forma) => ({ '--atraso': `${Math.round((f.y / ALTURA) * 420)}ms` }) as CSSProperties
 
   return (
     <div className="palco" ref={palco} onPointerMove={inclinar} onPointerLeave={soltar}>
       <div className="sombra" aria-hidden="true" />
       <div className="maquete">
         <svg viewBox={`-10 -24 ${LARGURA + 20} ${ALTURA + 56}`} role="group" aria-label={`Mapa: ${pais.nome}, ${tema.nome}`}>
+          {/* Molduras dos arquipélagos: ficam atrás das ilhas e pegam o clique no mar entre elas. */}
+          <g className="molduras">
+            {[...rotulos.values()].map((r) => r.modo === 'moldura' && (
+              <rect
+                key={r.sigla}
+                className={r.sigla === ativo ? 'ativa' : undefined}
+                x={r.caixa[0][0]} y={r.caixa[0][1]}
+                width={r.caixa[1][0] - r.caixa[0][0]} height={r.caixa[1][1] - r.caixa[0][1]}
+                rx={fs * .9}
+                aria-hidden="true"
+                {...ponteiro(r.sigla)}
+              />
+            ))}
+          </g>
           {[18, 12, 6].map((dy) => (
             <g key={dy} className="base" transform={`translate(0 ${dy})`} aria-hidden="true">
               {formas.map((f) => <path key={f.sigla} d={f.d} />)}
@@ -52,15 +104,12 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
                 key={f.sigla}
                 className="estado"
                 d={f.d}
-                style={{ fill: cor(f.sigla) }}
+                style={{ ...atraso(f), fill: cor(f.sigla) }}
                 tabIndex={0}
                 role="button"
                 data-sigla={f.sigla}
                 aria-label={`${nome[f.sigla]}, ${f.sigla}: ${tema.regioes[f.sigla].titulo}`}
-                onPointerEnter={(e) => e.pointerType === 'mouse' && aoPairar(f.sigla, e.clientX, e.clientY)}
-                onPointerMove={(e) => e.pointerType === 'mouse' && aoPairar(f.sigla, e.clientX, e.clientY)}
-                onPointerLeave={(e) => e.pointerType === 'mouse' && aoPairar(null, 0, 0)}
-                onClick={(e) => aoEscolher(f.sigla, e.clientX, e.clientY)}
+                {...ponteiro(f.sigla)}
                 onFocus={(e) => {
                   if (!e.currentTarget.matches(':focus-visible')) return
                   const r = e.currentTarget.getBoundingClientRect()
@@ -81,10 +130,25 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
               <path d={destaque.d} style={{ fill: cor(destaque.sigla) }} />
             </g>
           )}
-          <g className="siglas" aria-hidden="true">
-            {formas.map((f) => (
-              <text key={f.sigla} x={f.x} y={f.y - (f.sigla === ativo ? 12 : 0)}>{f.sigla}</text>
-            ))}
+          <g className="siglas" style={{ fontSize: fs }} aria-hidden="true">
+            {[...rotulos.values()].map((r) => {
+              const f = formas.find((x) => x.sigla === r.sigla)!
+              if (r.modo === 'dentro') {
+                return <text key={r.sigla} style={atraso(f)} x={r.x} y={r.y - (r.sigla === ativo ? 12 : 0)}>{r.sigla}</text>
+              }
+              return (
+                <g key={r.sigla} className={`etiqueta${r.sigla === ativo ? ' ativa' : ''}`} style={atraso(f)} {...ponteiro(r.sigla)}>
+                  {r.modo === 'fora' && (
+                    <>
+                      <line x1={r.ax} y1={r.ay} x2={r.px} y2={r.py} strokeWidth={Math.max(1.2, fs * .07)} />
+                      <circle cx={r.ax} cy={r.ay} r={Math.max(2.2, fs * .14)} />
+                    </>
+                  )}
+                  <rect x={r.x - r.w / 2} y={r.y - r.h / 2} width={r.w} height={r.h} rx={r.h / 2} style={{ fill: cor(r.sigla) }} />
+                  <text x={r.x} y={r.y}>{r.sigla}</text>
+                </g>
+              )
+            })}
           </g>
         </svg>
       </div>

@@ -19,6 +19,7 @@ export default function App() {
   const [fixo, setFixo] = useState<Alvo | null>(null)
   const [malha, tentarDeNovo] = useMalha(pais)
   const folha = useMidia('(max-width: 720px), (hover: none)')
+  const toque = useMidia('(hover: none)')
   const semMovimento = useMidia('(prefers-reduced-motion: reduce)')
 
   // Ao trocar de país, mantém o tema se ele existir lá; senão usa o primeiro.
@@ -32,7 +33,9 @@ export default function App() {
   function trocarPais(p: typeof pais) {
     setFixo(null)
     setPrevia(null)
-    setPais(p)
+    // A animação de troca nasce da bandeira.
+    const r = document.querySelector('.pais-botao')?.getBoundingClientRect()
+    setPais(p, r && { x: r.left + r.width / 2, y: r.top + r.height / 2 })
   }
 
   function fechar() {
@@ -44,13 +47,9 @@ export default function App() {
   }
 
   function buscar(sigla: string) {
-    const el = elemento(sigla)
-    if (!el) return
-    el.scrollIntoView({ block: 'center', behavior: semMovimento ? 'auto' : 'smooth' })
-    setTimeout(() => {
-      const r = el.getBoundingClientRect()
-      setFixo({ sigla, x: r.right, y: r.top })
-    }, semMovimento ? 0 : 350)
+    // A página não rola: o mapa inteiro já está na tela.
+    const r = elemento(sigla)?.getBoundingClientRect()
+    if (r) setFixo({ sigla, x: r.right, y: r.top })
   }
 
   useEffect(() => {
@@ -90,6 +89,7 @@ export default function App() {
           <p className="aviso" role="status">Carregando o mapa…</p>
         ) : (
           <Mapa
+            key={pais.id}
             pais={pais}
             formas={malha.formas}
             tema={tema}
@@ -113,7 +113,7 @@ export default function App() {
         />
       )}
 
-      <footer>Passe o mouse ou toque em {artigo} {singular}. {pais.malha.creditos}</footer>
+      <footer>{toque ? 'Toque' : 'Passe o mouse ou toque'} em {artigo} {singular}. {pais.malha.creditos}</footer>
     </main>
   )
 }

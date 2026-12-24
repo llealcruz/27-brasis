@@ -13,6 +13,9 @@ export interface ConfigPais {
   textura?: 'grama' | 'sol' | 'azulejo' | 'nenhuma'
   regioes: Regiao[]
   esquema?: Record<string, [number, number]>
+  /** Regiões longe do resto (ilhas): o centro vai para `mover` ([longitude, latitude]) e o desenho
+   *  é multiplicado por `escala`. Chave: a sigla. Ex.: { "AÇORES": { "mover": [-11.75, 41.15], "escala": 0.45 } } */
+  encartes?: Record<string, { mover: [number, number]; escala?: number }>
 }
 
 export interface Pais extends ConfigPais {
