@@ -1,0 +1,224 @@
+{
+  "nome": "Comida típica de cada província",
+  "ordem": 4,
+  "categorias": {
+    "carne": {
+      "rotulo": "Carnes",
+      "cor": "#d9a47e"
+    },
+    "agua": {
+      "rotulo": "Peixes e frutos do mar",
+      "cor": "#8cc8e6"
+    },
+    "milho": {
+      "rotulo": "Milho e mandioca",
+      "cor": "#f4d06f"
+    },
+    "salgado": {
+      "rotulo": "Massas e salgados",
+      "cor": "#f2a999"
+    },
+    "terra": {
+      "rotulo": "Frutas e azeitonas",
+      "cor": "#b9d77a"
+    },
+    "doce": {
+      "rotulo": "Doces",
+      "cor": "#d7b3e0"
+    }
+  },
+  "regioes": {
+    "CABA": {
+      "categoria": "salgado",
+      "titulo": "Pizza portenha",
+      "resumo": "Parte da identidade de Buenos Aires: alta e fofa \"al molde\", fina e crocante na pedra ou com o toque defumado da parrilla.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2025",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/pizza"
+    },
+    "BA": {
+      "categoria": "salgado",
+      "titulo": "Picada de Tandil",
+      "resumo": "Tábua de embutidos e queijos artesanais, um dos maiores atrativos de Tandil, onde a tradição se mistura com a herança dos imigrantes.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2025",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/quesos-y-chacinados"
+    },
+    "CAT": {
+      "categoria": "salgado",
+      "titulo": "Jigote",
+      "resumo": "Prato de Belén parecido com lasanha: camadas de batata, carne, legumes, ovo cozido e pão, cobertas de queijo. Tem dia nacional, 3 de janeiro.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2025",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/jigote"
+    },
+    "CHA": {
+      "categoria": "carne",
+      "titulo": "Chicharrón trenzado",
+      "resumo": "Três tiras de carne trançadas, temperadas com sal e limão, cozidas na própria gordura e depois fritas. Vai com mandioca.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/chicharron"
+    },
+    "CHU": {
+      "categoria": "doce",
+      "titulo": "Torta galesa",
+      "resumo": "Bolo de frutas secas, passas, açúcar mascavo e licor, trazido pelos colonos galeses em 1865. Dura sem geladeira e é servido nas casas de chá.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/torta-galesa"
+    },
+    "CBA": {
+      "categoria": "carne",
+      "titulo": "Salame de Colonia Caroya",
+      "resumo": "Colonia Caroya é berço de embutidos tradicionais e sede da Festa Provincial do Salame Típico.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2025",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/quesos-y-chacinados"
+    },
+    "COR": {
+      "categoria": "milho",
+      "titulo": "Mbaipy",
+      "resumo": "Creme denso de farinha de milho com carne e queijo, de raízes guaranis. Parece polenta, e vai bem com vinho tinto e chamamé.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/mbaipy"
+    },
+    "ER": {
+      "categoria": "agua",
+      "titulo": "Chupín de pescado",
+      "resumo": "Ensopado farto de peixe de rio, como surubí, boga ou patí. Pratos de peixe são a marca registrada de Entre Ríos.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2025",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/chupin-de-pescado"
+    },
+    "FOR": {
+      "categoria": "carne",
+      "titulo": "Carne de jacaré",
+      "resumo": "Sabor parecido com o de peixe e textura de peito de frango. O mais comum é a cauda em rodelas na parrilla. Formosa foi a pioneira em servir essa carne, que vem de criadouros.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2025",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/yacare"
+    },
+    "JUJ": {
+      "categoria": "milho",
+      "titulo": "Humita en chala",
+      "resumo": "Creme de milho verde ralado com abóbora e queijo, cozido embrulhado na palha do milho. Receita de origem pré-hispânica.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/viaja-por-argentina/que-hacer/humitas"
+    },
+    "LP": {
+      "categoria": "carne",
+      "titulo": "Asado criollo",
+      "resumo": "Miguel Riglos recebe todo ano a Festa Nacional do Assador Crioulo. O assado à estaca é o jeito mais campeiro de assar a carne.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2025",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/asado"
+    },
+    "LR": {
+      "categoria": "terra",
+      "titulo": "Azeitonas de Arauco",
+      "resumo": "Há 400 anos as azeitonas de Arauco e Chilecito são o \"ouro verde\" da província. A variedade Arauco é o emblema da oliveira argentina.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2025",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/olivo-0"
+    },
+    "MZA": {
+      "categoria": "terra",
+      "titulo": "Azeite de oliva",
+      "resumo": "Mendoza é o berço da oliveira na Argentina. Em Maipú, San Rafael e Luján de Cuyo, olivais e lagares abrem as portas para degustações.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2025",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/olivo-0"
+    },
+    "MIS": {
+      "categoria": "milho",
+      "titulo": "Chipá",
+      "resumo": "Pãozinho de polvilho de mandioca e queijo, assado no tatakuá, o forno de barro. Existem mais de 70 variações.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2025",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/chipa"
+    },
+    "NQN": {
+      "categoria": "carne",
+      "titulo": "Cordeiro patagônico",
+      "resumo": "Criado na estepe e nos vales da cordilheira, tem sabor próprio por causa do capim coirón que come. O tradicional é no assador.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2025",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/cordero-patagonico"
+    },
+    "RN": {
+      "categoria": "terra",
+      "titulo": "Frutas finas",
+      "resumo": "Cerejas, framboesas e mirtilos das comarcas andinas, cultivados desde meados do século XX, viram geleias, doces e sorvetes.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/frutas-finas"
+    },
+    "SAL": {
+      "categoria": "salgado",
+      "titulo": "Empanada salteña",
+      "resumo": "Menor e mais temperada, com carne cortada à faca, batata e ovo numa massa mais firme, assada em forno de barro.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2025",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/empanadas"
+    },
+    "SJ": {
+      "categoria": "milho",
+      "titulo": "Locro",
+      "resumo": "Ensopado de milho, abóbora, feijão e páprica, de origem andina. Virou símbolo nacional e é servido nas datas pátrias.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2026",
+      "link": "https://argentina.gob.ar/jefatura/turismo-y-ambiente/turismo/viaja-por-argentina/locro"
+    },
+    "SL": {
+      "categoria": "carne",
+      "titulo": "Chivito serrano",
+      "resumo": "O cabrito de Villa de Merlo, criado solto no monte, é tido como um dos mais saborosos do país. Vai na brasa de algarrobo ou no disco de arado.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/chivito"
+    },
+    "SC": {
+      "categoria": "terra",
+      "titulo": "Calafate",
+      "resumo": "Fruta nativa da Patagônia, usada em doces, licores, sorvetes e molhos. Acompanha o cordeiro, emblema da província.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2025",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/degustar-platos-tipicos-de-santa-cruz"
+    },
+    "SF": {
+      "categoria": "doce",
+      "titulo": "Sorvete artesanal de Rosário",
+      "resumo": "Rosário é a Capital Nacional do Sorvete Artesanal, herança dos imigrantes italianos. Vale provar o \"candy\", menos gelado e mais batido.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2025",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/helado-artesanal"
+    },
+    "SE": {
+      "categoria": "carne",
+      "titulo": "Cabrito a la estaca",
+      "resumo": "Assado em espeto fincado no chão, em fogo brando e de costas para o vento. Dizem que os melhores estão em Ojo de Agua.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/cabrito-la-estaca"
+    },
+    "TF": {
+      "categoria": "agua",
+      "titulo": "Centolla",
+      "resumo": "Um dos maiores crustáceos do mundo, com cerca de 2 kg, pescado de forma artesanal no Canal de Beagle.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2026",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/centolla"
+    },
+    "TUC": {
+      "categoria": "salgado",
+      "titulo": "Sanduíche de milanesa",
+      "resumo": "Várias camadas de milanesa fina num pão macio, com molho picante. Ficou entre os 10 melhores sanduíches do mundo no TasteAtlas.",
+      "fonte": "Argentina.gob.ar — Viajá por Argentina, ¿Qué comer?",
+      "ano": "2025",
+      "link": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/sandwich-de-milanesa"
+    }
+  }
+}

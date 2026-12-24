@@ -61,6 +61,11 @@ essa também falhar, mostra um mapa esquemático de quadrados, com um aviso.
 - Patrimônio: Lista do Patrimônio Mundial da UNESCO. Nas províncias sem
   patrimônio próprio, o mapa mostra um parque nacional da APN.
 - Regiões: divisão estatística do INDEC (Anuario Estadístico 2019).
+- Comida típica: seção "¿Qué comer?" do portal oficial de turismo
+  (argentina.gob.ar, Viajá por Argentina), que lista produtos e pratos típicos
+  e as províncias de cada um. Escolhemos uma comida por província, de
+  preferência uma que a fonte associa só àquela província. Santa Cruz vem da
+  página "Degustar platos típicos de Santa Cruz", do mesmo portal.
 
 ## Sobre os dados de Portugal
 
