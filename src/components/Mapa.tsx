@@ -1,6 +1,6 @@
 import { useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent } from 'react'
-import { calcularRotulos } from '../rotulos'
-import { ALTURA, LARGURA, type Forma } from '../useMalha'
+import { calcularRotulos, quadroDe } from '../rotulos'
+import type { Forma } from '../useMalha'
 import type { Pais, Tema } from '../types'
 
 interface Props {
@@ -21,6 +21,8 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
   const palco = useRef<HTMLDivElement>(null)
   const [medida, setMedida] = useState({ fs: SIGLA_MIN, folgaX: 0 })
   const { fs } = medida
+  // A caixa do mapa tem o formato do país (Argentina alta, Brasil quase quadrado): ocupa a área toda.
+  const q = useMemo(() => quadroDe(formas), [formas])
 
   // Converte o tamanho desejado em unidades do mapa, conforme a largura com que ele aparece.
   useLayoutEffect(() => {
@@ -28,7 +30,7 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
     if (!el) return
     const area = el.parentElement!
     const medir = () => {
-      const escala = el.offsetWidth / (LARGURA + 20)
+      const escala = el.offsetWidth / q.w
       if (!(escala > 0)) return
       // Sobra dos lados (telas largas): as etiquetas podem usar, com uma margem.
       const sobra = Math.max(0, (area.clientWidth - el.offsetWidth) / 2 - 12)
@@ -41,8 +43,8 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
     ro.observe(el)
     ro.observe(area)
     return () => ro.disconnect()
-  }, [])
-  const rotulos = useMemo(() => calcularRotulos(formas, medida.fs, medida.folgaX), [formas, medida])
+  }, [q])
+  const rotulos = useMemo(() => calcularRotulos(formas, q, medida.fs, medida.folgaX), [formas, q, medida])
 
   // Variáveis CSS direto no DOM: a inclinação não re-renderiza o React.
   function inclinar(e: PointerEvent) {
@@ -72,13 +74,13 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
     onClick: (e: { clientX: number; clientY: number }) => aoEscolher(sigla, e.clientX, e.clientY),
   })
   // As peças caem no lugar em onda, de cima para baixo (animação "encaixar" em styles.css).
-  const atraso = (f: Forma) => ({ '--atraso': `${Math.round((f.y / ALTURA) * 420)}ms` }) as CSSProperties
+  const atraso = (f: Forma) => ({ '--atraso': `${Math.round(((f.y - q.y) / q.h) * 420)}ms` }) as CSSProperties
 
   return (
-    <div className="palco" ref={palco} onPointerMove={inclinar} onPointerLeave={soltar}>
+    <div className="palco" ref={palco} style={{ '--asp': q.h / q.w } as CSSProperties} onPointerMove={inclinar} onPointerLeave={soltar}>
       <div className="sombra" aria-hidden="true" />
       <div className="maquete">
-        <svg viewBox={`-10 -24 ${LARGURA + 20} ${ALTURA + 56}`} role="group" aria-label={`Mapa: ${pais.nome}, ${tema.nome}`}>
+        <svg viewBox={`${q.x} ${q.y} ${q.w} ${q.h}`} role="group" aria-label={`Mapa: ${pais.nome}, ${tema.nome}`}>
           {/* Molduras dos arquipélagos: ficam atrás das ilhas e pegam o clique no mar entre elas. */}
           <g className="molduras">
             {[...rotulos.values()].map((r) => r.modo === 'moldura' && (

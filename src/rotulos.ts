@@ -1,4 +1,4 @@
-import { ALTURA, LARGURA, type Caixa, type Forma } from './useMalha'
+import type { Caixa, Forma } from './useMalha'
 
 /**
  * Onde vai a sigla de cada região, para o tamanho de letra atual (`fs`, em unidades do mapa):
@@ -35,31 +35,40 @@ function segmentos(a: number[], b: number[]) {
   return t > 0 && t < 1 && u > 0 && u < 1
 }
 
-// Área do desenho (viewBox do mapa) e um "mapa de terra" em baixa resolução para achar o mar rápido.
-const X0 = -10, Y0 = -24, ESCALA = 0.5
+/** viewBox do mapa: a caixa do país, com folga para a espessura 3D (embaixo) e o destaque (em cima). */
+export interface Quadro { x: number; y: number; w: number; h: number }
+export function quadroDe(formas: Forma[]): Quadro {
+  if (!formas.length) return { x: -10, y: -24, w: 820, h: 836 }
+  const x0 = Math.min(...formas.map((f) => f.caixa[0][0])), y0 = Math.min(...formas.map((f) => f.caixa[0][1]))
+  const x1 = Math.max(...formas.map((f) => f.caixa[1][0])), y1 = Math.max(...formas.map((f) => f.caixa[1][1]))
+  return { x: x0 - 10, y: y0 - 24, w: x1 - x0 + 20, h: y1 - y0 + 56 }
+}
+
+// "Mapa de terra" em baixa resolução para achar o mar rápido.
+const ESCALA = 0.5
 
 let ctx: CanvasRenderingContext2D | null = null
 const contexto = () => (ctx ??= document.createElement('canvas').getContext('2d', { willReadFrequently: true }))
 
-function mapaDeTerra(formas: Forma[]) {
+function mapaDeTerra(formas: Forma[], q: Quadro) {
   const c = contexto()!
-  const W = Math.ceil((LARGURA + 20) * ESCALA), H = Math.ceil((ALTURA + 60) * ESCALA)
+  const W = Math.ceil(q.w * ESCALA), H = Math.ceil(q.h * ESCALA)
   c.canvas.width = W
   c.canvas.height = H
-  c.setTransform(ESCALA, 0, 0, ESCALA, -X0 * ESCALA, -Y0 * ESCALA)
+  c.setTransform(ESCALA, 0, 0, ESCALA, -q.x * ESCALA, -q.y * ESCALA)
   c.fillStyle = '#000'
   for (const f of formas) c.fill(new Path2D(f.d))
   const px = c.getImageData(0, 0, W, H).data
   return (x: number, y: number) => {
-    const i = Math.floor((x - X0) * ESCALA), j = Math.floor((y - Y0) * ESCALA)
+    const i = Math.floor((x - q.x) * ESCALA), j = Math.floor((y - q.y) * ESCALA)
     return i >= 0 && j >= 0 && i < W && j < H && px[(j * W + i) * 4 + 3] > 0
   }
 }
 
 /** `folgaX`: espaço livre (em unidades do mapa) dos lados do mapa na tela, onde as etiquetas também podem ir.
  *  Em cima não passa de y=0, para não ir para baixo da legenda. */
-export function calcularRotulos(formas: Forma[], fs: number, folgaX = 0): Map<string, Rotulo> {
-  const LIMITE: Ret = { x0: X0 + 2 - folgaX, y0: 2, x1: LARGURA + 8 + folgaX, y1: ALTURA + 30 }
+export function calcularRotulos(formas: Forma[], q: Quadro, fs: number, folgaX = 0): Map<string, Rotulo> {
+  const LIMITE: Ret = { x0: q.x + 2 - folgaX, y0: q.y + 26, x1: q.x + q.w - 2 + folgaX, y1: q.y + q.h - 2 }
   const c = contexto()
   const saida = new Map<string, Rotulo>()
   if (!c || !formas.length) {
@@ -84,7 +93,7 @@ export function calcularRotulos(formas: Forma[], fs: number, folgaX = 0): Map<st
     } else pequenas.push(f)
   }
 
-  const terra = mapaDeTerra(formas)
+  const terra = mapaDeTerra(formas, q)
   const h = fs * 1.5
   const pilula = (s: string) => larguraTexto(s, fs) + fs * 0.95
 
