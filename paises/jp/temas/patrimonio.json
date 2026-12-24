@@ -1,0 +1,400 @@
+{
+  "nome": "Patrimônio Mundial e parques nacionais",
+  "ordem": 1,
+  "categorias": {
+    "natural": {
+      "rotulo": "Patrimônio Mundial natural",
+      "cor": "#6fbf7f"
+    },
+    "cultural": {
+      "rotulo": "Patrimônio Mundial cultural",
+      "cor": "#f4c56a"
+    },
+    "nacional": {
+      "rotulo": "Parque nacional",
+      "cor": "#e3a688"
+    },
+    "quase": {
+      "rotulo": "Parque quase-nacional",
+      "cor": "#c3b3e6"
+    }
+  },
+  "regioes": {
+    "HOK": {
+      "categoria": "natural",
+      "titulo": "Shiretoko",
+      "resumo": "Península no nordeste de Hokkaido, onde o gelo marinho chega mais ao sul no hemisfério norte. A ilha tem também sítios Jomon, Patrimônio Mundial desde 2021.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2005",
+      "link": "https://whc.unesco.org/es/list/1193"
+    },
+    "AOM": {
+      "categoria": "cultural",
+      "titulo": "Sítios pré-históricos Jomon",
+      "resumo": "Inclui Sannai-Maruyama, uma grande aldeia de cerca de 5 mil anos. A floresta de Shirakami-Sanchi, na divisa com Akita, também é Patrimônio Mundial.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2021",
+      "link": "https://whc.unesco.org/es/list/1632"
+    },
+    "IWT": {
+      "categoria": "cultural",
+      "titulo": "Hiraizumi",
+      "resumo": "Templos e jardins budistas do século XII que representam a Terra Pura, como o Chuson-ji. Iwate tem também a mina de ferro de Kamaishi, dos sítios Meiji.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2011",
+      "link": "https://whc.unesco.org/es/list/1277"
+    },
+    "MYG": {
+      "categoria": "nacional",
+      "titulo": "Parque Nacional Sanriku Fukko",
+      "resumo": "Criado depois do terremoto e do tsunami de 2011, ao longo da costa de Sanriku, até Kesennuma.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "2013",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "AKT": {
+      "categoria": "natural",
+      "titulo": "Shirakami-Sanchi",
+      "resumo": "Uma das últimas florestas virgens de faia-japonesa, na divisa com Aomori. Akita tem também os círculos de pedra de Oyu, do período Jomon.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1993",
+      "link": "https://whc.unesco.org/es/list/663"
+    },
+    "YGT": {
+      "categoria": "nacional",
+      "titulo": "Parque Nacional Bandai-Asahi",
+      "resumo": "Os montes Asahi e as Três Montanhas de Dewa, lugar de peregrinação.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1950",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "FKS": {
+      "categoria": "nacional",
+      "titulo": "Parque Nacional Bandai-Asahi",
+      "resumo": "O vulcão Bandai e os lagos coloridos de Goshikinuma.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1950",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "IBR": {
+      "categoria": "quase",
+      "titulo": "Parque Quase-Nacional Suigo-Tsukuba",
+      "resumo": "O monte Tsukuba e o lago Kasumigaura, o segundo maior do Japão.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1953",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "TCG": {
+      "categoria": "cultural",
+      "titulo": "Santuários e templos de Nikko",
+      "resumo": "Inclui o Toshogu, mausoléu do xogum Tokugawa Ieyasu, entre florestas de cedro.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1999",
+      "link": "https://whc.unesco.org/es/list/913"
+    },
+    "GNM": {
+      "categoria": "cultural",
+      "titulo": "Fiação de seda de Tomioka",
+      "resumo": "Fábrica modelo de seda aberta pelo governo em 1872, símbolo da industrialização do Japão.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2014",
+      "link": "https://whc.unesco.org/es/list/1449"
+    },
+    "STM": {
+      "categoria": "nacional",
+      "titulo": "Parque Nacional Chichibu Tama Kai",
+      "resumo": "Montanhas e vales de Chichibu, no oeste da província.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1950",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "CHB": {
+      "categoria": "quase",
+      "titulo": "Parque Quase-Nacional Minami Boso",
+      "resumo": "O litoral do sul da península de Boso, do cabo Futtsu ao cabo Inubo.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1958",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "TKY": {
+      "categoria": "cultural",
+      "titulo": "Museu Nacional de Arte Ocidental",
+      "resumo": "Prédio de Le Corbusier em Ueno, parte de um patrimônio dividido com outros seis países. As ilhas Ogasawara, de Tóquio, também são Patrimônio Mundial, mas ficam fora deste mapa.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2016",
+      "link": "https://whc.unesco.org/es/list/1321"
+    },
+    "KNG": {
+      "categoria": "nacional",
+      "titulo": "Parque Nacional Fuji-Hakone-Izu",
+      "resumo": "A área de Hakone, com fontes termais e o lago Ashi, de onde se vê o monte Fuji.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1936",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "NGT": {
+      "categoria": "cultural",
+      "titulo": "Minas de ouro de Sado",
+      "resumo": "Na ilha de Sado, minas de ouro e prata exploradas desde o século XVII com técnicas manuais.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2024",
+      "link": "https://whc.unesco.org/es/list/1698"
+    },
+    "TYM": {
+      "categoria": "cultural",
+      "titulo": "Shirakawa-go e Gokayama",
+      "resumo": "As vilas de Gokayama, com casas gassho-zukuri de telhado de palha bem inclinado para aguentar a neve.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1995",
+      "link": "https://whc.unesco.org/es/list/734"
+    },
+    "IKW": {
+      "categoria": "nacional",
+      "titulo": "Parque Nacional Hakusan",
+      "resumo": "O monte Haku, uma das três montanhas sagradas do Japão.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1962",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "FKI": {
+      "categoria": "quase",
+      "titulo": "Parque Quase-Nacional Echizen-Kaga Kaigan",
+      "resumo": "Litoral com os penhascos de Tojinbo, de colunas de rocha vulcânica.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1968",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "YMN": {
+      "categoria": "cultural",
+      "titulo": "Monte Fuji",
+      "resumo": "Montanha sagrada e fonte de inspiração para artistas como Hokusai. O lado norte, com os Cinco Lagos do Fuji, fica em Yamanashi.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2013",
+      "link": "https://whc.unesco.org/es/list/1418"
+    },
+    "NGN": {
+      "categoria": "nacional",
+      "titulo": "Parque Nacional Chubu-Sangaku",
+      "resumo": "Os Alpes Japoneses do Norte e o vale de Kamikochi.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1934",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "GIF": {
+      "categoria": "cultural",
+      "titulo": "Shirakawa-go e Gokayama",
+      "resumo": "A vila de Shirakawa-go, com casas gassho-zukuri de telhado de palha bem inclinado para aguentar a neve.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1995",
+      "link": "https://whc.unesco.org/es/list/734"
+    },
+    "SZK": {
+      "categoria": "cultural",
+      "titulo": "Monte Fuji",
+      "resumo": "O ponto mais alto do Japão, com 3.776 m. A face sul, voltada para o Pacífico, fica em Shizuoka.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2013",
+      "link": "https://whc.unesco.org/es/list/1418"
+    },
+    "AIC": {
+      "categoria": "quase",
+      "titulo": "Parque Quase-Nacional Mikawa-wan",
+      "resumo": "O litoral das penínsulas de Atsumi e Chita e as ilhas da baía de Mikawa.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1958",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "MIE": {
+      "categoria": "cultural",
+      "titulo": "Montes Kii: sítios sagrados e rotas de peregrinação",
+      "resumo": "Em Mie passa o Iseji, um dos caminhos de peregrinação do Kumano Kodo.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2004",
+      "link": "https://whc.unesco.org/es/list/1142"
+    },
+    "SIG": {
+      "categoria": "cultural",
+      "titulo": "Monumentos históricos da antiga Quioto",
+      "resumo": "O templo Enryaku-ji, no monte Hiei, em Otsu, faz parte do conjunto da antiga Quioto.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1994",
+      "link": "https://whc.unesco.org/es/list/688"
+    },
+    "KYT": {
+      "categoria": "cultural",
+      "titulo": "Monumentos históricos da antiga Quioto",
+      "resumo": "Capital imperial por mais de mil anos. O conjunto tem 17 templos, santuários e castelos, como o Kinkaku-ji e o castelo de Nijo.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1994",
+      "link": "https://whc.unesco.org/es/list/688"
+    },
+    "OSK": {
+      "categoria": "cultural",
+      "titulo": "Túmulos de Mozu e Furuichi",
+      "resumo": "Túmulos antigos de reis (kofun), como o Daisen Kofun, em forma de buraco de fechadura.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2019",
+      "link": "https://whc.unesco.org/es/list/1593"
+    },
+    "HYG": {
+      "categoria": "cultural",
+      "titulo": "Castelo de Himeji",
+      "resumo": "O exemplo mais bem preservado dos castelos do início do século XVII, apelidado de Garça Branca.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1993",
+      "link": "https://whc.unesco.org/es/list/661"
+    },
+    "NAR": {
+      "categoria": "cultural",
+      "titulo": "Monumentos budistas da área do Horyu-ji",
+      "resumo": "Estão entre as construções de madeira mais antigas do mundo. Nara tem também a antiga Nara, os montes Kii e, desde 2026, Asuka e Fujiwara.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1993",
+      "link": "https://whc.unesco.org/es/list/660"
+    },
+    "WKY": {
+      "categoria": "cultural",
+      "titulo": "Montes Kii: sítios sagrados e rotas de peregrinação",
+      "resumo": "O monte Koya e os três grandes santuários de Kumano, ligados pelos caminhos do Kumano Kodo.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2004",
+      "link": "https://whc.unesco.org/es/list/1142"
+    },
+    "TTR": {
+      "categoria": "nacional",
+      "titulo": "Parque Nacional Daisen-Oki",
+      "resumo": "O monte Daisen, o mais alto da região de Chugoku.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1936",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "SMN": {
+      "categoria": "cultural",
+      "titulo": "Mina de prata de Iwami Ginzan",
+      "resumo": "Mina explorada do século XVI ao XX, com a vila e os portos por onde a prata era embarcada.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2007",
+      "link": "https://whc.unesco.org/es/list/1246"
+    },
+    "OKY": {
+      "categoria": "nacional",
+      "titulo": "Parque Nacional Setonaikai",
+      "resumo": "O primeiro parque nacional do Japão, no mar Interior de Seto. Em Okayama, a vista do monte Washu sobre as ilhas.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1934",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "HRS": {
+      "categoria": "cultural",
+      "titulo": "Memorial da Paz de Hiroshima",
+      "resumo": "O Domo da Bomba Atômica, única construção que ficou de pé perto do ponto da explosão de 1945. O santuário de Itsukushima também é Patrimônio Mundial.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1996",
+      "link": "https://whc.unesco.org/es/list/775"
+    },
+    "YMG": {
+      "categoria": "cultural",
+      "titulo": "Sítios da Revolução Industrial Meiji",
+      "resumo": "Em Hagi ficam as primeiras peças do conjunto, como um forno de reverbero e a escola Shoka Sonjuku.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2015",
+      "link": "https://whc.unesco.org/es/list/1484"
+    },
+    "TKS": {
+      "categoria": "quase",
+      "titulo": "Parque Quase-Nacional Tsurugisan",
+      "resumo": "O monte Tsurugi e o vale de Iya, com suas pontes de cipó.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1964",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "KGW": {
+      "categoria": "nacional",
+      "titulo": "Parque Nacional Setonaikai",
+      "resumo": "O primeiro parque nacional do Japão, no mar Interior de Seto. Em Kagawa, inclui a ilha de Shodoshima e o planalto de Yashima.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1934",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "EHM": {
+      "categoria": "nacional",
+      "titulo": "Parque Nacional Ashizuri-Uwakai",
+      "resumo": "A costa recortada e os recifes de coral do mar de Uwa.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1972",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "KOC": {
+      "categoria": "nacional",
+      "titulo": "Parque Nacional Ashizuri-Uwakai",
+      "resumo": "O cabo Ashizuri, a ponta sul da ilha de Shikoku.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1972",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "FKO": {
+      "categoria": "cultural",
+      "titulo": "Ilha sagrada de Okinoshima",
+      "resumo": "Ilha no mar de Genkai com oferendas de rituais dos séculos IV a IX, ligada ao santuário Munakata Taisha. Fukuoka tem também a siderúrgica de Yawata, dos sítios Meiji.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2017",
+      "link": "https://whc.unesco.org/es/list/1535"
+    },
+    "SAG": {
+      "categoria": "cultural",
+      "titulo": "Sítios da Revolução Industrial Meiji",
+      "resumo": "Em Saga fica o estaleiro de Mietsu, antiga base naval do domínio de Saga.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2015",
+      "link": "https://whc.unesco.org/es/list/1484"
+    },
+    "NGS": {
+      "categoria": "cultural",
+      "titulo": "Sítios cristãos ocultos da região de Nagasaki",
+      "resumo": "Vilas onde cristãos mantiveram a fé em segredo durante a proibição, do século XVII ao XIX. A ilha de Hashima (Gunkanjima) faz parte dos sítios Meiji.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2018",
+      "link": "https://whc.unesco.org/es/list/1495"
+    },
+    "KMM": {
+      "categoria": "cultural",
+      "titulo": "Sítios cristãos ocultos da região de Nagasaki",
+      "resumo": "A vila de Sakitsu, em Amakusa, faz parte do conjunto. Kumamoto tem também o porto de Misumi, dos sítios Meiji.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2018",
+      "link": "https://whc.unesco.org/es/list/1495"
+    },
+    "OIT": {
+      "categoria": "nacional",
+      "titulo": "Parque Nacional Aso-Kuju",
+      "resumo": "Os montes Kuju, vulcões com planaltos e fontes termais.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1934",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "MYZ": {
+      "categoria": "nacional",
+      "titulo": "Parque Nacional Kirishima-Kinkowan",
+      "resumo": "Os vulcões de Kirishima, na divisa com Kagoshima, ligados ao mito da descida dos deuses à Terra.",
+      "fonte": "Ministério do Meio Ambiente do Japão — Parques Nacionais",
+      "ano": "1934",
+      "link": "https://www.env.go.jp/en/nature/nps/park/index.html"
+    },
+    "KGS": {
+      "categoria": "natural",
+      "titulo": "Yakushima",
+      "resumo": "Ilha de montanhas com florestas de cedros milenares, ao sul de Kyushu. As ilhas de Amami-Oshima e Tokunoshima também são Patrimônio natural.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1993",
+      "link": "https://whc.unesco.org/es/list/662"
+    },
+    "OKN": {
+      "categoria": "cultural",
+      "titulo": "Gusuku do Reino de Ryukyu",
+      "resumo": "Castelos e sítios do antigo Reino de Ryukyu, como o castelo de Shuri, em Naha. O norte da ilha de Okinawa e Iriomote também são Patrimônio natural.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2000",
+      "link": "https://whc.unesco.org/es/list/972"
+    }
+  }
+}

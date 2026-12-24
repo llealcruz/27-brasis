@@ -73,3 +73,17 @@ essa também falhar, mostra um mapa esquemático de quadrados, com um aviso.
 - Patrimônio: Lista do Patrimônio Mundial da UNESCO. Nos distritos sem
   patrimônio próprio, o mapa mostra uma área protegida da Rede Nacional de
   Áreas Protegidas (ICNF).
+
+## Sobre os dados do Japão
+
+- Malha: províncias do OpenStreetMap, obtidas via geoBoundaries sob a licença
+  ODbL 1.0. O arquivo derivado `paises/jp/malha.geojson` continua sob a ODbL.
+  Foi simplificado com o mapshaper, sem as ilhas remotas de Tóquio (Ogasawara,
+  Minamitorishima, Okinotorishima) e as ilhas Daito (Okinawa). No site, Okinawa
+  é reposicionada e reduzida pelos `encartes` do `pais.json`. As siglas de três
+  letras são abreviações dos nomes, e `codigo` é o código ISO 3166-2:JP.
+- População: Statistics Bureau of Japan, Censo 2020, resultados finais (o total
+  dá os 126.146.099 habitantes do país). O Censo 2025 ainda é preliminar.
+- Patrimônio: Lista do Patrimônio Mundial da UNESCO. Nas províncias sem
+  patrimônio próprio, o mapa mostra um parque nacional ou, onde não há, um parque
+  quase-nacional (Ministério do Meio Ambiente do Japão).

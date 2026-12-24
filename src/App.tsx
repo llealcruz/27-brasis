@@ -20,6 +20,8 @@ export default function App() {
   const [malha, tentarDeNovo] = useMalha(pais)
   const folha = useMidia('(max-width: 720px), (hover: none)')
   const toque = useMidia('(hover: none)')
+  const compacto = useMidia('(max-width: 720px)')
+  const [creditos, setCreditos] = useState(false)
   const semMovimento = useMidia('(prefers-reduced-motion: reduce)')
 
   // Ao trocar de país, mantém o tema se ele existir lá; senão usa o primeiro.
@@ -55,7 +57,9 @@ export default function App() {
   useEffect(() => {
     const tecla = (e: KeyboardEvent) => e.key === 'Escape' && fechar()
     const fora = (e: PointerEvent) => {
-      if (!(e.target as Element).closest('.card, .estado, .fundo, .busca')) setFixo(null)
+      const alvo = e.target as Element
+      if (!alvo.closest('.card, .estado, .etiqueta, .molduras, .fundo, .busca')) setFixo(null)
+      if (!alvo.closest('footer')) setCreditos(false)
     }
     addEventListener('keydown', tecla)
     addEventListener('pointerdown', fora)
@@ -71,7 +75,7 @@ export default function App() {
         </div>
         <div className="controles">
           <SeletorTema temas={temas ?? []} valor={tema?.id ?? ''} aoMudar={setTemaId} />
-          <BuscaRegiao key={pais.id} pais={pais} aoEscolher={buscar} />
+          <BuscaRegiao key={pais.id} pais={pais} compacta={compacto} aoEscolher={buscar} />
         </div>
       </header>
       {tema && <Legenda tema={tema} />}
@@ -113,7 +117,13 @@ export default function App() {
         />
       )}
 
-      <footer>{toque ? 'Toque' : 'Passe o mouse ou toque'} em {artigo} {singular}. {pais.malha.creditos}</footer>
+      {/* No celular, os créditos ficam atrás de um botão para o rodapé caber numa linha. */}
+      <footer>
+        {toque ? 'Toque' : 'Passe o mouse ou toque'} em {artigo} {singular}.{' '}
+        <span className="creditos">{pais.malha.creditos}</span>
+        <button type="button" className="creditos-botao" aria-expanded={creditos} onClick={() => setCreditos((v) => !v)}>Créditos</button>
+        {creditos && <p className="creditos-pop" role="status">{pais.malha.creditos}</p>}
+      </footer>
     </main>
   )
 }

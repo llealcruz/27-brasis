@@ -1,6 +1,6 @@
 import { useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent } from 'react'
-import { calcularRotulos } from '../rotulos'
-import { ALTURA, LARGURA, type Forma } from '../useMalha'
+import { calcularRotulos, quadroDe } from '../rotulos'
+import type { Forma } from '../useMalha'
 import type { Pais, Tema } from '../types'
 
 interface Props {
@@ -21,6 +21,8 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
   const palco = useRef<HTMLDivElement>(null)
   const [medida, setMedida] = useState({ fs: SIGLA_MIN, folgaX: 0 })
   const { fs } = medida
+  // A caixa do mapa tem o formato do país (Argentina alta, Brasil quase quadrado): ocupa a área toda.
+  const q = useMemo(() => quadroDe(formas), [formas])
 
   // Converte o tamanho desejado em unidades do mapa, conforme a largura com que ele aparece.
   useLayoutEffect(() => {
@@ -28,7 +30,7 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
     if (!el) return
     const area = el.parentElement!
     const medir = () => {
-      const escala = el.offsetWidth / (LARGURA + 20)
+      const escala = el.offsetWidth / q.w
       if (!(escala > 0)) return
       // Sobra dos lados (telas largas): as etiquetas podem usar, com uma margem.
       const sobra = Math.max(0, (area.clientWidth - el.offsetWidth) / 2 - 12)
@@ -41,20 +43,73 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
     ro.observe(el)
     ro.observe(area)
     return () => ro.disconnect()
-  }, [])
-  const rotulos = useMemo(() => calcularRotulos(formas, medida.fs, medida.folgaX), [formas, medida])
+  }, [q])
+  const rotulos = useMemo(() => calcularRotulos(formas, q, medida.fs, medida.folgaX), [formas, q, medida])
 
   // Variáveis CSS direto no DOM: a inclinação não re-renderiza o React.
-  function inclinar(e: PointerEvent) {
+  function inclinarPara(x: number, y: number, forca: number) {
     const el = palco.current
-    if (!el || !animar || e.pointerType !== 'mouse') return
+    if (!el) return
     const r = el.getBoundingClientRect()
-    el.style.setProperty('--tx', String((e.clientX - r.left) / r.width - 0.5))
-    el.style.setProperty('--ty', String((e.clientY - r.top) / r.height - 0.5))
+    const limite = (v: number) => Math.max(-0.75, Math.min(0.75, v * forca))
+    el.style.setProperty('--tx', String(limite((x - r.left) / r.width - 0.5)))
+    el.style.setProperty('--ty', String(limite((y - r.top) / r.height - 0.5)))
   }
   function soltar() {
     palco.current?.style.setProperty('--tx', '0')
     palco.current?.style.setProperty('--ty', '0')
+  }
+
+  // Toque (celular): a maquete afunda para o lado do dedo; arrastando, inclina seguindo o dedo;
+  // ao soltar, volta com um quique (classe "soltando"). Arrastar não abre o card.
+  const dedo = useRef<{ id: number; x: number; y: number; arrastou: boolean } | null>(null)
+  const arrastou = useRef(false)
+  function tocar(e: PointerEvent) {
+    if (!animar || e.pointerType === 'mouse') return
+    dedo.current = { id: e.pointerId, x: e.clientX, y: e.clientY, arrastou: false }
+    arrastou.current = false
+    palco.current?.classList.remove('soltando')
+    inclinarPara(e.clientX, e.clientY, 0.6)
+  }
+  function mover(e: PointerEvent) {
+    if (e.pointerType === 'mouse') {
+      palco.current?.classList.remove('soltando')
+      return animar && inclinarPara(e.clientX, e.clientY, 1)
+    }
+    const d = dedo.current
+    if (!d || d.id !== e.pointerId) return
+    if (Math.hypot(e.clientX - d.x, e.clientY - d.y) > 10) d.arrastou = true
+    inclinarPara(e.clientX, e.clientY, d.arrastou ? 1.5 : 0.6)
+  }
+  function largar(e: PointerEvent) {
+    const d = dedo.current
+    if (!d || d.id !== e.pointerId) return
+    arrastou.current = d.arrastou
+    dedo.current = null
+    palco.current?.classList.add('soltando')
+    soltar()
+  }
+
+  // Onda: ao escolher uma região, as outras sobem e descem a partir dela, como teclas de piano.
+  function onda(origem: string) {
+    const o = formas.find((f) => f.sigla === origem)
+    if (!animar || !o) return
+    const centro = Object.fromEntries(formas.map((f) => [f.sigla, f]))
+    const longe = Math.hypot(q.w, q.h)
+    palco.current?.querySelectorAll<SVGPathElement>('.estado').forEach((el) => {
+      const f = centro[el.dataset.sigla!]
+      const d = f && Math.hypot(f.x - o.x, f.y - o.y)
+      if (!d) return
+      el.animate(
+        [{ transform: 'translateY(0)' }, { transform: `translateY(${-fs * 0.55}px)` }, { transform: 'translateY(0)' }],
+        { duration: 850, delay: (d / longe) * 1300, easing: 'cubic-bezier(.45, 0, .35, 1)' },
+      )
+    })
+    navigator.vibrate?.(12) // "tique" no Android; os outros ignoram
+  }
+  function escolher(sigla: string, x: number, y: number) {
+    onda(sigla)
+    aoEscolher(sigla, x, y)
   }
 
   const nome = Object.fromEntries(pais.regioes.map((r) => [r.sigla, r.nome]))
@@ -69,16 +124,20 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
     onPointerEnter: (e: PointerEvent) => e.pointerType === 'mouse' && aoPairar(sigla, e.clientX, e.clientY),
     onPointerMove: (e: PointerEvent) => e.pointerType === 'mouse' && aoPairar(sigla, e.clientX, e.clientY),
     onPointerLeave: (e: PointerEvent) => e.pointerType === 'mouse' && aoPairar(null, 0, 0),
-    onClick: (e: { clientX: number; clientY: number }) => aoEscolher(sigla, e.clientX, e.clientY),
+    onClick: (e: { clientX: number; clientY: number }) => {
+      if (arrastou.current) { arrastou.current = false; return }
+      escolher(sigla, e.clientX, e.clientY)
+    },
   })
   // As peças caem no lugar em onda, de cima para baixo (animação "encaixar" em styles.css).
-  const atraso = (f: Forma) => ({ '--atraso': `${Math.round((f.y / ALTURA) * 420)}ms` }) as CSSProperties
+  const atraso = (f: Forma) => ({ '--atraso': `${Math.round(((f.y - q.y) / q.h) * 420)}ms` }) as CSSProperties
 
   return (
-    <div className="palco" ref={palco} onPointerMove={inclinar} onPointerLeave={soltar}>
+    <div className="palco" ref={palco} style={{ '--asp': q.h / q.w } as CSSProperties} onPointerDown={tocar} onPointerMove={mover} onPointerUp={largar} onPointerCancel={largar}
+      onPointerLeave={(e) => e.pointerType === 'mouse' && soltar()}>
       <div className="sombra" aria-hidden="true" />
       <div className="maquete">
-        <svg viewBox={`-10 -24 ${LARGURA + 20} ${ALTURA + 56}`} role="group" aria-label={`Mapa: ${pais.nome}, ${tema.nome}`}>
+        <svg viewBox={`${q.x} ${q.y} ${q.w} ${q.h}`} role="group" aria-label={`Mapa: ${pais.nome}, ${tema.nome}`}>
           {/* Molduras dos arquipélagos: ficam atrás das ilhas e pegam o clique no mar entre elas. */}
           <g className="molduras">
             {[...rotulos.values()].map((r) => r.modo === 'moldura' && (
@@ -120,7 +179,7 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
                   if (e.key !== 'Enter' && e.key !== ' ') return
                   e.preventDefault()
                   const r = e.currentTarget.getBoundingClientRect()
-                  aoEscolher(f.sigla, r.right, r.top)
+                  escolher(f.sigla, r.right, r.top)
                 }}
               />
             ))}
@@ -133,7 +192,8 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
           <g className="siglas" style={{ fontSize: fs }} aria-hidden="true">
             {[...rotulos.values()].map((r) => {
               const f = formas.find((x) => x.sigla === r.sigla)!
-              if (r.modo === 'dentro') {
+              if (r.modo === 'dentro' || r.modo === 'nenhum') {
+                if (r.modo === 'nenhum' && r.sigla !== ativo) return null
                 return <text key={r.sigla} style={atraso(f)} x={r.x} y={r.y - (r.sigla === ativo ? 12 : 0)}>{r.sigla}</text>
               }
               return (

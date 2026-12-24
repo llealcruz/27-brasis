@@ -7,6 +7,8 @@ import type { Pais } from './types'
 export interface Forma {
   sigla: string; d: string; x: number; y: number; enclave: boolean
   caixa: Caixa; area: number; maior: number; partes: number
+  /** Veio de "encartes" (fora de posição): ganha moldura. */
+  encarte: boolean
 }
 export type Malha =
   | { status: 'carregando' }
@@ -31,7 +33,7 @@ function esquematico(pais: Pais): Forma[] {
   return Object.entries(pais.esquema ?? {}).map(([sigla, [c, l]]) => {
     const x = x0 + c * L
     const y = y0 + l * L
-    return { sigla, x: x + 39, y: y + 39, enclave: false, caixa: [[x, y], [x + 78, y + 78]], area: 78 * 78, maior: 78 * 78, partes: 1, d: `M${x + 10},${y}h58q10,0 10,10v58q0,10 -10,10h-58q-10,0 -10,-10v-58q0,-10 10,-10z` }
+    return { sigla, x: x + 39, y: y + 39, enclave: false, caixa: [[x, y], [x + 78, y + 78]], area: 78 * 78, maior: 78 * 78, partes: 1, encarte: false, d: `M${x + 10},${y}h58q10,0 10,10v58q0,10 -10,10h-58q-10,0 -10,-10v-58q0,-10 10,-10z` }
   })
 }
 
@@ -121,7 +123,7 @@ async function carregar(pais: Pais): Promise<Forma[]> {
       if (regioes.size !== pais.regioes.length) continue
       const lista = [...regioes]
       return lista.map(([sigla, r]) => ({
-        sigla, d: r.d, x: r.x, y: r.y, caixa: r.caixa, area: r.total, maior: r.maior, partes: r.partes,
+        sigla, d: r.d, x: r.x, y: r.y, caixa: r.caixa, area: r.total, maior: r.maior, partes: r.partes, encarte: !!pais.encartes?.[sigla],
         enclave: lista.some(([outra, o]) => outra !== sigla && dentro(r.caixa, o.caixa)),
       }))
     } catch {

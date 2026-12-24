@@ -10,7 +10,7 @@ export interface ConfigPais {
   divisao: { singular: string; plural: string; artigo: 'um' | 'uma' }
   malha: { chave: string; projecao?: 'plana' | 'mercator'; url?: string; creditos: string }
   fundo?: string[]
-  textura?: 'grama' | 'sol' | 'azulejo' | 'nenhuma'
+  textura?: 'grama' | 'sol' | 'azulejo' | 'ondas' | 'nenhuma'
   regioes: Regiao[]
   esquema?: Record<string, [number, number]>
   /** Regiões longe do resto (ilhas): o centro vai para `mover` ([longitude, latitude]) e o desenho
