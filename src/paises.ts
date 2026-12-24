@@ -53,6 +53,7 @@ export function usePais(): [Pais, (p: Pais) => void] {
     const raiz = document.documentElement.style
     if (pais.fundo) raiz.setProperty('--fundo-cores', pais.fundo.join(', '))
     else raiz.removeProperty('--fundo-cores')
+    document.documentElement.dataset.textura = pais.textura ?? 'grama'
   }, [pais])
 
   const escolher = useCallback((p: Pais) => {

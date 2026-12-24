@@ -10,6 +10,7 @@ export interface ConfigPais {
   divisao: { singular: string; plural: string; artigo: 'um' | 'uma' }
   malha: { chave: string; projecao?: 'plana' | 'mercator'; url?: string; creditos: string }
   fundo?: string[]
+  textura?: 'grama' | 'sol' | 'nenhuma'
   regioes: Regiao[]
   esquema?: Record<string, [number, number]>
 }

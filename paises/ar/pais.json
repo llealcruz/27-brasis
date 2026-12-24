@@ -1,0 +1,50 @@
+{
+  "nome": "Argentina",
+  "titulo": "24 Argentinas",
+  "descricao": "a Argentina, província por província",
+  "divisao": {
+    "singular": "província",
+    "plural": "províncias",
+    "artigo": "uma"
+  },
+  "malha": {
+    "chave": "in1",
+    "projecao": "mercator",
+    "creditos": "Malha territorial: Instituto Geográfico Nacional (IGN), Argentina — CC BY."
+  },
+  "fundo": [
+    "#5fa6de 0%",
+    "#4b92d3 24%",
+    "#3a7dc2 44%",
+    "#2d67aa 62%",
+    "#22528f 80%",
+    "#163a6c 100%"
+  ],
+  "textura": "sol",
+  "regioes": [
+    { "sigla": "CABA", "nome": "Cidade Autônoma de Buenos Aires", "codigo": "02" },
+    { "sigla": "BA", "nome": "Província de Buenos Aires", "codigo": "06" },
+    { "sigla": "CAT", "nome": "Catamarca", "codigo": "10" },
+    { "sigla": "CHA", "nome": "Chaco", "codigo": "22" },
+    { "sigla": "CHU", "nome": "Chubut", "codigo": "26" },
+    { "sigla": "CBA", "nome": "Córdoba", "codigo": "14" },
+    { "sigla": "COR", "nome": "Corrientes", "codigo": "18" },
+    { "sigla": "ER", "nome": "Entre Ríos", "codigo": "30" },
+    { "sigla": "FOR", "nome": "Formosa", "codigo": "34" },
+    { "sigla": "JUJ", "nome": "Jujuy", "codigo": "38" },
+    { "sigla": "LP", "nome": "La Pampa", "codigo": "42" },
+    { "sigla": "LR", "nome": "La Rioja", "codigo": "46" },
+    { "sigla": "MZA", "nome": "Mendoza", "codigo": "50" },
+    { "sigla": "MIS", "nome": "Misiones", "codigo": "54" },
+    { "sigla": "NQN", "nome": "Neuquén", "codigo": "58" },
+    { "sigla": "RN", "nome": "Río Negro", "codigo": "62" },
+    { "sigla": "SAL", "nome": "Salta", "codigo": "66" },
+    { "sigla": "SJ", "nome": "San Juan", "codigo": "70" },
+    { "sigla": "SL", "nome": "San Luis", "codigo": "74" },
+    { "sigla": "SC", "nome": "Santa Cruz", "codigo": "78" },
+    { "sigla": "SF", "nome": "Santa Fe", "codigo": "82" },
+    { "sigla": "SE", "nome": "Santiago del Estero", "codigo": "86" },
+    { "sigla": "TF", "nome": "Terra do Fogo", "codigo": "94" },
+    { "sigla": "TUC", "nome": "Tucumán", "codigo": "90" }
+  ]
+}

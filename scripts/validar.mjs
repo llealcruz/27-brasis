@@ -42,7 +42,7 @@ function validarPais(id) {
   const rp = `${r}/pais.json`
   const p = lerJson(join(pasta, 'pais.json'), rp)
   if (!p) return null
-  camposExtras(p, ['nome', 'titulo', 'descricao', 'padrao', 'divisao', 'malha', 'fundo', 'regioes', 'esquema'], rp)
+  camposExtras(p, ['nome', 'titulo', 'descricao', 'padrao', 'divisao', 'malha', 'fundo', 'textura', 'regioes', 'esquema'], rp)
   for (const c of ['nome', 'titulo', 'descricao']) {
     if (!texto(p[c])) erro(rp, `"${c}" é obrigatório (texto)`)
   }
@@ -97,6 +97,7 @@ function validarPais(id) {
   if (p.fundo !== undefined && (!Array.isArray(p.fundo) || p.fundo.length < 2 || !p.fundo.every(texto))) {
     erro(rp, '"fundo" deve ser uma lista de cores do centro para as bordas, ex.: ["#86c25c 0%", "#1d4a86 100%"]')
   }
+  if (p.textura !== undefined && !['grama', 'sol', 'nenhuma'].includes(p.textura)) erro(rp, '"textura" deve ser "grama", "sol" ou "nenhuma"')
   if (p.esquema !== undefined) {
     for (const [s, pos] of Object.entries(p.esquema)) {
       if (!siglas.has(s)) erro(rp, `"esquema" tem sigla desconhecida: ${s}`)

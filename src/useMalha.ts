@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import { geoIdentity, geoMercator, geoPath } from 'd3-geo'
+import { geoArea, geoIdentity, geoMercator, geoPath } from 'd3-geo'
 import type { Pais } from './types'
 
 /** `enclave`: região cercada por outra (ex.: DF dentro de GO); é desenhada por último. */
@@ -31,6 +31,28 @@ function esquematico(pais: Pais): Forma[] {
   })
 }
 
+/** Para a sigla: em MultiPolygon (ex.: Terra do Fogo + Malvinas) usa só o maior polígono,
+ *  senão o centro cairia no mar entre as ilhas. */
+function maiorPedaco(f: any, caminho: ReturnType<typeof geoPath>) {
+  if (f.geometry?.type !== 'MultiPolygon') return f
+  const pedacos = f.geometry.coordinates.map((coordinates: unknown) => ({ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates } }))
+  return pedacos.reduce((a: typeof f, b: typeof f) => (caminho.area(b) > caminho.area(a) ? b : a))
+}
+
+/** O d3 desenha na esfera e espera o contorno externo em sentido horário; o GeoJSON moderno
+ *  (RFC 7946) usa o anti-horário. Um polígono "ao contrário" vira o mundo inteiro menos ele,
+ *  então invertemos os anéis de todo polígono com área maior que meia esfera. */
+function acertarOrientacao(geo: { features: { geometry?: { type: string; coordinates: unknown } }[] }) {
+  for (const f of geo.features) {
+    const g = f.geometry
+    if (!g || (g.type !== 'Polygon' && g.type !== 'MultiPolygon')) continue
+    const poligonos = (g.type === 'Polygon' ? [g.coordinates] : g.coordinates) as number[][][][]
+    for (const aneis of poligonos) {
+      if (geoArea({ type: 'Polygon', coordinates: aneis }) > 2 * Math.PI) aneis.forEach((anel) => anel.reverse())
+    }
+  }
+}
+
 async function carregar(pais: Pais): Promise<Forma[]> {
   const fontes = [pais.malhaArquivo, pais.malha.url].filter((u): u is string => !!u)
   const porCodigo = new Map(pais.regioes.map((r) => [r.codigo ?? r.sigla, r.sigla]))
@@ -39,6 +61,7 @@ async function carregar(pais: Pais): Promise<Forma[]> {
       const res = await fetch(url, { signal: AbortSignal.timeout(12000) })
       if (!res.ok) continue
       const geo = await res.json()
+      acertarOrientacao(geo)
       const tamanho: [number, number] = [LARGURA, ALTURA]
       const projecao = pais.malha.projecao === 'plana'
         ? geoIdentity().reflectY(true).fitSize(tamanho, geo)
@@ -51,7 +74,7 @@ async function carregar(pais: Pais): Promise<Forma[]> {
         const d = caminho(f)
         if (!sigla || !d) continue
         const area = caminho.area(f)
-        const [x, y] = caminho.centroid(f)
+        const [x, y] = caminho.centroid(maiorPedaco(f, caminho))
         const caixa = caminho.bounds(f) as Caixa
         const atual = regioes.get(sigla)
         if (!atual) regioes.set(sigla, { d, x, y, area, caixa })

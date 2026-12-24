@@ -1,0 +1,212 @@
+{
+  "nome": "Patrimônio Mundial e parques nacionais",
+  "ordem": 1,
+  "categorias": {
+    "natural": {
+      "rotulo": "Patrimônio Mundial natural",
+      "cor": "#6fbf7f"
+    },
+    "cultural": {
+      "rotulo": "Patrimônio Mundial cultural",
+      "cor": "#f4c56a"
+    },
+    "parque": {
+      "rotulo": "Parque nacional",
+      "cor": "#e3a688"
+    }
+  },
+  "regioes": {
+    "CABA": {
+      "categoria": "cultural",
+      "titulo": "Museu e Lugar de Memória ESMA",
+      "resumo": "Antigo centro clandestino de detenção da ditadura (1976–1983), hoje museu.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2023",
+      "link": "https://whc.unesco.org/es/list/1681"
+    },
+    "BA": {
+      "categoria": "cultural",
+      "titulo": "Casa Curutchet, de Le Corbusier",
+      "resumo": "A casa em La Plata integra o patrimônio da obra de Le Corbusier, ao lado de prédios em outros seis países.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2016",
+      "link": "https://whc.unesco.org/es/list/1321"
+    },
+    "CAT": {
+      "categoria": "cultural",
+      "titulo": "Qhapaq Ñan, o Caminho Inca",
+      "resumo": "Trechos do Qhapaq Ñan, a rede de caminhos do Império Inca que atravessa seis países andinos, passam pela província.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2014",
+      "link": "https://whc.unesco.org/es/list/1459"
+    },
+    "CHA": {
+      "categoria": "parque",
+      "titulo": "Parque Nacional Chaco",
+      "resumo": "Protege florestas de quebracho-colorado, savanas e banhados do Chaco oriental.",
+      "fonte": "Administración de Parques Nacionales (APN)",
+      "ano": "1954",
+      "link": "https://www.argentina.gob.ar/parquesnacionales/chaco"
+    },
+    "CHU": {
+      "categoria": "natural",
+      "titulo": "Península Valdés",
+      "resumo": "Refúgio de baleias-francas-austrais, elefantes-marinhos e leões-marinhos.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1999",
+      "link": "https://whc.unesco.org/es/list/937"
+    },
+    "CBA": {
+      "categoria": "cultural",
+      "titulo": "Quarteirão e Estâncias Jesuíticas",
+      "resumo": "O quarteirão jesuíta no centro de Córdoba, com a antiga universidade, e cinco estâncias no interior.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2000",
+      "link": "https://whc.unesco.org/es/list/995"
+    },
+    "COR": {
+      "categoria": "parque",
+      "titulo": "Parque Nacional Iberá",
+      "resumo": "Os Esteros del Iberá, uma das maiores áreas úmidas da América do Sul, onde a onça-pintada foi reintroduzida.",
+      "fonte": "Administración de Parques Nacionales (APN)",
+      "ano": "2018",
+      "link": "https://www.argentina.gob.ar/parquesnacionales/ibera"
+    },
+    "ER": {
+      "categoria": "parque",
+      "titulo": "Parque Nacional El Palmar",
+      "resumo": "Protege os palmares de yatay, uma palmeira nativa, às margens do rio Uruguai.",
+      "fonte": "Administración de Parques Nacionales (APN)",
+      "ano": "1965",
+      "link": "https://www.argentina.gob.ar/parquesnacionales/elpalmar"
+    },
+    "FOR": {
+      "categoria": "parque",
+      "titulo": "Parque Nacional Río Pilcomayo",
+      "resumo": "Banhados e lagoas do Chaco úmido, como a Laguna Blanca, na fronteira com o Paraguai.",
+      "fonte": "Administración de Parques Nacionales (APN)",
+      "ano": "1951",
+      "link": "https://www.argentina.gob.ar/parquesnacionales/riopilcomayo"
+    },
+    "JUJ": {
+      "categoria": "cultural",
+      "titulo": "Quebrada de Humahuaca",
+      "resumo": "Vale andino usado como rota há mais de 10 mil anos, onde fica o Cerro de los Siete Colores.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2003",
+      "link": "https://whc.unesco.org/es/list/1116"
+    },
+    "LP": {
+      "categoria": "parque",
+      "titulo": "Parque Nacional Lihué Calel",
+      "resumo": "Serras isoladas no meio da planície pampeana, com sítios arqueológicos de milhares de anos.",
+      "fonte": "Administración de Parques Nacionales (APN)",
+      "ano": "1976",
+      "link": "https://www.argentina.gob.ar/parquesnacionales/lihuecalel"
+    },
+    "LR": {
+      "categoria": "natural",
+      "titulo": "Parque Nacional Talampaya",
+      "resumo": "Cânions de paredões vermelhos; junto com Ischigualasto, guarda um dos registros fósseis mais completos do Triássico.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2000",
+      "link": "https://whc.unesco.org/es/list/966"
+    },
+    "MZA": {
+      "categoria": "cultural",
+      "titulo": "Qhapaq Ñan, o Caminho Inca",
+      "resumo": "Trechos do Qhapaq Ñan, a rede de caminhos do Império Inca que atravessa seis países andinos, passam pela província. Mendoza também tem o Aconcágua, a montanha mais alta das Américas.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2014",
+      "link": "https://whc.unesco.org/es/list/1459"
+    },
+    "MIS": {
+      "categoria": "natural",
+      "titulo": "Parque Nacional Iguazú",
+      "resumo": "Protege as Cataratas do Iguaçu, na fronteira com o Brasil, cercadas pela selva paranaense.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1984",
+      "link": "https://whc.unesco.org/es/list/303"
+    },
+    "NQN": {
+      "categoria": "parque",
+      "titulo": "Parque Nacional Lanín",
+      "resumo": "Ao pé do vulcão Lanín, com florestas de araucária (pehuén).",
+      "fonte": "Administración de Parques Nacionales (APN)",
+      "ano": "1945",
+      "link": "https://www.argentina.gob.ar/parquesnacionales/lanin"
+    },
+    "RN": {
+      "categoria": "parque",
+      "titulo": "Parque Nacional Nahuel Huapi",
+      "resumo": "Em volta do lago Nahuel Huapi e de Bariloche; tem origem no Parque Nacional del Sud, de 1922, o primeiro do país.",
+      "fonte": "Administración de Parques Nacionales (APN)",
+      "ano": "1934",
+      "link": "https://www.argentina.gob.ar/parquesnacionales/nahuelhuapi"
+    },
+    "SAL": {
+      "categoria": "cultural",
+      "titulo": "Qhapaq Ñan, o Caminho Inca",
+      "resumo": "Trechos do Qhapaq Ñan, a rede de caminhos do Império Inca que atravessa seis países andinos, passam pela província. Salta também abriga o Parque Nacional Los Cardones.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2014",
+      "link": "https://whc.unesco.org/es/list/1459"
+    },
+    "SJ": {
+      "categoria": "natural",
+      "titulo": "Ischigualasto, o \"Vale da Lua\"",
+      "resumo": "Paisagem desértica com fósseis de alguns dos dinossauros mais antigos que se conhecem.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2000",
+      "link": "https://whc.unesco.org/es/list/966"
+    },
+    "SL": {
+      "categoria": "parque",
+      "titulo": "Parque Nacional Sierra de las Quijadas",
+      "resumo": "Paredões de arenito vermelho em forma de anfiteatro, com sítios de fósseis.",
+      "fonte": "Administración de Parques Nacionales (APN)",
+      "ano": "1991",
+      "link": "https://www.argentina.gob.ar/parquesnacionales/sierradelasquijadas"
+    },
+    "SC": {
+      "categoria": "natural",
+      "titulo": "Parque Nacional Los Glaciares",
+      "resumo": "Abriga o glaciar Perito Moreno, parte do Campo de Gelo Patagônico Sul.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1981",
+      "link": "https://whc.unesco.org/es/list/145"
+    },
+    "SF": {
+      "categoria": "parque",
+      "titulo": "Parque Nacional Islas de Santa Fe",
+      "resumo": "Ilhas e áreas úmidas no vale do rio Paraná.",
+      "fonte": "Administración de Parques Nacionales (APN)",
+      "ano": "2010",
+      "link": "https://www.argentina.gob.ar/parquesnacionales/islasdesantafe"
+    },
+    "SE": {
+      "categoria": "parque",
+      "titulo": "Parque Nacional Copo",
+      "resumo": "Protege um dos maiores trechos que restam da floresta do Chaco seco.",
+      "fonte": "Administración de Parques Nacionales (APN)",
+      "ano": "2000",
+      "link": "https://www.argentina.gob.ar/parquesnacionales/copo"
+    },
+    "TF": {
+      "categoria": "parque",
+      "titulo": "Parque Nacional Tierra del Fuego",
+      "resumo": "O parque nacional mais austral do país, junto a Ushuaia e ao canal Beagle.",
+      "fonte": "Administración de Parques Nacionales (APN)",
+      "ano": "1960",
+      "link": "https://www.argentina.gob.ar/parquesnacionales/tierradelfuego"
+    },
+    "TUC": {
+      "categoria": "cultural",
+      "titulo": "Qhapaq Ñan, o Caminho Inca",
+      "resumo": "Trechos do Qhapaq Ñan, a rede de caminhos do Império Inca que atravessa seis países andinos, passam pela província.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2014",
+      "link": "https://whc.unesco.org/es/list/1459"
+    }
+  }
+}
