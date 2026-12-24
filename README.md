@@ -117,7 +117,6 @@ essa também falhar, mostra um mapa esquemático de quadrados, com um aviso.
   do MAFF, em inglês quando existe e em japonês nos demais casos. Quando um prato da seleção já
   estava no tema de produtos (Inaniwa udon, shijimi, Miwa somen, fugu de
   Shimonoseki) ou não tinha página no banco, usamos o outro prato da seleção.
-
 - Festivais: um festival por província. A fonte principal é o JNTO
   (Organização Nacional de Turismo do Japão), com páginas também em português.
   O ano é o da última atualização da página no sitemap do JNTO. Onde o JNTO não
