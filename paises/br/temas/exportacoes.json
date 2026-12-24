@@ -25,10 +25,6 @@
     "industria": {
       "rotulo": "Indústria",
       "cor": "#f4c56a"
-    },
-    "todo": {
-      "rotulo": "A confirmar",
-      "cor": "#d9d7d0"
     }
   },
   "regioes": {
@@ -81,11 +77,11 @@
       "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
     },
     "DF": {
-      "categoria": "todo",
-      "titulo": "Principal produto a confirmar",
-      "resumo": "Não foi possível confirmar qual item lidera o ano completo. Consulte o Comex Stat.",
-      "fonte": "",
-      "ano": "",
+      "categoria": "carne",
+      "titulo": "Carne de frango — principal produto exportado",
+      "resumo": "Carnes de aves somam 41% das exportações do Distrito Federal. A soja vem em segundo lugar.",
+      "fonte": "MDIC / Comex Stat",
+      "ano": "2025",
       "link": "https://comexstat.mdic.gov.br"
     },
     "ES": {
@@ -161,11 +157,11 @@
       "link": "https://moonbh.com.br/buzzbh/2026/08/26/produto-mais-exportado-cada-estado-brasil-minas-gerais/"
     },
     "PE": {
-      "categoria": "todo",
-      "titulo": "Principal produto a confirmar",
-      "resumo": "As compilações consultadas divergem entre automóveis e combustíveis. Consulte o Comex Stat.",
-      "fonte": "",
-      "ano": "",
+      "categoria": "industria",
+      "titulo": "Automóveis — principal produto exportado",
+      "resumo": "Carros de passeio, do polo automotivo de Goiana, somam 26% das exportações do estado. O açúcar vem em segundo lugar.",
+      "fonte": "MDIC / Comex Stat",
+      "ano": "2025",
       "link": "https://comexstat.mdic.gov.br"
     },
     "PI": {

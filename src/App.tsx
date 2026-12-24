@@ -14,7 +14,8 @@ interface Alvo { sigla: string; x: number; y: number }
 export default function App() {
   const [pais, setPais] = usePais()
   const temas = useTemas(pais)
-  const [temaId, setTemaId] = useState<string | null>(null)
+  // O tema escolhido vale só para o país em que foi escolhido: trocar de país sempre abre o primeiro tema.
+  const [escolha, setEscolha] = useState<{ pais: string; tema: string } | null>(null)
   const [previa, setPrevia] = useState<Alvo | null>(null)
   const [fixo, setFixo] = useState<Alvo | null>(null)
   const [malha, tentarDeNovo] = useMalha(pais)
@@ -24,8 +25,7 @@ export default function App() {
   const [creditos, setCreditos] = useState(false)
   const semMovimento = useMidia('(prefers-reduced-motion: reduce)')
 
-  // Ao trocar de país, mantém o tema se ele existir lá; senão usa o primeiro.
-  const tema = temas?.find((t) => t.id === temaId) ?? temas?.[0]
+  const tema = (escolha?.pais === pais.id && temas?.find((t) => t.id === escolha.tema)) || temas?.[0]
   const alvo = fixo ?? previa
   const nomeDe = (sigla: string) => pais.regioes.find((r) => r.sigla === sigla)?.nome ?? sigla
   const { singular, artigo } = pais.divisao
@@ -74,7 +74,7 @@ export default function App() {
           <h1>{pais.titulo}</h1>
         </div>
         <div className="controles">
-          <SeletorTema temas={temas ?? []} valor={tema?.id ?? ''} aoMudar={setTemaId} />
+          <SeletorTema temas={temas ?? []} valor={tema?.id ?? ''} aoMudar={(id) => setEscolha({ pais: pais.id, tema: id })} />
           <BuscaRegiao key={pais.id} pais={pais} compacta={compacto} aoEscolher={buscar} />
         </div>
       </header>

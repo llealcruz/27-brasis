@@ -1,0 +1,412 @@
+{
+  "nome": "Produtos com indicação geográfica",
+  "ordem": 3,
+  "categorias": {
+    "carne": {
+      "rotulo": "Carnes",
+      "cor": "#f2a999"
+    },
+    "mar": {
+      "rotulo": "Peixes e frutos do mar",
+      "cor": "#8fc1e3"
+    },
+    "fruta": {
+      "rotulo": "Frutas",
+      "cor": "#9fd38a"
+    },
+    "lavoura": {
+      "rotulo": "Verduras, legumes e grãos",
+      "cor": "#d6e28a"
+    },
+    "preparado": {
+      "rotulo": "Chás, temperos e doces",
+      "cor": "#e7b98a"
+    },
+    "outro": {
+      "rotulo": "Seda e tatame",
+      "cor": "#c9a3d4"
+    },
+    "sem": {
+      "rotulo": "Sem produto registrado",
+      "cor": "#e6e1cf"
+    }
+  },
+  "regioes": {
+    "HOK": {
+      "categoria": "fruta",
+      "titulo": "Melão de Yubari (Yubari Melon)",
+      "resumo": "Melão de polpa alaranjada cultivado em Yubari. Registro nº 4 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2015",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "AOM": {
+      "categoria": "fruta",
+      "titulo": "Groselha-negra de Aomori (Aomori Cassis)",
+      "resumo": "Cassis cultivada em Aomori. Registro nº 1 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2015",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "IWT": {
+      "categoria": "carne",
+      "titulo": "Carne de Maesawa (Maesawa Gyu)",
+      "resumo": "Carne de gado wagyu criado em Maesawa, no sul de Iwate. Registro nº 28 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2017",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "MYG": {
+      "categoria": "mar",
+      "titulo": "Salmão de Miyagi (Miyagi Salmon)",
+      "resumo": "Salmão-prateado criado no mar de Miyagi. Registro nº 31 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2017",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "AKT": {
+      "categoria": "preparado",
+      "titulo": "Inaniwa Udon",
+      "resumo": "Macarrão udon fino, esticado à mão e seco, da região de Inaniwa, em Yuzawa. Registro nº 181 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2026",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "YGT": {
+      "categoria": "carne",
+      "titulo": "Carne de Yonezawa (Yonezawa Gyu)",
+      "resumo": "Carne wagyu da região de Yonezawa, no sul de Yamagata. Registro nº 26 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2017",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "FKS": {
+      "categoria": "preparado",
+      "titulo": "Anpo-gaki de Date",
+      "resumo": "Caqui seco de polpa macia, quase como geleia, feito na região de Date. Registro nº 123 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2023",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "IBR": {
+      "categoria": "lavoura",
+      "titulo": "Abóbora de Edosaki (Edosaki Kabocha)",
+      "resumo": "Abóbora japonesa (kabocha) cultivada em Edosaki. Registro nº 6 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2015",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "TCG": {
+      "categoria": "lavoura",
+      "titulo": "Trigo-sarraceno de Kanuma",
+      "resumo": "Variedade local de trigo-sarraceno de Kanuma, usada para fazer soba. Registro nº 136 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2023",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "GNM": {
+      "categoria": "lavoura",
+      "titulo": "Pepino de Takayama",
+      "resumo": "Pepino cultivado na vila de Takayama. Registro nº 163 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2025",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "STM": {
+      "categoria": "sem",
+      "titulo": "Ainda sem produto registrado",
+      "resumo": "Saitama ainda não tem nenhum produto no registro de Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2026",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "CHB": {
+      "categoria": "sem",
+      "titulo": "Ainda sem produto registrado",
+      "resumo": "Chiba ainda não tem nenhum produto no registro de Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2026",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "TKY": {
+      "categoria": "carne",
+      "titulo": "Tokyo Shamo",
+      "resumo": "Frango da raça shamo, de carne firme, criado em Tóquio. Registro nº 77 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2019",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "KNG": {
+      "categoria": "sem",
+      "titulo": "Ainda sem produto registrado",
+      "resumo": "Kanagawa ainda não tem nenhum produto no registro de Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2026",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "NGT": {
+      "categoria": "lavoura",
+      "titulo": "Edamame de Kurosaki (Kurosaki Chamame)",
+      "resumo": "Edamame aromático cultivado em Kurosaki, em Niigata. Registro nº 29 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2017",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "TYM": {
+      "categoria": "fruta",
+      "titulo": "Melancia gigante de Nyuzen",
+      "resumo": "Melancias enormes e alongadas, cultivadas em Nyuzen. Registro nº 53 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2017",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "IKW": {
+      "categoria": "preparado",
+      "titulo": "Ishiri",
+      "resumo": "Molho de peixe fermentado da península de Noto. Registro nº 146 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2024",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "FKI": {
+      "categoria": "mar",
+      "titulo": "Caranguejo de Echizen (Echizen Gani)",
+      "resumo": "Caranguejo-das-neves pescado no mar do Japão, na costa de Fukui. Registro nº 69 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2018",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "YMN": {
+      "categoria": "lavoura",
+      "titulo": "Soja Akebono (Akebono Daizu)",
+      "resumo": "Soja de grão grande cultivada em Akebono, também consumida como edamame. Registro nº 119 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2022",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "NGN": {
+      "categoria": "preparado",
+      "titulo": "Ichida-gaki",
+      "resumo": "Caqui seco coberto por um pó branco de açúcar natural, do vale do rio Tenryu. Registro nº 13 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2016",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "GIF": {
+      "categoria": "carne",
+      "titulo": "Carne de Hida (Hida Gyu)",
+      "resumo": "Carne wagyu da região de Hida, nas montanhas de Gifu. Registro nº 126 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2023",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "SZK": {
+      "categoria": "preparado",
+      "titulo": "Chá fukamushi de Kikugawa",
+      "resumo": "Chá verde cozido no vapor por mais tempo (fukamushi), de Kikugawa. Registro nº 130 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2023",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "AIC": {
+      "categoria": "preparado",
+      "titulo": "Hatcho Miso",
+      "resumo": "Missô de soja envelhecido em grandes barris de madeira, em Okazaki. Registro nº 49 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2017",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "MIE": {
+      "categoria": "carne",
+      "titulo": "Carne de Matsusaka (Tokusan Matsusaka Ushi)",
+      "resumo": "Carne wagyu de Matsusaka, uma das mais conhecidas do Japão. Registro nº 25 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2017",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "SIG": {
+      "categoria": "carne",
+      "titulo": "Carne de Omi (Omi Gyu)",
+      "resumo": "Carne wagyu da região de Omi, em volta do lago Biwa. Registro nº 56 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2017",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "KYT": {
+      "categoria": "lavoura",
+      "titulo": "Pimentão Manganji (Manganji Amato)",
+      "resumo": "Pimentão comprido e adocicado, sem ardor, da região de Maizuru. Registro nº 37 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2017",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "OSK": {
+      "categoria": "lavoura",
+      "titulo": "Berinjela-d'água de Senshu (Senshu Mizunasu)",
+      "resumo": "Berinjela muito suculenta, que pode ser comida crua, do sul de Osaka. Registro nº 161 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2025",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "HYG": {
+      "categoria": "carne",
+      "titulo": "Kobe Beef",
+      "resumo": "Carne do gado Tajima, famosa no mundo todo pelo marmoreio. Registro nº 3 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2015",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "NAR": {
+      "categoria": "preparado",
+      "titulo": "Miwa Somen",
+      "resumo": "Macarrão finíssimo de trigo, esticado à mão, da região de Miwa. Registro nº 12 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2016",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "WKY": {
+      "categoria": "fruta",
+      "titulo": "Pêssego de Aragawa",
+      "resumo": "Pêssegos cultivados na região de Aragawa, no vale do rio Kinokawa. Registro nº 133 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2023",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "TTR": {
+      "categoria": "lavoura",
+      "titulo": "Rakkyo das dunas de Tottori",
+      "resumo": "Rakkyo, um parente da cebolinha muito usado em conserva, cultivado nas dunas de areia. Registro nº 11 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2016",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "SMN": {
+      "categoria": "mar",
+      "titulo": "Shijimi do lago Shinji",
+      "resumo": "Pequenos mariscos de água salobra do lago Shinji. Registro nº 171 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2025",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "OKY": {
+      "categoria": "lavoura",
+      "titulo": "Bardana de Tsurajima (Tsurajima Gobou)",
+      "resumo": "Bardana (gobo), uma raiz comprida e macia, de Tsurajima, em Kurashiki. Registro nº 24 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2016",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "HRS": {
+      "categoria": "carne",
+      "titulo": "Carne de Hiba (Hiba Gyu)",
+      "resumo": "Carne wagyu da região de Hiba, no norte da província. Registro nº 83 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2019",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "YMG": {
+      "categoria": "mar",
+      "titulo": "Shimonoseki Fuku",
+      "resumo": "Baiacu (fugu), chamado de fuku na região, que passa pelo mercado de Shimonoseki. Registro nº 19 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2016",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "TKS": {
+      "categoria": "fruta",
+      "titulo": "Sudachi de Tokushima",
+      "resumo": "Cítrico pequeno e azedo, usado para temperar peixes e outros pratos. Registro nº 129 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2023",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "KGW": {
+      "categoria": "fruta",
+      "titulo": "Melancia quadrada de Zentsuji",
+      "resumo": "Melancias cultivadas dentro de caixas, que crescem em forma de cubo. Registro nº 82 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2019",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "EHM": {
+      "categoria": "outro",
+      "titulo": "Seda crua de Iyo (Iyo Ito)",
+      "resumo": "Fio de seda crua: um dos poucos registros que não são comida. Registro nº 10 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2016",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "KOC": {
+      "categoria": "fruta",
+      "titulo": "Yuzu de Monobe (Monobe Yuzu)",
+      "resumo": "Yuzu, um cítrico muito aromático, cultivado no vale do rio Monobe. Registro nº 96 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2020",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "FKO": {
+      "categoria": "preparado",
+      "titulo": "Gyokuro tradicional de Yame",
+      "resumo": "Chá verde gyokuro, cultivado à sombra antes da colheita, de Yame. Registro nº 5 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2015",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "SAG": {
+      "categoria": "lavoura",
+      "titulo": "Nabo de Onnayama",
+      "resumo": "Nabo daikon de casca avermelhada, cultivado em Onnayama, em Taku. Registro nº 121 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2022",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "NGS": {
+      "categoria": "mar",
+      "titulo": "Karasumi de Nagasaki",
+      "resumo": "Ova de tainha salgada e seca ao sol, uma iguaria de Nagasaki. Registro nº 132 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2023",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "KMM": {
+      "categoria": "carne",
+      "titulo": "Kumamoto Akaushi",
+      "resumo": "Carne de gado wagyu de pelagem marrom-avermelhada. Registro nº 67 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2018",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "OIT": {
+      "categoria": "outro",
+      "titulo": "Tatame de Kunisaki (Kunisaki Shichitoui Omote)",
+      "resumo": "Cobertura de tatame tecida com shichitoui, um junco da península de Kunisaki. Registro nº 22 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2016",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "MYZ": {
+      "categoria": "carne",
+      "titulo": "Carne de Miyazaki (Miyazaki Gyu)",
+      "resumo": "Carne wagyu negra criada em Miyazaki. Registro nº 55 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2017",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "KGS": {
+      "categoria": "mar",
+      "titulo": "Katsuobushi de Makurazaki",
+      "resumo": "Bonito seco e defumado, base do caldo dashi, de Makurazaki. Registro nº 168 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2025",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    },
+    "OKN": {
+      "categoria": "preparado",
+      "titulo": "Açúcar mascavo de Okinawa (Okinawa Kokuto)",
+      "resumo": "Açúcar mascavo de cana, feito nas ilhas de Okinawa. Registro nº 172 da Indicação Geográfica do Japão.",
+      "fonte": "Ministério da Agricultura do Japão (MAFF) — registro GI",
+      "ano": "2025",
+      "link": "https://www.maff.go.jp/e/policies/intel/gi_act/register.html"
+    }
+  }
+}

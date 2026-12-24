@@ -11,6 +11,8 @@ export default function SeletorPais({ paises, atual, aoMudar }: Props) {
   const raiz = useRef<HTMLDivElement>(null)
   const botao = useRef<HTMLButtonElement>(null)
   const lista = useRef<HTMLUListElement>(null)
+  // Na primeira visita a bandeira pulsa, para mostrar que dá para trocar de país. Some depois do primeiro clique.
+  const [novato, setNovato] = useState(() => { try { return !localStorage.getItem('paisVisto') } catch { return false } })
 
   useEffect(() => {
     if (!aberto) return
@@ -21,6 +23,10 @@ export default function SeletorPais({ paises, atual, aoMudar }: Props) {
   }, [aberto])
 
   function abrir() {
+    if (novato) {
+      setNovato(false)
+      try { localStorage.setItem('paisVisto', '1') } catch { /* modo privado */ }
+    }
     setIndice(Math.max(0, paises.findIndex((p) => p.id === atual.id)))
     setAberto(true)
   }
@@ -38,7 +44,8 @@ export default function SeletorPais({ paises, atual, aoMudar }: Props) {
       <button
         ref={botao}
         type="button"
-        className="pais-botao"
+        className={`pais-botao${novato ? ' pais-botao--novo' : ''}`}
+        title="Trocar país"
         aria-haspopup="listbox"
         aria-expanded={aberto}
         aria-label={`País: ${atual.nome}. Trocar país`}
