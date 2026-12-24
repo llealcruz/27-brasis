@@ -42,7 +42,9 @@ essa também falhar, mostra um mapa esquemático de quadrados, com um aviso.
 
 - Malha territorial: IBGE (API de malhas, qualidade mínima, por UF).
 - Exportações (2025): MDIC / Comex Stat, por meio de compilação jornalística
-  (Moon BH). Vale conferir no portal oficial.
+  (Moon BH). Pernambuco e Distrito Federal foram consultados direto na API do
+  Comex Stat (exportações de 2025 por posição SH4), que também confirmou São
+  Paulo.
 - População: Censo 2022 (IBGE), com números conferidos na lista da Wikipédia.
   São Paulo foi conferido também no IBGE Cidades. Os links dos cards levam ao IBGE.
 - Biomas: Mapa de Biomas IBGE/MMA de 2004. O IBGE revisou os limites depois,
@@ -73,6 +75,8 @@ essa também falhar, mostra um mapa esquemático de quadrados, com um aviso.
 - Patrimônio: Lista do Patrimônio Mundial da UNESCO. Nos distritos sem
   patrimônio próprio, o mapa mostra uma área protegida da Rede Nacional de
   Áreas Protegidas (ICNF).
+- Produtos: um produto DOP ou IGP por distrito, com o ano de registro no
+  eAmbrosia, o registro de indicações geográficas da Comissão Europeia.
 
 ## Sobre os dados do Japão
 
@@ -87,3 +91,6 @@ essa também falhar, mostra um mapa esquemático de quadrados, com um aviso.
 - Patrimônio: Lista do Patrimônio Mundial da UNESCO. Nas províncias sem
   patrimônio próprio, o mapa mostra um parque nacional ou, onde não há, um parque
   quase-nacional (Ministério do Meio Ambiente do Japão).
+- Produtos: um produto por província do registro de Indicação Geográfica do
+  Ministério da Agricultura do Japão (MAFF), com o número e o ano do registro.
+  Saitama, Chiba e Kanagawa ainda não têm produto registrado.

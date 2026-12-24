@@ -2,7 +2,8 @@ import type { Caixa, Forma } from './useMalha'
 
 /**
  * Onde vai a sigla de cada região, para o tamanho de letra atual (`fs`, em unidades do mapa):
- * - "dentro": cabe na própria região, no centro (o caso comum);
+ * - "dentro": cabe na própria região, no centro (o caso comum). Se não couber no tamanho normal,
+ *   tenta uma letra menor (`tam`) antes de ir para fora: regiões médias de mapas densos (Japão);
  * - "fora": região pequena demais; a sigla vai para uma etiqueta num espaço livre (de
  *   preferência o mar), ligada por uma linha. A etiqueta também é clicável;
  * - "moldura": arquipélago de ilhas miúdas (ex.: Açores) ou região dos "encartes" (fora de
@@ -12,7 +13,7 @@ import type { Caixa, Forma } from './useMalha'
  * Tudo é calculado sozinho a partir da malha, então vale para qualquer país novo.
  */
 export type Rotulo =
-  | { sigla: string; modo: 'dentro'; x: number; y: number }
+  | { sigla: string; modo: 'dentro'; x: number; y: number; tam?: number }
   | { sigla: string; modo: 'nenhum'; x: number; y: number }
   | { sigla: string; modo: 'fora'; x: number; y: number; w: number; h: number; ax: number; ay: number; px: number; py: number }
   | { sigla: string; modo: 'moldura'; x: number; y: number; w: number; h: number; caixa: Caixa }
@@ -56,12 +57,20 @@ function mapaDeTerra(formas: Forma[], q: Quadro) {
   c.canvas.width = W
   c.canvas.height = H
   c.setTransform(ESCALA, 0, 0, ESCALA, -q.x * ESCALA, -q.y * ESCALA)
-  c.fillStyle = '#000'
-  for (const f of formas) c.fill(new Path2D(f.d))
+  // Cada região pintada com uma cor = seu índice + 1 (no vermelho e verde), para saber qual região está em cada ponto.
+  formas.forEach((f, k) => {
+    c.fillStyle = `rgb(${(k + 1) & 255}, ${(k + 1) >> 8}, 0)`
+    c.fill(new Path2D(f.d))
+  })
   const px = c.getImageData(0, 0, W, H).data
-  return (x: number, y: number) => {
+  const pos = (x: number, y: number) => {
     const i = Math.floor((x - q.x) * ESCALA), j = Math.floor((y - q.y) * ESCALA)
-    return i >= 0 && j >= 0 && i < W && j < H && px[(j * W + i) * 4 + 3] > 0
+    return i >= 0 && j >= 0 && i < W && j < H ? (j * W + i) * 4 : -1
+  }
+  return {
+    terra: (x: number, y: number) => { const p = pos(x, y); return p >= 0 && px[p + 3] > 0 },
+    // Só pixels opacos (fora das bordas suavizadas) dizem a região com certeza.
+    regiaoEm: (x: number, y: number) => { const p = pos(x, y); return p >= 0 && px[p + 3] === 255 ? px[p] + px[p + 1] * 256 - 1 : -1 },
   }
 }
 
@@ -81,19 +90,28 @@ export function calcularRotulos(formas: Forma[], q: Quadro, fs: number, folgaX =
   const pequenas: Forma[] = []
 
   // 1. Quem cabe dentro: a caixa do texto (com uma margem) tem que cair toda dentro da região.
+  //    Primeiro no tamanho normal; depois numa letra 25% menor.
+  const pontos = [[0, 0], [-.5, -.5], [.5, -.5], [-.5, .5], [.5, .5], [-.5, 0], [.5, 0], [0, -.5], [0, .5]]
   for (const f of formas) {
-    const w = larguraTexto(f.sigla, fs), h = fs * 0.95
     const caminho = new Path2D(f.d)
-    const pontos = [[0, 0], [-.5, -.5], [.5, -.5], [-.5, .5], [.5, .5], [-.5, 0], [.5, 0], [0, -.5], [0, .5]]
-    const cabe = pontos.every(([dx, dy]) => c.isPointInPath(caminho, f.x + dx * (w + fs * .1), f.y + dy * h * .85))
-    const caixa = ret(f.x, f.y, w, h)
-    if (cabe && !f.encarte && !ocupado.some((o) => cruza(o, caixa))) {
-      saida.set(f.sigla, { sigla: f.sigla, modo: 'dentro', x: f.x, y: f.y })
+    const tenta = (t: number) => {
+      const w = larguraTexto(f.sigla, t), h = t * 0.95
+      const caixa = ret(f.x, f.y, w, h)
+      const cabe = pontos.every(([dx, dy]) => c.isPointInPath(caminho, f.x + dx * (w + t * .1), f.y + dy * h * .85))
+      return cabe && !ocupado.some((o) => cruza(o, caixa)) ? caixa : null
+    }
+    const normal = f.encarte ? null : tenta(fs)
+    const menor = f.encarte || normal ? null : tenta(fs * 0.75)
+    const caixa = normal ?? menor
+    if (caixa) {
+      saida.set(f.sigla, { sigla: f.sigla, modo: 'dentro', x: f.x, y: f.y, tam: normal ? undefined : fs * 0.75 })
       ocupado.push(folga(caixa, fs * .15))
     } else pequenas.push(f)
   }
 
-  const terra = mapaDeTerra(formas, q)
+  const { terra, regiaoEm } = mapaDeTerra(formas, q)
+  // Etiqueta nunca cobre outra região que ficou sem sigla dentro: ela ficaria difícil de clicar.
+  const semSigla = new Set(pequenas.map((f) => formas.indexOf(f)))
   const h = fs * 1.5
   const pilula = (s: string) => larguraTexto(s, fs) + fs * 0.95
 
@@ -134,7 +152,13 @@ export function calcularRotulos(formas: Forma[], q: Quadro, fs: number, folgaX =
         const px = Math.min(Math.max(f.x, r.x0), r.x1), py = Math.min(Math.max(f.y, r.y0), r.y1)
         const linha = [f.x, f.y, px, py]
         let emTerra = 0
-        for (const ix of [r.x0 + 2, x, r.x1 - 2]) for (const iy of [r.y0 + 2, y, r.y1 - 2]) emTerra += Number(terra(ix, iy))
+        let cobre = false
+        for (const ix of [r.x0 + 2, x, r.x1 - 2]) for (const iy of [r.y0 + 2, y, r.y1 - 2]) {
+          emTerra += Number(terra(ix, iy))
+          const k = regiaoEm(ix, iy)
+          if (k >= 0 && semSigla.has(k) && formas[k] !== f) cobre = true
+        }
+        if (cobre) continue
         const cruzamentos = linhas.filter((l) => segmentos(l, linha)).length
         const nota = emTerra * 12 + dist * dist * 3.5 + cruzamentos * 250 + (1 - Math.cos(ang - fora)) * 14
         if (!melhor || nota < melhor.nota) melhor = { x, y, nota, linha }

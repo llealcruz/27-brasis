@@ -1,0 +1,192 @@
+{
+  "nome": "Produtos com denominação de origem",
+  "ordem": 3,
+  "categorias": {
+    "queijo": {
+      "rotulo": "Queijos",
+      "cor": "#f4d58d"
+    },
+    "carne": {
+      "rotulo": "Carnes e enchidos",
+      "cor": "#f2a999"
+    },
+    "fruta": {
+      "rotulo": "Frutas",
+      "cor": "#9fd38a"
+    },
+    "pastelaria": {
+      "rotulo": "Pastelaria e doces",
+      "cor": "#e7b98a"
+    },
+    "vinho": {
+      "rotulo": "Vinhos",
+      "cor": "#c9a3d4"
+    },
+    "outro": {
+      "rotulo": "Arroz",
+      "cor": "#e6e1cf"
+    }
+  },
+  "regioes": {
+    "AVE": {
+      "categoria": "pastelaria",
+      "titulo": "Ovos Moles de Aveiro",
+      "resumo": "Doce de gema de ovo e açúcar envolto em hóstia, em forma de conchas e peixes. Protegido como IGP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "2009",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "BEJ": {
+      "categoria": "queijo",
+      "titulo": "Queijo Serpa",
+      "resumo": "Queijo de leite cru de ovelha, de pasta amanteigada, coalhado com flor de cardo. Protegido como DOP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "1996",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "BRA": {
+      "categoria": "vinho",
+      "titulo": "Vinho Verde",
+      "resumo": "Vinho da região demarcada do Minho, conhecido pela frescura e pela acidez leve. Protegido como DOP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "1991",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "BGC": {
+      "categoria": "carne",
+      "titulo": "Alheira de Mirandela",
+      "resumo": "Enchido de carnes e pão, que se come frito ou grelhado. Protegido como IGP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "2016",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "CTB": {
+      "categoria": "fruta",
+      "titulo": "Cereja do Fundão",
+      "resumo": "Cereja da Cova da Beira, cultivada nas encostas da serra da Gardunha. Protegido como IGP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "2020",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "COI": {
+      "categoria": "pastelaria",
+      "titulo": "Pastel de Tentúgal",
+      "resumo": "Massa finíssima, quase transparente, recheada com doce de ovos, de tradição conventual. Protegido como IGP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "2013",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "EVO": {
+      "categoria": "queijo",
+      "titulo": "Queijo de Évora",
+      "resumo": "Queijo curado de leite cru de ovelha, de sabor forte e ligeiramente picante. Protegido como DOP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "1996",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "FAR": {
+      "categoria": "fruta",
+      "titulo": "Citrinos do Algarve",
+      "resumo": "Laranjas, tangerinas e limões cultivados no Algarve. Protegido como IGP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "1996",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "GUA": {
+      "categoria": "queijo",
+      "titulo": "Queijo Serra da Estrela",
+      "resumo": "Queijo de leite cru de ovelha, de pasta tão amanteigada que se come à colher. Protegido como DOP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "1996",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "LEI": {
+      "categoria": "fruta",
+      "titulo": "Maçã de Alcobaça",
+      "resumo": "Maçãs cultivadas na região de Alcobaça e arredores, no Oeste. Protegido como IGP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "1996",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "LIS": {
+      "categoria": "pastelaria",
+      "titulo": "Pastel de feijão de Torres Vedras",
+      "resumo": "Pastel de feijão branco, amêndoa e ovos. É um dos registros mais recentes de Portugal. Protegido como IGP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "2025",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "PTG": {
+      "categoria": "queijo",
+      "titulo": "Queijo de Nisa",
+      "resumo": "Queijo de leite cru de ovelha, de pasta semidura, coalhado com flor de cardo. Protegido como DOP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "1996",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "POR": {
+      "categoria": "carne",
+      "titulo": "Capão de Freamunde",
+      "resumo": "Galo castrado criado ao ar livre, prato tradicional do Natal. Protegido como IGP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "2015",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "SAN": {
+      "categoria": "outro",
+      "titulo": "Arroz Carolino das Lezírias Ribatejanas",
+      "resumo": "Arroz carolino das planícies do Tejo, de grão que absorve bem o caldo. Protegido como IGP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "2008",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "SET": {
+      "categoria": "queijo",
+      "titulo": "Queijo de Azeitão",
+      "resumo": "Queijo amanteigado de leite cru de ovelha, feito junto à serra da Arrábida. Protegido como DOP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "1996",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "VCT": {
+      "categoria": "carne",
+      "titulo": "Carne Cachena da Peneda",
+      "resumo": "Carne de vacas cachenas, uma raça pequena criada nas serras da Peneda e do Soajo. Protegido como DOP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "2002",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "VRL": {
+      "categoria": "pastelaria",
+      "titulo": "Pastel de Chaves",
+      "resumo": "Pastel de massa folhada recheado com carne picada, em forma de meia-lua. Protegido como IGP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "2015",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "VIS": {
+      "categoria": "fruta",
+      "titulo": "Maçã Bravo de Esmolfe",
+      "resumo": "Maçã pequena e muito perfumada, de uma variedade antiga de Esmolfe, em Penalva do Castelo. Protegido como DOP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "1996",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "AÇORES": {
+      "categoria": "fruta",
+      "titulo": "Ananás dos Açores",
+      "resumo": "Ananás cultivado em estufas na ilha de São Miguel. Protegido como DOP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "1996",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    },
+    "MADEIRA": {
+      "categoria": "vinho",
+      "titulo": "Vinho da Madeira",
+      "resumo": "Vinho fortificado da ilha da Madeira, capaz de envelhecer por muitas décadas. Protegido como DOP na União Europeia.",
+      "fonte": "Comissão Europeia — Registro eAmbrosia",
+      "ano": "1991",
+      "link": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+    }
+  }
+}

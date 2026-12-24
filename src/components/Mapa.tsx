@@ -194,7 +194,7 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
               const f = formas.find((x) => x.sigla === r.sigla)!
               if (r.modo === 'dentro' || r.modo === 'nenhum') {
                 if (r.modo === 'nenhum' && r.sigla !== ativo) return null
-                return <text key={r.sigla} style={atraso(f)} x={r.x} y={r.y - (r.sigla === ativo ? 12 : 0)}>{r.sigla}</text>
+                return <text key={r.sigla} style={{ ...atraso(f), fontSize: r.modo === 'dentro' ? r.tam : undefined }} x={r.x} y={r.y - (r.sigla === ativo ? 12 : 0)}>{r.sigla}</text>
               }
               return (
                 <g key={r.sigla} className={`etiqueta${r.sigla === ativo ? ' ativa' : ''}`} style={atraso(f)} {...ponteiro(r.sigla)}>
