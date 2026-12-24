@@ -38,6 +38,16 @@ body::after {
   mask-image: radial-gradient(ellipse 80% 78% at 50% 56%, #000 15%, transparent 85%);
 }
 :root[data-textura='sol'] { --sombra-mapa: rgb(8 22 55 / .5); }
+/* Textura "azulejo": padrão de azulejo branco e sutil sobre o azul-cobalto (Portugal). */
+:root[data-textura='azulejo'] body::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='white' stroke-width='1.6'%3E%3Crect x='.5' y='.5' width='71' height='71' stroke-width='1' stroke-opacity='.55'/%3E%3Cpath d='M36 13 59 36 36 59 13 36Z'/%3E%3Ccircle cx='36' cy='36' r='9'/%3E%3Cpath d='M36 27v18M27 36h18' stroke-width='1.1'/%3E%3Cpath d='M0 17A17 17 0 0 0 17 0M55 0A17 17 0 0 0 72 17M72 55A17 17 0 0 0 55 72M17 72A17 17 0 0 0 0 55'/%3E%3C/g%3E%3Ccircle cx='36' cy='36' r='2.6' fill='white'/%3E%3C/svg%3E");
+  background-size: 72px 72px;
+  background-position: center;
+  opacity: .13;
+  -webkit-mask-image: radial-gradient(ellipse 72% 70% at 50% 56%, #000 30%, transparent 85%);
+  mask-image: radial-gradient(ellipse 72% 70% at 50% 56%, #000 30%, transparent 85%);
+}
+:root[data-textura='azulejo'] { --sombra-mapa: rgb(5 15 45 / .55); }
 
 main { max-width: 1100px; margin: 0 auto; padding: clamp(14px, 1.8vw, 20px) 20px 8px; text-align: center; }
 /* Cabeçalho e legenda ficam acima da caixa do mapa, que pode passar por baixo deles.

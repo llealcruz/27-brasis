@@ -1,0 +1,184 @@
+{
+  "nome": "População de cada distrito",
+  "ordem": 2,
+  "categorias": {
+    "g": {
+      "rotulo": "Mais de 1 milhão",
+      "cor": "#2f9e6a"
+    },
+    "m": {
+      "rotulo": "500 mil a 1 milhão",
+      "cor": "#6cc08f"
+    },
+    "p": {
+      "rotulo": "200 a 500 mil",
+      "cor": "#a8dcb9"
+    },
+    "pp": {
+      "rotulo": "Menos de 200 mil",
+      "cor": "#dff2e5"
+    }
+  },
+  "regioes": {
+    "AVE": {
+      "categoria": "m",
+      "titulo": "700.787 habitantes",
+      "resumo": "Capital de distrito: Aveiro. É o 5º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "BEJ": {
+      "categoria": "pp",
+      "titulo": "144.401 habitantes",
+      "resumo": "Capital de distrito: Beja. É o 17º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "BRA": {
+      "categoria": "m",
+      "titulo": "846.293 habitantes",
+      "resumo": "Capital de distrito: Braga. É o 4º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "BGC": {
+      "categoria": "pp",
+      "titulo": "122.804 habitantes",
+      "resumo": "Capital de distrito: Bragança. É o 19º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "CTB": {
+      "categoria": "pp",
+      "titulo": "177.962 habitantes",
+      "resumo": "Capital de distrito: Castelo Branco. É o 15º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "COI": {
+      "categoria": "p",
+      "titulo": "408.551 habitantes",
+      "resumo": "Capital de distrito: Coimbra. É o 9º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "EVO": {
+      "categoria": "pp",
+      "titulo": "152.444 habitantes",
+      "resumo": "Capital de distrito: Évora. É o 16º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "FAR": {
+      "categoria": "p",
+      "titulo": "467.343 habitantes",
+      "resumo": "Capital de distrito: Faro. É o 6º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "GUA": {
+      "categoria": "pp",
+      "titulo": "142.974 habitantes",
+      "resumo": "Capital de distrito: Guarda. É o 18º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "LEI": {
+      "categoria": "p",
+      "titulo": "458.605 habitantes",
+      "resumo": "Capital de distrito: Leiria. É o 7º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "LIS": {
+      "categoria": "g",
+      "titulo": "2.275.385 habitantes",
+      "resumo": "Capital de distrito: Lisboa. É o mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "PTG": {
+      "categoria": "pp",
+      "titulo": "104.923 habitantes",
+      "resumo": "Capital de distrito: Portalegre. É o menos populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "POR": {
+      "categoria": "g",
+      "titulo": "1.785.405 habitantes",
+      "resumo": "Capital de distrito: Porto. É o 2º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "SAN": {
+      "categoria": "p",
+      "titulo": "424.973 habitantes",
+      "resumo": "Capital de distrito: Santarém. É o 8º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "SET": {
+      "categoria": "m",
+      "titulo": "874.806 habitantes",
+      "resumo": "Capital de distrito: Setúbal. É o 3º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "VCT": {
+      "categoria": "p",
+      "titulo": "231.266 habitantes",
+      "resumo": "Capital de distrito: Viana do Castelo. É o 13º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "VRL": {
+      "categoria": "pp",
+      "titulo": "185.695 habitantes",
+      "resumo": "Capital de distrito: Vila Real. É o 14º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "VIS": {
+      "categoria": "p",
+      "titulo": "351.292 habitantes",
+      "resumo": "Capital de distrito: Viseu. É o 10º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "AÇORES": {
+      "categoria": "p",
+      "titulo": "236.413 habitantes",
+      "resumo": "Região autónoma; a sede do governo fica em Ponta Delgada. É o 12º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    },
+    "MADEIRA": {
+      "categoria": "p",
+      "titulo": "250.744 habitantes",
+      "resumo": "Região autónoma; capital: Funchal. É o 11º mais populoso dos 18 distritos e 2 regiões autónomas.",
+      "fonte": "INE — Censos 2021",
+      "ano": "2021",
+      "link": "https://censos.ine.pt/"
+    }
+  }
+}

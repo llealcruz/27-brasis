@@ -59,3 +59,17 @@ essa também falhar, mostra um mapa esquemático de quadrados, com um aviso.
 - Patrimônio: Lista do Patrimônio Mundial da UNESCO. Nas províncias sem
   patrimônio próprio, o mapa mostra um parque nacional da APN.
 - Regiões: divisão estatística do INDEC (Anuario Estadístico 2019).
+
+## Sobre os dados de Portugal
+
+- Malha: distritos e regiões autónomas da DGT (Direção-Geral do Território),
+  obtidos via geoBoundaries sob a licença ODbL 1.0. O arquivo derivado
+  `paises/pt/malha.geojson` continua sob a ODbL. Foi simplificado com o
+  mapshaper, sem as Ilhas Selvagens, e os Açores e a Madeira foram
+  reposicionados e reduzidos (encartes), como nos mapas portugueses: não estão
+  na posição nem na escala reais.
+- População: INE, Censos 2021 (soma dos concelhos de cada distrito; o total dá
+  os 10.343.066 habitantes do país).
+- Patrimônio: Lista do Patrimônio Mundial da UNESCO. Nos distritos sem
+  patrimônio próprio, o mapa mostra uma área protegida da Rede Nacional de
+  Áreas Protegidas (ICNF).
