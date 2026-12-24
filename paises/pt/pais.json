@@ -1,0 +1,46 @@
+{
+  "nome": "Portugal",
+  "titulo": "20 Portugais",
+  "descricao": "Portugal, distrito por distrito",
+  "divisao": {
+    "singular": "distrito",
+    "plural": "distritos",
+    "artigo": "um"
+  },
+  "malha": {
+    "chave": "shapeISO",
+    "projecao": "mercator",
+    "creditos": "Malha: DGT, via geoBoundaries (ODbL); Açores e Madeira fora de escala e de posição."
+  },
+  "fundo": [
+    "#4a78c8 0%",
+    "#3c69bb 24%",
+    "#2f58a8 44%",
+    "#244891 62%",
+    "#1b3876 80%",
+    "#122755 100%"
+  ],
+  "textura": "azulejo",
+  "regioes": [
+    { "sigla": "AVE", "nome": "Aveiro", "codigo": "PT-01" },
+    { "sigla": "BEJ", "nome": "Beja", "codigo": "PT-02" },
+    { "sigla": "BRA", "nome": "Braga", "codigo": "PT-03" },
+    { "sigla": "BGC", "nome": "Bragança", "codigo": "PT-04" },
+    { "sigla": "CTB", "nome": "Castelo Branco", "codigo": "PT-05" },
+    { "sigla": "COI", "nome": "Coimbra", "codigo": "PT-06" },
+    { "sigla": "EVO", "nome": "Évora", "codigo": "PT-07" },
+    { "sigla": "FAR", "nome": "Faro", "codigo": "PT-08" },
+    { "sigla": "GUA", "nome": "Guarda", "codigo": "PT-09" },
+    { "sigla": "LEI", "nome": "Leiria", "codigo": "PT-10" },
+    { "sigla": "LIS", "nome": "Lisboa", "codigo": "PT-11" },
+    { "sigla": "PTG", "nome": "Portalegre", "codigo": "PT-12" },
+    { "sigla": "POR", "nome": "Porto", "codigo": "PT-13" },
+    { "sigla": "SAN", "nome": "Santarém", "codigo": "PT-14" },
+    { "sigla": "SET", "nome": "Setúbal", "codigo": "PT-15" },
+    { "sigla": "VCT", "nome": "Viana do Castelo", "codigo": "PT-16" },
+    { "sigla": "VRL", "nome": "Vila Real", "codigo": "PT-17" },
+    { "sigla": "VIS", "nome": "Viseu", "codigo": "PT-18" },
+    { "sigla": "AÇORES", "nome": "Açores", "codigo": "PT-20" },
+    { "sigla": "MADEIRA", "nome": "Madeira", "codigo": "PT-30" }
+  ]
+}

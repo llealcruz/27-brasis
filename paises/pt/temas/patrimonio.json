@@ -1,0 +1,180 @@
+{
+  "nome": "Patrimônio Mundial e áreas protegidas",
+  "ordem": 1,
+  "categorias": {
+    "natural": {
+      "rotulo": "Patrimônio Mundial natural",
+      "cor": "#6fbf7f"
+    },
+    "cultural": {
+      "rotulo": "Patrimônio Mundial cultural",
+      "cor": "#f4c56a"
+    },
+    "area": {
+      "rotulo": "Parque ou reserva natural",
+      "cor": "#e3a688"
+    }
+  },
+  "regioes": {
+    "AVE": {
+      "categoria": "area",
+      "titulo": "Reserva Natural das Dunas de São Jacinto",
+      "resumo": "Dunas e mata junto à ria de Aveiro.",
+      "fonte": "ICNF — Rede Nacional de Áreas Protegidas",
+      "ano": "1979",
+      "link": "https://www.icnf.pt/conservacao/rnapareasprotegidas"
+    },
+    "BEJ": {
+      "categoria": "area",
+      "titulo": "Parque Natural do Vale do Guadiana",
+      "resumo": "O vale do rio Guadiana, nos concelhos de Serpa e Mértola.",
+      "fonte": "ICNF — Rede Nacional de Áreas Protegidas",
+      "ano": "1995",
+      "link": "https://www.icnf.pt/conservacao/rnapareasprotegidas"
+    },
+    "BRA": {
+      "categoria": "cultural",
+      "titulo": "Centro histórico de Guimarães",
+      "resumo": "Ligado à formação de Portugal no século XII. Braga tem também o Santuário do Bom Jesus do Monte, Patrimônio Mundial desde 2019.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2001",
+      "link": "https://whc.unesco.org/es/list/1031"
+    },
+    "BGC": {
+      "categoria": "cultural",
+      "titulo": "Alto Douro Vinhateiro",
+      "resumo": "Parte da região vinhateira do Douro fica no sul do distrito. Bragança abriga também o Parque Natural de Montesinho.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2001",
+      "link": "https://whc.unesco.org/es/list/1046"
+    },
+    "CTB": {
+      "categoria": "area",
+      "titulo": "Parque Natural do Tejo Internacional",
+      "resumo": "Escarpas do rio Tejo na fronteira com a Espanha, refúgio de abutres e cegonhas-pretas.",
+      "fonte": "ICNF — Rede Nacional de Áreas Protegidas",
+      "ano": "2000",
+      "link": "https://www.icnf.pt/conservacao/rnapareasprotegidas"
+    },
+    "COI": {
+      "categoria": "cultural",
+      "titulo": "Universidade de Coimbra",
+      "resumo": "Uma das universidades mais antigas da Europa, com a Biblioteca Joanina.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2013",
+      "link": "https://whc.unesco.org/es/list/1387"
+    },
+    "EVO": {
+      "categoria": "cultural",
+      "titulo": "Centro histórico de Évora",
+      "resumo": "Cidade amuralhada com o Templo Romano, a Sé e o casario caiado de branco.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1986",
+      "link": "https://whc.unesco.org/es/list/361"
+    },
+    "FAR": {
+      "categoria": "area",
+      "titulo": "Parque Natural da Ria Formosa",
+      "resumo": "Laguna costeira com ilhas-barreira, salinas e aves migratórias.",
+      "fonte": "ICNF — Rede Nacional de Áreas Protegidas",
+      "ano": "1987",
+      "link": "https://www.icnf.pt/conservacao/rnapareasprotegidas"
+    },
+    "GUA": {
+      "categoria": "cultural",
+      "titulo": "Arte rupestre do Vale do Côa",
+      "resumo": "Milhares de gravuras do Paleolítico ao ar livre, em Vila Nova de Foz Côa.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1998",
+      "link": "https://whc.unesco.org/es/list/866"
+    },
+    "LEI": {
+      "categoria": "cultural",
+      "titulo": "Mosteiro da Batalha",
+      "resumo": "Mosteiro gótico erguido para celebrar a vitória de Aljubarrota, em 1385. O distrito tem também o Mosteiro de Alcobaça.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1983",
+      "link": "https://whc.unesco.org/es/list/264"
+    },
+    "LIS": {
+      "categoria": "cultural",
+      "titulo": "Mosteiro dos Jerónimos e Torre de Belém",
+      "resumo": "Monumentos manuelinos ligados aos Descobrimentos. O distrito tem também a Paisagem Cultural de Sintra e o Palácio de Mafra, ambos Patrimônio Mundial.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1983",
+      "link": "https://whc.unesco.org/es/list/263"
+    },
+    "PTG": {
+      "categoria": "cultural",
+      "titulo": "Fortificações de Elvas",
+      "resumo": "Cidade-quartel na fronteira, com o maior conjunto de fortificações abaluartadas com fossos secos do mundo.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2012",
+      "link": "https://whc.unesco.org/es/list/1367"
+    },
+    "POR": {
+      "categoria": "cultural",
+      "titulo": "Centro histórico do Porto",
+      "resumo": "O casario da Ribeira à beira do Douro, a Ponte Luís I e o Mosteiro da Serra do Pilar.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1996",
+      "link": "https://whc.unesco.org/es/list/755"
+    },
+    "SAN": {
+      "categoria": "cultural",
+      "titulo": "Convento de Cristo, em Tomar",
+      "resumo": "Antiga sede dos Templários e depois da Ordem de Cristo.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1983",
+      "link": "https://whc.unesco.org/es/list/265"
+    },
+    "SET": {
+      "categoria": "area",
+      "titulo": "Parque Natural da Arrábida",
+      "resumo": "Serra calcária debruçada sobre o mar, entre Setúbal e Sesimbra.",
+      "fonte": "ICNF — Rede Nacional de Áreas Protegidas",
+      "ano": "1976",
+      "link": "https://www.icnf.pt/conservacao/rnapareasprotegidas"
+    },
+    "VCT": {
+      "categoria": "area",
+      "titulo": "Parque Nacional da Peneda-Gerês",
+      "resumo": "O único parque nacional de Portugal, na fronteira com a Galiza.",
+      "fonte": "ICNF — Rede Nacional de Áreas Protegidas",
+      "ano": "1971",
+      "link": "https://www.icnf.pt/conservacao/rnapareasprotegidas"
+    },
+    "VRL": {
+      "categoria": "cultural",
+      "titulo": "Alto Douro Vinhateiro",
+      "resumo": "Vinhedos em socalcos nas encostas do Douro, onde se produz o vinho do Porto.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2001",
+      "link": "https://whc.unesco.org/es/list/1046"
+    },
+    "VIS": {
+      "categoria": "cultural",
+      "titulo": "Alto Douro Vinhateiro",
+      "resumo": "A margem sul da região vinhateira do Douro, como Lamego, fica no distrito.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "2001",
+      "link": "https://whc.unesco.org/es/list/1046"
+    },
+    "AÇORES": {
+      "categoria": "cultural",
+      "titulo": "Angra do Heroísmo",
+      "resumo": "Na ilha Terceira, foi escala obrigatória das rotas oceânicas entre os séculos XV e XIX. As vinhas da ilha do Pico também são Patrimônio Mundial.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1983",
+      "link": "https://whc.unesco.org/es/list/206"
+    },
+    "MADEIRA": {
+      "categoria": "natural",
+      "titulo": "Floresta Laurissilva",
+      "resumo": "A maior área que resta da floresta de loureiros que já cobriu boa parte do sul da Europa.",
+      "fonte": "UNESCO — Lista do Patrimônio Mundial",
+      "ano": "1999",
+      "link": "https://whc.unesco.org/es/list/934"
+    }
+  }
+}
