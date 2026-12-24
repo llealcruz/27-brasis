@@ -49,6 +49,11 @@ essa também falhar, mostra um mapa esquemático de quadrados, com um aviso.
   São Paulo foi conferido também no IBGE Cidades. Os links dos cards levam ao IBGE.
 - Biomas: Mapa de Biomas IBGE/MMA de 2004. O IBGE revisou os limites depois,
   então os percentuais podem ter mudado.
+- Festas populares: 12 estados usam celebrações e expressões registradas como
+  Patrimônio Cultural do Brasil pelo IPHAN (plataforma Bem Brasileiro), com o
+  ano do registro. Os outros 15 usam fontes oficiais estaduais ou municipais,
+  como leis, agências de notícias dos governos e prefeituras. O ano é o da
+  página citada.
 
 ## Sobre os dados da Argentina
 

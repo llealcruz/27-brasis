@@ -1,0 +1,244 @@
+{
+  "nome": "Festa popular de cada estado",
+  "ordem": 6,
+  "categorias": {
+    "religiosa": {
+      "rotulo": "Festas religiosas",
+      "cor": "#8fa9c9"
+    },
+    "junina": {
+      "rotulo": "Festas juninas",
+      "cor": "#f4c56a"
+    },
+    "folguedo": {
+      "rotulo": "Bois, congados e danças",
+      "cor": "#b9d77a"
+    },
+    "carnaval": {
+      "rotulo": "Carnaval",
+      "cor": "#f2a999"
+    },
+    "tradicao": {
+      "rotulo": "Tradições do campo e da imigração",
+      "cor": "#d7b3e0"
+    }
+  },
+  "regioes": {
+    "AC": {
+      "categoria": "religiosa",
+      "titulo": "Novenário de Nossa Senhora da Glória",
+      "resumo": "A procissão de 15 de agosto, em Cruzeiro do Sul, leva quase 50 mil fiéis às ruas. É a maior manifestação de fé do Acre, repetida todo ano desde 1918.",
+      "fonte": "Agência de Notícias do Acre",
+      "ano": "2023",
+      "link": "https://agencia.ac.gov.br/procissao-em-honra-a-nossa-senhora-da-gloria-fe-e-devocao-levam-quase-50-mil-fieis-as-ruas-de-cruzeiro-do-sul/"
+    },
+    "AL": {
+      "categoria": "religiosa",
+      "titulo": "Bom Jesus dos Navegantes de Penedo",
+      "resumo": "Procissão por terra e pelas águas do rio São Francisco, celebrada desde 1884. É a maior festa religiosa de Alagoas e do Baixo São Francisco.",
+      "fonte": "Prefeitura de Penedo",
+      "ano": "2022",
+      "link": "https://penedo.al.gov.br/2022/01/09/penedenses-e-visitantes-celebram-bom-jesus-dos-navegantes-na-praca-da-fe/"
+    },
+    "AP": {
+      "categoria": "folguedo",
+      "titulo": "Marabaixo",
+      "resumo": "Tradição afro-amapaense de tambor, canto e dança de saias rodadas, com versos chamados \"ladrões\". É Patrimônio Cultural do Brasil desde 2018.",
+      "fonte": "IPHAN — Patrimônio Cultural do Brasil",
+      "ano": "2018",
+      "link": "https://bcr.iphan.gov.br/bens-culturais/marabaixo/"
+    },
+    "AM": {
+      "categoria": "folguedo",
+      "titulo": "Boi-bumbá de Parintins",
+      "resumo": "Festa de música, dança e teatro que move comunidades inteiras do Médio Amazonas. O festival de Parintins leva o boi para a arena. É Patrimônio Cultural do Brasil desde 2018.",
+      "fonte": "IPHAN — Patrimônio Cultural do Brasil",
+      "ano": "2018",
+      "link": "https://bcr.iphan.gov.br/bens-culturais/complexo-cultural-do-boi-bumba-do-medio-amazonas-e-parintins/"
+    },
+    "BA": {
+      "categoria": "religiosa",
+      "titulo": "Festa do Senhor do Bonfim",
+      "resumo": "Desde 1745, abre o ano em Salvador, com missas, cortejo e a lavagem das escadarias da basílica, unindo a fé católica e a matriz africana. É Patrimônio Cultural do Brasil desde 2013.",
+      "fonte": "IPHAN — Patrimônio Cultural do Brasil",
+      "ano": "2013",
+      "link": "https://bcr.iphan.gov.br/bens-culturais/festa-do-senhor-bom-jesus-do-bonfim/"
+    },
+    "CE": {
+      "categoria": "religiosa",
+      "titulo": "Pau da Bandeira de Barbalha",
+      "resumo": "Dezenas de homens carregam nos ombros um tronco enorme até a igreja matriz, onde ele é erguido com a bandeira de Santo Antônio. É Patrimônio Cultural do Brasil desde 2015.",
+      "fonte": "IPHAN — Patrimônio Cultural do Brasil",
+      "ano": "2015",
+      "link": "https://bcr.iphan.gov.br/bens-culturais/festa-do-pau-da-bandeira-de-santo-antonio-em-barbalha-ce/"
+    },
+    "DF": {
+      "categoria": "religiosa",
+      "titulo": "Via Sacra de Planaltina",
+      "resumo": "Encenação da Paixão de Cristo no Morro da Capelinha, feita por voluntários desde 1973. Em 2023, o grupo completou 50 anos.",
+      "fonte": "Câmara Legislativa do DF",
+      "ano": "2023",
+      "link": "https://www.cl.df.gov.br/-/cldf-homenageia-os-50-da-via-sacra-de-planaltina"
+    },
+    "ES": {
+      "categoria": "religiosa",
+      "titulo": "Festa da Penha",
+      "resumo": "Homenagem à padroeira do Espírito Santo no Convento da Penha, em Vila Velha. É a maior festa religiosa do estado e a terceira maior do Brasil.",
+      "fonte": "Governo do Espírito Santo",
+      "ano": "2016",
+      "link": "https://www.es.gov.br/Not%C3%ADcia/festa-da-penha-religiosidade-movimenta-turismo-no-espirito-santo"
+    },
+    "GO": {
+      "categoria": "religiosa",
+      "titulo": "Festa do Divino de Pirenópolis",
+      "resumo": "Celebrada desde 1819, com as folias e a escolha do imperador do Divino, numa tradição trazida de Portugal. É Patrimônio Cultural do Brasil desde 2010.",
+      "fonte": "IPHAN — Patrimônio Cultural do Brasil",
+      "ano": "2010",
+      "link": "https://bcr.iphan.gov.br/bens-culturais/festa-do-divino-espirito-santo-de-pirenopolis-go/"
+    },
+    "MA": {
+      "categoria": "folguedo",
+      "titulo": "Bumba-meu-boi",
+      "resumo": "No ciclo junino, o boi nasce, vive e morre em rituais de música, dança e teatro, na história de Pai Francisco e Catirina. É patrimônio do Brasil (2011) e da humanidade pela UNESCO (2019).",
+      "fonte": "IPHAN — Patrimônio Cultural do Brasil",
+      "ano": "2011",
+      "link": "https://bcr.iphan.gov.br/bens-culturais/complexo-cultural-do-bumba-meu-boi-do-maranhao/"
+    },
+    "MT": {
+      "categoria": "religiosa",
+      "titulo": "Festa de São Benedito",
+      "resumo": "Festa do padroeiro de Cuiabá na Igreja do Rosário, no centro histórico, com missa de madrugada, alvorada de fogos e lavagem da escadaria.",
+      "fonte": "Governo de Mato Grosso (Secretaria de Cultura)",
+      "ano": "2017",
+      "link": "https://www.secel.mt.gov.br/en/-/7696386-secretaria-de-cultura-apoia-festas-tradicionais-do-calendario-de-cuiaba"
+    },
+    "MS": {
+      "categoria": "junina",
+      "titulo": "Banho de São João de Corumbá",
+      "resumo": "Na noite de 23 para 24 de junho, procissões levam a imagem de São João para ser banhada no rio Paraguai. É Patrimônio Cultural do Brasil desde 2021.",
+      "fonte": "IPHAN — Patrimônio Cultural do Brasil",
+      "ano": "2021",
+      "link": "https://bcr.iphan.gov.br/bens-culturais/banho-de-sao-joao-de-corumba-e-ladario-ms/"
+    },
+    "MG": {
+      "categoria": "folguedo",
+      "titulo": "Reinados e Congados",
+      "resumo": "Festas a Nossa Senhora do Rosário e a santos negros, com coroação de reis congos, cortejos, danças e cantos. É Patrimônio Cultural do Brasil desde 2025.",
+      "fonte": "IPHAN — Patrimônio Cultural do Brasil",
+      "ano": "2025",
+      "link": "https://bcr.iphan.gov.br/bens-culturais/saberes-do-rosario-reinados-congados-e-congadas/"
+    },
+    "PA": {
+      "categoria": "religiosa",
+      "titulo": "Círio de Nazaré",
+      "resumo": "No segundo domingo de outubro, uma multidão acompanha a imagem da santa pelas ruas de Belém, segurando a corda. É patrimônio do Brasil (2004) e da humanidade pela UNESCO (2013).",
+      "fonte": "IPHAN — Patrimônio Cultural do Brasil",
+      "ano": "2004",
+      "link": "https://bcr.iphan.gov.br/bens-culturais/cirio-de-nossa-senhora-de-nazare/"
+    },
+    "PB": {
+      "categoria": "junina",
+      "titulo": "São João de Campina Grande",
+      "resumo": "Um mês de forró, quadrilhas e comidas de milho. Em 2026, a Paraíba reconheceu por lei Campina Grande como a cidade do \"Maior São João do Mundo\".",
+      "fonte": "Assembleia Legislativa da Paraíba",
+      "ano": "2026",
+      "link": "https://www.al.pb.leg.br/68506/alpb-aprova-projeto-de-lei-que-oficializa-campina-grande-como-a-cidade-do-maior-sao-joao-do-mundo.html"
+    },
+    "PR": {
+      "categoria": "religiosa",
+      "titulo": "Festa de Nossa Senhora do Rocio",
+      "resumo": "Festa da padroeira do Paraná, em Paranaguá, realizada há mais de dois séculos. Atrai cerca de 500 mil pessoas ao longo da programação.",
+      "fonte": "Agência Estadual de Notícias do Paraná",
+      "ano": "2025",
+      "link": "https://www.parana.pr.gov.br/aen/Noticia/Festa-do-Rocio-celebra-padroeira-do-Parana-e-reforca-o-turismo-religioso-no-Estado"
+    },
+    "PE": {
+      "categoria": "carnaval",
+      "titulo": "Carnaval do frevo",
+      "resumo": "O frevo nasceu nas ruas do Recife e de Olinda no fim do século XIX e comanda o Carnaval de Pernambuco. É patrimônio do Brasil (2007) e da humanidade pela UNESCO (2012).",
+      "fonte": "IPHAN — Patrimônio Cultural do Brasil",
+      "ano": "2007",
+      "link": "https://bcr.iphan.gov.br/bens-culturais/frevo/"
+    },
+    "PI": {
+      "categoria": "religiosa",
+      "titulo": "Festa da Santa Cruz dos Milagres",
+      "resumo": "De 5 a 14 de setembro, romeiros de todo o país vão a Santa Cruz dos Milagres, o terceiro maior local de romaria do Nordeste.",
+      "fonte": "Governo do Piauí",
+      "ano": "2025",
+      "link": "https://www.pi.gov.br/santa-cruz-dos-milagres-fe-tradicao-e-turismo-religioso-no-piaui/"
+    },
+    "RJ": {
+      "categoria": "carnaval",
+      "titulo": "Carnaval do Rio",
+      "resumo": "Os desfiles das escolas de samba levam o samba-enredo para a avenida. As matrizes do samba carioca são Patrimônio Cultural do Brasil desde 2007.",
+      "fonte": "IPHAN — Patrimônio Cultural do Brasil",
+      "ano": "2007",
+      "link": "https://bcr.iphan.gov.br/bens-culturais/matrizes-do-samba-no-rio-de-janeiro-partido-alto-samba-de-terreiro-e-samba-enredo/"
+    },
+    "RN": {
+      "categoria": "religiosa",
+      "titulo": "Festa de Sant'Ana de Caicó",
+      "resumo": "Mais de 260 anos de devoção à padroeira de Caicó, no Seridó, com o auge em 26 de julho. Muita gente volta à cidade só para a festa. É Patrimônio Cultural do Brasil desde 2010.",
+      "fonte": "IPHAN — Patrimônio Cultural do Brasil",
+      "ano": "2010",
+      "link": "https://bcr.iphan.gov.br/bens-culturais/festa-de-santana-de-caico-rn/"
+    },
+    "RS": {
+      "categoria": "tradicao",
+      "titulo": "Semana Farroupilha",
+      "resumo": "De 14 a 20 de setembro, o estado lembra a Revolução Farroupilha, iniciada em 1835, com a cultura gaúcha nas ruas. Foi oficializada por lei estadual em 1964.",
+      "fonte": "Secretaria da Cultura do RS",
+      "ano": "2026",
+      "link": "https://cultura.rs.gov.br/festejos-farroupilhas-2026"
+    },
+    "RO": {
+      "categoria": "junina",
+      "titulo": "Arraial Flor do Maracujá",
+      "resumo": "Festa junina de Porto Velho, com quadrilhas e bois-bumbás, realizada pelo governo do estado. É patrimônio cultural imaterial de Rondônia desde 2019.",
+      "fonte": "Governo de Rondônia",
+      "ano": "2023",
+      "link": "https://rondonia.ro.gov.br/portal/flordomaracuja/"
+    },
+    "RR": {
+      "categoria": "junina",
+      "titulo": "Boa Vista Junina",
+      "resumo": "O \"Maior Arraial da Amazônia\". Em 2025, reuniu 323 mil pessoas em seis noites e bateu o recorde da maior paçoca do mundo.",
+      "fonte": "Prefeitura de Boa Vista",
+      "ano": "2025",
+      "link": "https://boavista.rr.gov.br/noticias/2025/6/bv-junina-25-anos-edicao-historica-levou-323-mil-pessoas-para-curtirem-as-seis-noites-de-festa"
+    },
+    "SC": {
+      "categoria": "tradicao",
+      "titulo": "Oktoberfest de Blumenau",
+      "resumo": "Inspirada na festa de Munique e criada em 1984, tem desfiles, danças típicas e clubes de caça e tiro. Atrai mais de meio milhão de visitantes por edição.",
+      "fonte": "Oktoberfest Blumenau (site oficial)",
+      "ano": "2026",
+      "link": "https://oktoberfestblumenau.com.br/a-festa-experiencias/historia-da-oktoberfest-de-blumenau/"
+    },
+    "SP": {
+      "categoria": "tradicao",
+      "titulo": "Festa do Peão de Barretos",
+      "resumo": "Considerada o maior rodeio da América Latina. Em 2024, recebeu cerca de 900 mil visitantes e movimentou R$ 395 milhões no turismo de Barretos.",
+      "fonte": "Agência SP (Governo de São Paulo)",
+      "ano": "2024",
+      "link": "https://www.agenciasp.sp.gov.br/turismo/festa-do-peao-movimentou-r-395-milhoes-para-barretos/"
+    },
+    "SE": {
+      "categoria": "junina",
+      "titulo": "São João de Estância",
+      "resumo": "O São João de Estância tem o barco de fogo, criado por Chico Surdo: um barquinho que corre por fios de arame movido a fogos de artifício. Em 11 de junho, 11 barcos são soltos de uma vez.",
+      "fonte": "Prefeitura de Estância",
+      "ano": "2026",
+      "link": "https://www.estancia.se.gov.br/site/Noticias/noticia-110620260954372180-Dia-do-Barco-de-Fogo-ilumina-o-S-o-Jo-o-de-Est-ncia-2026"
+    },
+    "TO": {
+      "categoria": "religiosa",
+      "titulo": "Romaria do Senhor do Bonfim",
+      "resumo": "Romeiros caminham de Natividade até o povoado do Bonfim para a festa, em agosto. É o maior evento religioso do Tocantins.",
+      "fonte": "Governo do Tocantins",
+      "ano": "2021",
+      "link": "https://www.to.gov.br/secom/noticias/fe-e-tradicao-marcam-romaria-do-senhor-do-bonfim-maior-evento-religioso-do-tocantins/4ylu56xk3t81"
+    }
+  }
+}
