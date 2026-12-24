@@ -122,6 +122,7 @@ button, input, select { font: inherit; color: inherit; }
    hover) e sobe para que o centro do desenho visível (55% da caixa) fique no meio da área. */
 .area-mapa { flex: 1; min-height: 0; container-type: size; display: grid; justify-items: center; align-content: start; margin-top: 4px; }
 .palco {
+  touch-action: none; /* o arraste do dedo inclina o mapa (a página não rola) */
   --tx: 0; --ty: 0; --asp: 1; --caber: 1.02; --centro: .555;
   --larg: min(1060px, 100cqw, 100cqh * var(--caber) / var(--asp));
   position: relative; width: var(--larg); margin: calc(50cqh - var(--larg) * var(--asp) * var(--centro)) auto 0;
@@ -132,6 +133,8 @@ button, input, select { font: inherit; color: inherit; }
   transform: rotateX(calc(28deg - var(--ty) * 8deg)) rotateY(calc(var(--tx) * 10deg));
   transition: transform .35s cubic-bezier(.2, .7, .2, 1);
 }
+/* Ao soltar o dedo, a maquete volta com um quique de mola. */
+.palco.soltando .maquete { transition: transform .75s cubic-bezier(.25, 1.6, .45, 1); }
 .maquete svg { display: block; width: 100%; height: auto; overflow: visible; }
 .sombra { position: absolute; inset: 22% 12% 0; background: radial-gradient(closest-side, var(--sombra-mapa, rgb(10 35 15 / .45)), transparent); transform: translateY(6%); }
 .base path { fill: #bdb6a4; stroke: #bdb6a4; stroke-width: 1; }
@@ -195,7 +198,7 @@ footer { position: relative; flex: none; margin-top: 4px; font-size: .78rem; col
   .creditos { display: none; }
   .creditos-botao { display: inline; }
   /* Inclinação menor (18°): o desenho achata menos, então a caixa quase não passa da área. */
-  .maquete { transform: rotateX(18deg); }
+  .maquete { transform: rotateX(calc(18deg - var(--ty) * 12deg)) rotateY(calc(var(--tx) * 14deg)); }
   .palco { --caber: .98; --centro: .54; }
 }
 /* Telas baixas (celular deitado, notebook pequeno): cabeçalho mais compacto para sobrar mapa. */
