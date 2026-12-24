@@ -1,4 +1,6 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { trocarComAnimacao, type Origem } from './transicao'
+import { precarregarMalha } from './useMalha'
 import type { ArquivoTema, ConfigPais, Pais, Tema } from './types'
 
 // Tudo em paises/ é descoberto sozinho: basta criar a pasta ou o JSON, sem mexer em código.
@@ -33,22 +35,54 @@ async function carregarTemas(pais: Pais): Promise<Tema[]> {
   return lista.sort((a, b) => (a.ordem ?? Infinity) - (b.ordem ?? Infinity) || a.nome.localeCompare(b.nome, 'pt-BR'))
 }
 
+const pedidosTemas = new Map<string, Promise<Tema[]>>()
+const temasProntos = new Map<string, Tema[]>()
+
+function precarregarTemas(pais: Pais): Promise<Tema[]> {
+  let pedido = pedidosTemas.get(pais.id)
+  if (!pedido) {
+    pedido = carregarTemas(pais).then((t) => (temasProntos.set(pais.id, t), t))
+    pedido.catch(() => pedidosTemas.delete(pais.id))
+    pedidosTemas.set(pais.id, pedido)
+  }
+  return pedido
+}
+
+/** Baixa malha e temas antes da troca, para a animação já mostrar o país novo pronto.
+ *  Se a rede estiver lenta, troca assim mesmo depois de um tempo (e mostra "Carregando…"). */
+function precarregar(pais: Pais) {
+  const tudo = Promise.all([precarregarMalha(pais), precarregarTemas(pais)]).catch(() => {})
+  return Promise.race([tudo, new Promise((ok) => setTimeout(ok, 2500))])
+}
+
 const daUrl = () => {
   const id = new URLSearchParams(location.search).get('pais')
   return PAISES.find((p) => p.id === id) ?? PAIS_PADRAO
 }
 
 /** País atual, guardado na URL (?pais=xx). O padrão (Brasil) fica sem parâmetro. */
-export function usePais(): [Pais, (p: Pais) => void] {
+export function usePais(): [Pais, (p: Pais, origem?: Origem) => void] {
   const [pais, setPais] = useState(daUrl)
+  // Só vale o último pedido: cliques rápidos em vários países não se atropelam.
+  const pedido = useRef(0)
+  const atual = useRef(pais)
 
-  useEffect(() => {
-    const voltar = () => setPais(daUrl())
-    addEventListener('popstate', voltar)
-    return () => removeEventListener('popstate', voltar)
+  const mudar = useCallback(async (p: Pais, origem?: Origem) => {
+    const n = ++pedido.current
+    await precarregar(p)
+    if (n !== pedido.current || p.id === atual.current.id) return
+    trocarComAnimacao(() => setPais(p), origem)
   }, [])
 
   useEffect(() => {
+    const voltar = () => mudar(daUrl())
+    addEventListener('popstate', voltar)
+    return () => removeEventListener('popstate', voltar)
+  }, [mudar])
+
+  // Antes da pintura, para a animação já capturar o fundo novo.
+  useLayoutEffect(() => {
+    atual.current = pais
     document.title = `${pais.titulo} — ${pais.descricao}`
     const raiz = document.documentElement.style
     if (pais.fundo) raiz.setProperty('--fundo-cores', pais.fundo.join(', '))
@@ -56,24 +90,25 @@ export function usePais(): [Pais, (p: Pais) => void] {
     document.documentElement.dataset.textura = pais.textura ?? 'grama'
   }, [pais])
 
-  const escolher = useCallback((p: Pais) => {
+  const escolher = useCallback((p: Pais, origem?: Origem) => {
     const url = new URL(location.href)
     if (p.id === PAIS_PADRAO.id) url.searchParams.delete('pais')
     else url.searchParams.set('pais', p.id)
     history.pushState(null, '', url)
-    setPais(p)
-  }, [])
+    mudar(p, origem)
+  }, [mudar])
 
   return [pais, escolher]
 }
 
 /** Temas do país, ou null enquanto carregam. */
 export function useTemas(pais: Pais): Tema[] | null {
-  const [carregados, setCarregados] = useState<{ id: string; temas: Tema[] } | null>(null)
+  const [, setVersao] = useState(0)
   useEffect(() => {
+    if (temasProntos.has(pais.id)) return
     let ativo = true
-    carregarTemas(pais).then((t) => ativo && setCarregados({ id: pais.id, temas: t }))
+    precarregarTemas(pais).then(() => ativo && setVersao((v) => v + 1))
     return () => { ativo = false }
   }, [pais])
-  return carregados?.id === pais.id ? carregados.temas : null
+  return temasProntos.get(pais.id) ?? null
 }

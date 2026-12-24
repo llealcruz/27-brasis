@@ -1,4 +1,4 @@
-import { useRef, type PointerEvent } from 'react'
+import { useRef, type CSSProperties, type PointerEvent } from 'react'
 import { ALTURA, LARGURA, type Forma } from '../useMalha'
 import type { Pais, Tema } from '../types'
 
@@ -35,6 +35,8 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
     (a, b) => Number(a.enclave) - Number(b.enclave) || nome[a.sigla].localeCompare(nome[b.sigla], 'pt-BR'),
   )
   const destaque = formas.find((f) => f.sigla === ativo)
+  // As peças caem no lugar em onda, de cima para baixo (animação "encaixar" em styles.css).
+  const atraso = (f: Forma) => ({ '--atraso': `${Math.round((f.y / ALTURA) * 420)}ms` }) as CSSProperties
 
   return (
     <div className="palco" ref={palco} onPointerMove={inclinar} onPointerLeave={soltar}>
@@ -52,7 +54,7 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
                 key={f.sigla}
                 className="estado"
                 d={f.d}
-                style={{ fill: cor(f.sigla) }}
+                style={{ ...atraso(f), fill: cor(f.sigla) }}
                 tabIndex={0}
                 role="button"
                 data-sigla={f.sigla}
@@ -83,7 +85,7 @@ export default function Mapa({ pais, formas, tema, ativo, animar, aoPairar, aoEs
           )}
           <g className="siglas" aria-hidden="true">
             {formas.map((f) => (
-              <text key={f.sigla} x={f.x} y={f.y - (f.sigla === ativo ? 12 : 0)}>{f.sigla}</text>
+              <text key={f.sigla} style={atraso(f)} x={f.x} y={f.y - (f.sigla === ativo ? 12 : 0)}>{f.sigla}</text>
             ))}
           </g>
         </svg>

@@ -98,21 +98,41 @@ async function carregar(pais: Pais): Promise<Forma[]> {
   throw new Error('malha indisponível')
 }
 
+// Cache por país: a troca de país espera a malha ficar pronta antes de animar, e voltar a um país já visto é instantâneo.
+const pedidos = new Map<string, Promise<Forma[]>>()
+const prontas = new Map<string, Forma[]>()
+
+/** Baixa (uma vez só) a malha do país. Se falhar, a próxima chamada tenta de novo. */
+export function precarregarMalha(pais: Pais): Promise<Forma[]> {
+  let pedido = pedidos.get(pais.id)
+  if (!pedido) {
+    pedido = carregar(pais).then((formas) => (prontas.set(pais.id, formas), formas))
+    pedido.catch(() => pedidos.delete(pais.id))
+    pedidos.set(pais.id, pedido)
+  }
+  return pedido
+}
+
 export function useMalha(pais: Pais): [Malha, () => void] {
   // Guarda de qual país é a malha, para nunca misturar o desenho de um país com os dados de outro.
-  const [malha, setMalha] = useState<{ id: string; malha: Malha } | null>(null)
+  const [falhou, setFalhou] = useState<string | null>(null)
+  const [, setVersao] = useState(0)
   const [tentativa, setTentativa] = useState(0)
+  const pronta = prontas.get(pais.id)
 
   useEffect(() => {
+    if (prontas.has(pais.id)) return
     let ativo = true
-    setMalha(null)
-    carregar(pais).then(
-      (formas) => ativo && setMalha({ id: pais.id, malha: { status: 'ok', formas } }),
-      () => ativo && setMalha({ id: pais.id, malha: { status: 'erro', formas: esquematico(pais) } }),
+    setFalhou(null)
+    precarregarMalha(pais).then(
+      () => ativo && setVersao((v) => v + 1),
+      () => ativo && setFalhou(pais.id),
     )
     return () => { ativo = false }
   }, [pais, tentativa])
 
-  const atual: Malha = malha?.id === pais.id ? malha.malha : { status: 'carregando' }
+  const atual: Malha = pronta
+    ? { status: 'ok', formas: pronta }
+    : falhou === pais.id ? { status: 'erro', formas: esquematico(pais) } : { status: 'carregando' }
   return [atual, useCallback(() => setTentativa((t) => t + 1), [])]
 }
