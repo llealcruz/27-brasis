@@ -1,0 +1,188 @@
+{
+  "nome": "Prato típico de cada distrito",
+  "ordem": 4,
+  "categorias": {
+    "carne": {
+      "rotulo": "Carnes",
+      "cor": "#d9a47e"
+    },
+    "mar": {
+      "rotulo": "Peixes e frutos do mar",
+      "cor": "#8cc8e6"
+    },
+    "panela": {
+      "rotulo": "Cozidos e arroz",
+      "cor": "#f2a999"
+    },
+    "pao": {
+      "rotulo": "Sopas, açordas e migas",
+      "cor": "#f4d06f"
+    },
+    "salgado": {
+      "rotulo": "Salgados",
+      "cor": "#b9d77a"
+    }
+  },
+  "regioes": {
+    "AVE": {
+      "categoria": "carne",
+      "titulo": "Leitão da Bairrada",
+      "resumo": "A Mealhada, na Bairrada, criou em 2007 a marca \"4 Maravilhas da Mesa\": água, pão, vinho e leitão. O leitão assado acompanha o espumante da região.",
+      "fonte": "Turismo Centro de Portugal",
+      "ano": "2019",
+      "link": "https://turismodocentro.pt/concelho/mealhada/"
+    },
+    "BEJ": {
+      "categoria": "pao",
+      "titulo": "Migas com carne de porco",
+      "resumo": "Pão duro amolecido e frito na gordura da carne de porco. Em Beja e na aldeia de Penedo Gordo, acompanham o porco alentejano.",
+      "fonte": "Município de Beja",
+      "ano": "",
+      "link": "https://cm-beja.pt/pt/menu/950/a-volta-do-pao.aspx"
+    },
+    "BRA": {
+      "categoria": "mar",
+      "titulo": "Bacalhau à Braga",
+      "resumo": "Postas de bacalhau fritas, com batata e cebolada. Também é chamado \"à Narcisa\", por causa da receita da cozinheira do restaurante com esse nome.",
+      "fonte": "Visit Braga (Município de Braga)",
+      "ano": "2025",
+      "link": "https://visitbraga.travel/highlights/gastronomia-e-vinhos/bacalhau-a-braga-ou-a-narcisa/"
+    },
+    "BGC": {
+      "categoria": "carne",
+      "titulo": "Posta mirandesa",
+      "resumo": "Naco alto de carne de raça Mirandesa, grelhado na brasa só com sal grosso. A receita nasceu nas antigas feiras de gado.",
+      "fonte": "Município de Miranda do Douro",
+      "ano": "2026",
+      "link": "https://www.cm-mdouro.pt/visitar/onde-comer/gastronomia/posta-a-mirandesa-dop"
+    },
+    "CTB": {
+      "categoria": "panela",
+      "titulo": "Maranhos da Sertã",
+      "resumo": "Bucho de cabra recheado com carne de cabra ou carneiro, presunto, arroz e muita hortelã, cozido em água. É o destaque da Sertã.",
+      "fonte": "Turismo Centro de Portugal",
+      "ano": "2018",
+      "link": "https://turismodocentro.pt/gastronomia-e-vinhos-do-centro-de-portugal/"
+    },
+    "COI": {
+      "categoria": "carne",
+      "titulo": "Chanfana",
+      "resumo": "Carne de cabra assada em vinho tinto, na caçoila de barro preto. Nasceu no Mosteiro de Semide e foi eleita uma das 7 Maravilhas à Mesa de Portugal.",
+      "fonte": "Turismo Centro de Portugal",
+      "ano": "2019",
+      "link": "https://turismodocentro.pt/concelho/miranda-do-corvo/"
+    },
+    "EVO": {
+      "categoria": "pao",
+      "titulo": "Açorda alentejana",
+      "resumo": "Pão em fatias num caldo de alho, azeite, sal e coentros. Abre a lista de pratos da cozinha de Évora, feita de pão, porco e borrego.",
+      "fonte": "Município de Évora",
+      "ano": "2019",
+      "link": "https://www.cm-evora.pt/en/visitante/produtos-tradicionais-e-artesanato/"
+    },
+    "FAR": {
+      "categoria": "mar",
+      "titulo": "Amêijoas na cataplana",
+      "resumo": "Cozinhadas no vapor dentro da cataplana, uma panela de cobre em forma de concha que deve vir da época árabe. O Algarve tem mais de 40 receitas de cataplana.",
+      "fonte": "Turismo do Algarve",
+      "ano": "2015",
+      "link": "https://api.visitalgarve.pt/uploads/1/1/BrochurasPT/cataplanaalgarvia_pt_web.pdf"
+    },
+    "GUA": {
+      "categoria": "carne",
+      "titulo": "Cabrito assado",
+      "resumo": "Um dos pratos mais típicos da Guarda: marinado em sal, alho, louro, colorau e vinho branco e assado em barro no forno de lenha. Brilha na Páscoa.",
+      "fonte": "Turismo Centro de Portugal",
+      "ano": "2022",
+      "link": "https://turismodocentro.pt/artigo/pascoa-receitas-centro-de-portugal/"
+    },
+    "LEI": {
+      "categoria": "carne",
+      "titulo": "Frango na púcara",
+      "resumo": "Frango cozinhado na púcara, um pote de barro. Típico de Alcobaça, é servido aos pedaços com arroz e batata frita.",
+      "fonte": "Turismo Centro de Portugal",
+      "ano": "2018",
+      "link": "https://turismodocentro.pt/gastronomia-e-vinhos-do-centro-de-portugal/"
+    },
+    "LIS": {
+      "categoria": "mar",
+      "titulo": "Sardinha assada",
+      "resumo": "Ícone do verão de Lisboa, comida em cima de uma fatia de pão. Reina nos arraiais dos Santos Populares, em junho.",
+      "fonte": "Visit Lisboa (Turismo de Lisboa)",
+      "ano": "",
+      "link": "https://www.visitlisboa.com/en/p/lisbon-flavours/gastronomy/grilled-sardines"
+    },
+    "PTG": {
+      "categoria": "carne",
+      "titulo": "Ensopado de borrego",
+      "resumo": "Borrego guisado e servido sobre fatias de pão, prato da Páscoa e das festas no Alentejo. Está na lista dos pratos típicos de Portalegre.",
+      "fonte": "Município de Portalegre",
+      "ano": "2023",
+      "link": "https://www.cm-portalegre.pt/visitantes/turismo/gastronomia/somos-gastronomia/"
+    },
+    "POR": {
+      "categoria": "panela",
+      "titulo": "Tripas à moda do Porto",
+      "resumo": "Tripas com feijão branco, carnes e enchidos, servidas com arroz. Diz a lenda que em 1415 o Porto deu a carne às naus que iam para Ceuta e ficou com as tripas: daí o apelido \"tripeiros\".",
+      "fonte": "DGADR — Produtos Tradicionais Portugueses",
+      "ano": "",
+      "link": "https://tradicional.dgadr.gov.pt/pt/cat/pratos-a-base-de-carne/997-tripas-a-moda-do-porto"
+    },
+    "SAN": {
+      "categoria": "pao",
+      "titulo": "Sopa da pedra de Almeirim",
+      "resumo": "Sopa farta de feijão, carne de porco e enchidos, herança do trabalho no campo. Desde 2022 é Especialidade Tradicional Garantida da União Europeia.",
+      "fonte": "Comissão Europeia — Representação em Portugal",
+      "ano": "2022",
+      "link": "https://portugal.representation.ec.europa.eu/news/sopa-da-pedra-de-almeirim-recebe-certificado-de-especialidade-tradicional-garantida-2022-09-01_pt"
+    },
+    "SET": {
+      "categoria": "mar",
+      "titulo": "Choco frito",
+      "resumo": "O prato mais famoso de Setúbal: tem lugar cativo nos restaurantes o ano inteiro e ganhou uma semana gastronómica só para ele.",
+      "fonte": "Município de Setúbal",
+      "ano": "2025",
+      "link": "https://noticias.mun-setubal.pt/turismo/choco-e-rei-em-semana-gastronomica/"
+    },
+    "VCT": {
+      "categoria": "panela",
+      "titulo": "Arroz de sarrabulho de Ponte de Lima",
+      "resumo": "Arroz cozido num caldo de carnes, com sangue, carnes de raças minhotas e porco bísaro. Em 2024 virou Especialidade Tradicional Garantida da União Europeia.",
+      "fonte": "Município de Ponte de Lima",
+      "ano": "2024",
+      "link": "https://www.cm-pontedelima.pt/pages/941?news_id=8764"
+    },
+    "VRL": {
+      "categoria": "salgado",
+      "titulo": "Covilhete",
+      "resumo": "Pastel redondo recheado de carne de vaca, o salgado mais vendido nas pastelarias de Vila Real. Tem até confraria própria, criada em 2015.",
+      "fonte": "Município de Vila Real",
+      "ano": "2016",
+      "link": "https://www.cm-vilareal.pt/index.php/component/content/article/a-confraria-do-covilhete"
+    },
+    "VIS": {
+      "categoria": "panela",
+      "titulo": "Rancho à moda de Viseu",
+      "resumo": "O \"ex libris\" da cidade: grão-de-bico, massa, couve, batata e várias carnes, tudo cozido na mesma água. A lenda diz que nasceu num quartel de Viseu.",
+      "fonte": "Turismo Centro de Portugal",
+      "ano": "2018",
+      "link": "https://turismodocentro.pt/gastronomia-e-vinhos-do-centro-de-portugal/"
+    },
+    "AÇORES": {
+      "categoria": "panela",
+      "titulo": "Cozido das Furnas",
+      "resumo": "Carnes, enchidos e legumes numa panela enterrada nas caldeiras do Vale das Furnas, em São Miguel, cozidos pelo calor do vulcão.",
+      "fonte": "Visit Azores (Associação Turismo dos Açores)",
+      "ano": "2026",
+      "link": "https://gastronomia.visitazores.com/pt/recipe/cozido-furnas"
+    },
+    "MADEIRA": {
+      "categoria": "carne",
+      "titulo": "Espetada madeirense",
+      "resumo": "Pedaços de carne de vaca num espeto de pau de louro, assados na brasa. Vai bem com bolo do caco e milho frito.",
+      "fonte": "Visit Madeira",
+      "ano": "",
+      "link": "https://visitmadeira.com/en/what-to-do/food-and-wine-enthusiasts/traditional-madeira-food/typical-dishes/"
+    }
+  }
+}
