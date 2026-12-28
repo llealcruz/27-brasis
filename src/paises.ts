@@ -55,6 +55,23 @@ function precarregar(pais: Pais) {
   return Promise.race([tudo, new Promise((ok) => setTimeout(ok, 2500))])
 }
 
+// Para busca (Google): a descrição e o endereço canônico acompanham o país aberto.
+// A do país padrão é a que está no index.html.
+const SITE = 'https://27brasis.com.br/'
+const descricaoPadrao = document.head.querySelector<HTMLMetaElement>('meta[name="description"]')?.content ?? ''
+
+function atualizarSeo(pais: Pais) {
+  const padrao = pais.id === PAIS_PADRAO.id
+  const descricao = document.head.querySelector<HTMLMetaElement>('meta[name="description"]')
+  if (descricao) {
+    descricao.content = padrao
+      ? descricaoPadrao
+      : `Mapa interativo: ${pais.descricao}. Prato típico, festa popular, patrimônio, população e mais, com fontes oficiais.`
+  }
+  const canonico = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]')
+  if (canonico) canonico.href = padrao ? SITE : `${SITE}?pais=${pais.id}`
+}
+
 const daUrl = () => {
   const id = new URLSearchParams(location.search).get('pais')
   return PAISES.find((p) => p.id === id) ?? PAIS_PADRAO
@@ -84,6 +101,7 @@ export function usePais(): [Pais, (p: Pais, origem?: Origem) => void] {
   useLayoutEffect(() => {
     atual.current = pais
     document.title = `${pais.titulo} — ${pais.descricao}`
+    atualizarSeo(pais)
     const raiz = document.documentElement.style
     if (pais.fundo) raiz.setProperty('--fundo-cores', pais.fundo.join(', '))
     else raiz.removeProperty('--fundo-cores')

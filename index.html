@@ -4,14 +4,55 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>27 Brasis — o Brasil, estado por estado</title>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="description" content="Mapa interativo do Brasil, estado por estado: pratos típicos, festas, exportações, biomas e curiosidades com fonte oficial. Também Argentina, Portugal e Japão." />
+    <link rel="canonical" href="https://27brasis.com.br/" />
     <meta name="theme-color" content="#1d4a86" />
+
+    <!-- Ícones: SVG para navegadores, PNG para iPhone, Android e apps de mensagem. -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Prévia do link no WhatsApp, Facebook, LinkedIn, X etc. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="27 Brasis" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://27brasis.com.br/" />
+    <meta property="og:title" content="27 Brasis — o Brasil, estado por estado" />
+    <meta property="og:description" content="Toque no mapa e descubra o prato típico, a festa popular e as curiosidades de cada estado. Também Argentina, Portugal e Japão." />
+    <meta property="og:image" content="https://27brasis.com.br/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mapa colorido do Brasil com as siglas dos 27 estados e o título 27 Brasis" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="27 Brasis — o Brasil, estado por estado" />
+    <meta name="twitter:description" content="Toque no mapa e descubra o prato típico, a festa popular e as curiosidades de cada estado. Também Argentina, Portugal e Japão." />
+    <meta name="twitter:image" content="https://27brasis.com.br/og.jpg" />
+
+    <!-- Dados estruturados para o Google. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "27 Brasis",
+        "url": "https://27brasis.com.br/",
+        "inLanguage": "pt-BR",
+        "description": "Mapa interativo do Brasil, estado por estado, com pratos típicos, festas populares, exportações, biomas e curiosidades. Também Argentina, Portugal e Japão."
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <h1>27 Brasis — o Brasil, estado por estado</h1>
+      <p>Mapa interativo com o prato típico, a festa popular, as exportações, o bioma e curiosidades de cada estado do Brasil, com fontes oficiais. Também Argentina, Portugal e Japão. Ative o JavaScript para usar o mapa.</p>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
